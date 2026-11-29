@@ -1,11 +1,11 @@
 {
-  "aggiornato": "2026-11-29T15:13:59.659137",
+  "aggiornato": "2026-11-29T23:47:42.080514",
   "totale_notizie": 90,
   "notizie": [
     {
       "titolo": "Secondo quanto riportato, i rivali della leadership israeliana discutono delle divergenze, ma non sono previsti ulteriori colloqui",
       "titolo_originale": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "sommario": "Il Primo Ministro ad interim Benjamin Netanyahu e il leader dell'opposizione Gadi Eisenkot avevano cercato di superare le \"sostanziali divergenze\" tra loro.",
+      "sommario": "Il Primo Ministro ad interim Benjamin Netanyahu e il leader dell'opposizione Gadi Eisenkot hanno cercato di superare le \"sostanziali divergenze\" tra loro.",
       "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
@@ -30,22 +30,40 @@
       "data": "Sun, 29 Nov 2026 02:17:31 GMT"
     },
     {
-      "titolo": "I sondaggi elettorali suggeriscono che la Svizzera voterà per allentare le rigide norme sull'esportazione di armi",
-      "titolo_originale": "Switzerland votes to ease strict arms export rules, exit polls suggest",
-      "sommario": "La mossa consentirebbe la vendita di armi a 36 Paesi occidentali anche se sono in guerra, ma gli oppositori avvertono che ciò minaccia la neutralità del Paese.",
+      "titolo": "La Svizzera vota per allentare le rigide norme sull'esportazione di armi",
+      "titolo_originale": "Switzerland votes to ease strict arms export rules",
+      "sommario": "La mossa consentirà la vendita di armi a 36 Paesi occidentali anche se sono in guerra, ma gli oppositori avvertono che ciò minaccia la neutralità del Paese.",
       "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
       "data": "Sun, 29 Nov 2026 14:09:46 GMT"
     },
     {
-      "titolo": "Los Angeles colpita da un terremoto di magnitudo 5,0 e da numerose scosse di assestamento",
-      "titolo_originale": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "sommario": "Le finestre dell'aeroporto internazionale di Los Angeles (LAX) sono andate in frantumi, mentre alcuni negozi e residenti hanno segnalato danni.",
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "titolo": "Secondo le autorità greche, da venerdì sono arrivati a Creta circa 2.000 migranti in barca",
+      "titolo_originale": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "sommario": "Il grande afflusso di migranti nel fine settimana è stato il più difficile dell'anno, afferma il ministro greco per l'immigrazione.",
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 02:00:28 GMT"
+      "data": "Sun, 29 Nov 2026 17:36:28 GMT"
+    },
+    {
+      "titolo": "Una fan di Harry Styles rimane ferita dopo essere caduta da un balcone durante un concerto",
+      "titolo_originale": "Harry Styles fan injured after falling from balcony at concert",
+      "sommario": "I membri del pubblico hanno assistito con orrore alla perdita di equilibrio della donna mentre posava per una foto dopo lo spettacolo a Melbourne.",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Sun, 29 Nov 2026 21:00:57 GMT"
+    },
+    {
+      "titolo": "Gli Houthi affermano di aver preso di mira gli impianti del gas sauditi e il porto di Gedda",
+      "titolo_originale": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "sommario": "L'attacco arriva mentre le forze della coalizione guidata dall'Arabia Saudita affermano di aver preso di mira il porto yemenita di Ras Isa, controllato dagli Houthi.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Sun, 29 Nov 2026 21:25:49 GMT"
     },
     {
       "titolo": "Mike Love, co-fondatore dei Beach Boys, muore all'età di 85 anni",
@@ -57,225 +75,207 @@
       "data": "Sun, 29 Nov 2026 10:50:34 GMT"
     },
     {
+      "titolo": "Los Angeles colpita da un terremoto di magnitudo 5.0 e da numerose scosse di assestamento",
+      "titolo_originale": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "sommario": "Le finestre dell'aeroporto internazionale di Los Angeles (LAX) sono andate in frantumi, mentre alcuni negozi e residenti hanno segnalato danni.",
+      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Sun, 29 Nov 2026 02:00:28 GMT"
+    },
+    {
       "titolo": "L'eroe della sparatoria di Bondi Beach insignito del massimo riconoscimento per il coraggio in Australia",
       "titolo_originale": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "sommario": "Ahmed al Ahmed ha affrontato e disarmato uno degli uomini armati durante la sparatoria di Bondi Beach a Sydney lo scorso dicembre.",
+      "sommario": "Ahmed al Ahmed ha affrontato e disarmato uno dei tiratori durante la sparatoria di Bondi Beach a Sydney lo scorso dicembre.",
       "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
       "data": "Sun, 29 Nov 2026 05:44:25 GMT"
     },
     {
-      "titolo": "Decine di morti negli attacchi militari in Myanmar contro un luogo in cui si stava celebrando un matrimonio e una scuola",
-      "titolo_originale": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "sommario": "Negli ultimi giorni, i raid aerei del governo militare del Myanmar hanno ucciso decine di civili in tutto il Paese del Sud-Est asiatico.",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Sat, 28 Nov 2026 16:53:20 GMT"
-    },
-    {
-      "titolo": "La parata del Giorno del Ringraziamento di Macy's torna per il 100° anno dopo lo storico rinvio",
-      "titolo_originale": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "sommario": "Dopo un ritardo dovuto alle condizioni meteorologiche, la parata ha attraversato New York con palloni giganti, bande musicali e artisti famosi.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Sat, 28 Nov 2026 19:54:16 GMT"
-    },
-    {
-      "titolo": "Google interrompe la \"costruzione illegale\" del data center belga per l'intelligenza artificiale",
-      "titolo_originale": "Google halts 'illegal construction' of Belgian AI data centre",
-      "sommario": "La controversia legale arriva mentre cresce la reazione globale contro i data center a causa di preoccupazioni ambientali.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 02:28:05 GMT"
-    },
-    {
-      "titolo": "Chi vincerà le elezioni? La probabilità di ogni maggioranza secondo i sondaggi",
-      "titolo_originale": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
-      "sommario": "Il nostro modello ritiene probabile un governo composto da PP e Vox. Ma non è garantito: il PSOE ha la tendenza a favore e la destra rimane indietro una volta su sei",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html",
+      "titolo": "Il PP vince e Feijóo potrà governare con una maggioranza assoluta insieme a Vox",
+      "titolo_originale": "El PP gana y Feijóo podrá gobernar con una mayoría absoluta con Vox",
+      "sommario": "La destra e l'estrema destra ottengono una comoda maggioranza assoluta di 186 seggi. Il PSOE resiste, ma il Fronte Ampio affonda. La spinta di Vox, che guadagna 19 seggi, cambia il ciclo",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Thu, 26 Nov 2026 04:30:01 GMT"
+      "data": "Sun, 29 Nov 2026 22:07:58 GMT"
     },
     {
-      "titolo": "Voto utile con tutti i sondaggi: le opzioni di sinistra e di destra in ogni provincia",
-      "titolo_originale": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia",
-      "sommario": "Il modello di EL PAÍS dice che ci sono 40 seggi in bilico. Scopri a quale partito giova di più il tuo voto",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html",
-      "fonte": "El País",
-      "lingua_originale": "es",
-      "data": "Fri, 27 Nov 2026 04:30:01 GMT"
-    },
-    {
-      "titolo": "Comparatore dei programmi elettorali per le elezioni generali del 29 novembre",
-      "titolo_originale": "Comparador de los programas electorales para las elecciones generales del 29-N",
-      "sommario": "Scopri le principali proposte elettorali di PP, PSOE, Vox e Frente Amplio in vista della prossima legislatura",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-25/comparador-de-los-programas-electorales-para-las-elecciones-generales-del-29-n.html",
-      "fonte": "El País",
-      "lingua_originale": "es",
-      "data": "Wed, 25 Nov 2026 04:30:01 GMT"
-    },
-    {
-      "titolo": "Elezioni politiche del 29 novembre, in diretta | L'affluenza alle 14:00 segna un record storico: si attesta al 45,7%, cinque punti in più rispetto al 2023",
-      "titolo_originale": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
-      "sommario": "Sánchez vede \"una mobilitazione storica\" e Feijóo chiede agli spagnoli di \"votare con consapevolezza\" | Colau: \"Oggi le donne non staranno zitte\" | Abascal chiede agli astensionisti di recarsi ai seggi elettorali per verificare che nessuno abbia votato al posto loro | Montero: \"Il voto è un diritto conquistato con tantissimo impegno\"",
+      "titolo": "Risultati delle elezioni generali del 29 novembre, in diretta | Feijóo: \"Oltre a vincere le elezioni, siamo riusciti ad abbattere il muro\"",
+      "titolo_originale": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
+      "sommario": "Pedro Sánchez: \"Quando accenderanno la motosega, ci troveranno di fronte\" | Abascal: \"Missione compiuta, Sánchez se ne va perché lo abbiamo cacciato\" | Rufián: \"È una bella serata per ERC, ma una brutta serata per la democrazia\" | Con il 99,7% dei voti scrutinati, il Partito Popolare ottiene 132 seggi, contro i 116 del PSOE, i 52 di Vox, gli 11 di ERC e i 10 del Fronte Ampio",
       "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Sun, 29 Nov 2026 13:18:57 GMT"
+      "data": "Sun, 29 Nov 2026 23:36:59 GMT"
     },
     {
-      "titolo": "Record storico di affluenza alle urne alle ore 14:00 per le elezioni politiche: ha già votato il 45,7% degli aventi diritto",
-      "titolo_originale": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado",
-      "sommario": "L'affluenza a quest'ora supera il massimo della serie storica, registrato nel giugno 1993 (41,8%). La percentuale più alta si registra nella Comunità Valenciana, in Aragona e nella Rioja. Aumenta di oltre 10 punti nei Paesi Baschi e di otto in Catalogna",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n.html",
+      "titolo": "I risultati delle elezioni generali del 29 novembre, comune per comune",
+      "titolo_originale": "Los resultados de las elecciones generales del 29-N, municipio a municipio",
+      "sommario": "Esplora i dati e decine di combinazioni per visualizzare il voto.",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/los-resultados-de-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Sun, 29 Nov 2026 14:45:00 GMT"
+      "data": "Sun, 29 Nov 2026 20:06:26 GMT"
     },
     {
-      "titolo": "Le lunghe code ai seggi elettorali fin dalle prime ore della giornata caratterizzano la giornata del 29 novembre",
-      "titolo_originale": "Las largas colas en los colegios electorales desde primera hora marcan la jornada de este 29-N",
-      "sommario": "Tutti i candidati alla presidenza del Governo hanno già espresso il proprio voto nelle urne. Il primo è stato Pedro Sánchez e l'ultimo, Santiago Abascal.",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-jornada-electoral-arranca-con-colas-desde-primera-hora-de-la-manana.html",
+      "titolo": "La Spagna di Feijóo e Abascal: ecco il progetto comune del PP e di Vox",
+      "titolo_originale": "La España de Feijóo y Abascal: así es el proyecto común del PP y Vox",
+      "sommario": "Le promesse dei due partiti e la loro gestione autonoma prefigurano una demolizione della legislazione più emblematica dell'era Sánchez e un'enfasi sui valori tradizionali, sulla deregolamentazione e sulle misure di pugno duro",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-espana-de-feijoo-y-abascal-asi-es-el-proyecto-comun-del-pp-y-vox.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Sun, 29 Nov 2026 11:41:18 GMT"
+      "data": "Sun, 29 Nov 2026 23:02:49 GMT"
     },
     {
-      "titolo": "La mappa della partecipazione alle elezioni generali del 29 novembre, comune per comune",
-      "titolo_originale": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
-      "sommario": "L'affluenza alle urne alle ore 14:00 ha raggiunto il 45,7%. Mostriamo come ha votato ogni località nel 2023 e quante persone hanno votato finora",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+      "titolo": "Feijóo: \"Siamo riusciti ad abbattere il muro\"",
+      "titolo_originale": "Feijóo: “Hemos conseguido derribar el muro”",
+      "sommario": "Il leader del PP completa la sua rivincita e potrebbe arrivare a La Moncloa insieme a Vox",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/feijoo-hemos-conseguido-derribar-el-muro.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Sun, 29 Nov 2026 13:46:42 GMT"
+      "data": "Sun, 29 Nov 2026 23:20:38 GMT"
     },
     {
-      "titolo": "La Spagna affronta le elezioni più importanti degli ultimi decenni",
-      "titolo_originale": "España dirime las elecciones más trascendentales en décadas",
-      "sommario": "La campagna, seguita con un interesse insolito, punta a una grande mobilitazione dei cittadini dopo un acceso scontro ideologico tra i due schieramenti",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-dirime-las-elecciones-mas-trascendentales-en-decadas.html",
+      "titolo": "La destra occupa tutti i livelli di potere istituzionale: il governo spagnolo, 11 Comunità autonome e 12 delle 20 città più popolose",
+      "titolo_originale": "La derecha copa todas las capas de poder institucional: el Gobierno de España, 11 autonomías y 12 de las 20 ciudades más pobladas",
+      "sommario": "Il PP ha visto diminuire la sua egemonia nel suo spazio politico con l'ascesa di Vox, ma i risultati delle ultime elezioni generali, regionali e locali confermano un cambio di ciclo a suo favore",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-derecha-copa-todas-las-capas-de-poder-institucional-el-gobierno-de-espana-11-autonomias-y-12-de-las-20-ciudades-mas-pobladas.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Sun, 29 Nov 2026 04:30:01 GMT"
+      "data": "Sun, 29 Nov 2026 23:07:04 GMT"
     },
     {
-      "titolo": "Come ha votato la Spagna in tutte le elezioni politiche dal 1977, in mappe e grafici",
-      "titolo_originale": "Cómo ha votado España en todas las elecciones generales desde 1977, en mapas y gráficos",
-      "sommario": "Sulla mappa puoi esplorare i voti di 16 elezioni, comune per comune: esaminiamo anche i dati storici sull'affluenza e sulla ripartizione dei seggi in tutte le province.",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-ha-votado-espana-en-todas-las-elecciones-generales-desde-1977-en-mapas-y-graficos.html",
+      "titolo": "Conteggio dei voti in tempo reale | Quali sono i seggi più contesi? Scopri cosa resta da assegnare in ogni provincia",
+      "titolo_originale": "Escrutinio en tiempo real | ¿Cuáles son los escaños más disputados? Consulta qué queda por asignar en cada provincia",
+      "sommario": "Conteggio dei voti in tempo reale | Quali sono i seggi più contesi? Scopri cosa resta da assegnare in ogni provincia",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/escrutinio-en-tiempo-real-cuales-son-los-escanos-mas-disputados-consulta-que-queda-por-asignar-en-cada-provincia.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Sun, 29 Nov 2026 04:30:00 GMT"
+      "data": "Sun, 29 Nov 2026 20:04:14 GMT"
     },
     {
-      "titolo": "Com'è andato lo spoglio delle schede nel 2023: il PSOE ha iniziato vincendo e poi il PP ha guadagnato terreno",
-      "titolo_originale": "Cómo fue el escrutinio de 2023: el PSOE empezó ganando y luego creció el PP",
-      "sommario": "Lo spoglio segue schemi abituali. Nel 2023 e nel 2019, man mano che avanzava lo spoglio dei voti, la sinistra scendeva e la destra saliva",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-fue-el-escrutinio-de-2023-el-psoe-empezo-ganando-y-luego-crecio-el-pp.html",
+      "titolo": "Lì dentro c'era il presidente.",
+      "titolo_originale": "Ahí dentro estaba el presidente",
+      "sommario": "Abascal ha urlato \"se ne va\" cinque volte. Chi? “Pedro Sánchez, figlio di puttana”, gridava la folla, che gridava la stessa cosa a Genova. Si avvicinano tempi di molti insulti. È finita la pazienza per chi aveva ancora un po' di pudore.",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/ahi-dentro-estaba-el-presidente.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Sun, 29 Nov 2026 04:30:01 GMT"
+      "data": "Sun, 29 Nov 2026 22:52:54 GMT"
     },
     {
-      "titolo": "Filippine: si apre davanti alla CPI il processo dell’ex presidente Rodrigo Duterte",
-      "titolo_originale": "Philippines : le procès de l’ex-président Rodrigo Duterte s’ouvre devant la CPI",
-      "sommario": "L’ex presidente delle Filippine sarà processato a partire da lunedì 30 novembre dalla Corte penale internazionale per tre crimini contro l’umanità legati a omicidi. La sua guerra alla droga ha fatto migliaia di vittime. I giudici hanno respinto le richieste di libertà provvisoria dell'ex leader di 81 anni.",
-      "link": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 15:00:11 +0100"
+      "titolo": "La sinistra sfrutterà la bandiera indipendentista al Congresso",
+      "titolo_originale": "La izquierda capitalizará la bandera soberanista en el Congreso",
+      "sommario": "I gruppi territoriali ottengono una maggiore rappresentanza, ma perdono la loro influenza",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-izquierda-capitalizara-la-bandera-soberanista-en-el-congreso.html",
+      "fonte": "El País",
+      "lingua_originale": "es",
+      "data": "Sun, 29 Nov 2026 22:49:27 GMT"
     },
     {
-      "titolo": "Gli svizzeri favorevoli a un allentamento delle norme che disciplinano le esportazioni di armi",
-      "titolo_originale": "Les Suisses favorables à un assouplissement des règles encadrant les exportations d’armes",
-      "sommario": "Secondo i suoi sostenitori, tale allentamento dovrebbe preservare la competitività dell'industria della difesa svizzera.",
-      "link": "https://www.lemonde.fr/international/article/2026/11/29/les-suisses-favorable-a-un-assouplissement-des-regles-encadrant-les-exportations-d-armes_6816319_3211.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 14:52:48 +0100"
+      "titolo": "Abascal si attribuisce il merito di aver fatto cadere Sánchez recuperando i 52 deputati del 2019",
+      "titolo_originale": "Abascal se atribuye el mérito de echar a Sánchez al recuperar los 52 diputados de 2019",
+      "sommario": "Il leader di Vox avverte Feijóo che solo la crescita del suo partito ha reso possibile la maggioranza di destra",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/abascal-se-atribuye-el-merito-de-echar-a-sanchez-al-recuperar-los-52-diputados-de-2019.html",
+      "fonte": "El País",
+      "lingua_originale": "es",
+      "data": "Sun, 29 Nov 2026 23:11:36 GMT"
     },
     {
-      "titolo": "In Belgio, il municipio di Namur è stato in gran parte distrutto da un incendio",
-      "titolo_originale": "En Belgique, l’hôtel de ville de Namur en grande partie détruit après un incendie",
-      "sommario": "L'incendio è scoppiato durante la notte per cause ancora sconosciute in questo edificio in piena ristrutturazione, devastando la maggior parte degli uffici dell'amministrazione comunale.",
-      "link": "https://www.lemonde.fr/international/article/2026/11/29/en-belgique-l-hotel-de-ville-de-namur-en-grande-partie-detruit-apres-un-incendie_6816347_3210.html",
+      "titolo": "Striscia di Gaza: Israele approva uno «schieramento pilota» della Forza internazionale incaricata di garantire la sicurezza nel territorio palestinese",
+      "titolo_originale": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien",
+      "sommario": "Prevista dal piano del presidente americano, questa forza deve contribuire in particolare alla smilitarizzazione del territorio palestinese, devastato dalla guerra distruttiva condotta da Israele dal 7 ottobre 2023. Non era chiaro, in un primo momento, quando avrebbe avuto luogo questo dispiegamento pilota.",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 14:37:53 +0100"
+      "data": "Sun, 29 Nov 2026 22:23:06 +0100"
     },
     {
-      "titolo": "IN DIRETTA, elezioni in Spagna: alle ore 14:00, affluenza del 45,7% secondo il Ministero dell'Interno",
-      "titolo_originale": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
-      "sommario": "Alle ultime elezioni generali, nel 2023, l'affluenza alle urne era del 40,84% alla stessa ora. Alle 18:00 aveva raggiunto il 53,1%.",
-      "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
+      "titolo": "IN DIRETTA, elezioni in Spagna: la destra vince le elezioni politiche, superando il Partito Socialista di Pedro Sánchez, e potrebbe governare con il sostegno dell'estrema destra",
+      "titolo_originale": "EN DIRECT, élections en Espagne : la droite remporte les législatives, devançant le Parti socialiste de Pedro Sanchez, et pourrait gouverner avec le soutien de l’extrême droite",
+      "sommario": "Il Partito Popolare potrebbe contare su 132 deputati e l’estrema destra di Vox su 52, superando così i 176 seggi necessari per raggiungere la maggioranza assoluta. Il Partito Socialista otterrebbe invece 116 seggi.",
+      "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 14:28:20 +0100"
+      "data": "Sun, 29 Nov 2026 21:56:43 +0100"
     },
     {
-      "titolo": "In Israele persistono «profonde divergenze» tra Benjamin Netanyahu e Gadi Eisenkot su un governo di unità nazionale",
-      "titolo_originale": "En Israël, de « profondes divergences » persistent entre Benyamin Nétanyahou et Gadi Eisenkot sur un gouvernement d’union",
-      "sommario": "Sabato sera, Benjamin Netanyahu ha proposto a Gadi Eisenkot di assumere per primo la guida di un governo di unità nazionale prima di cedergli il posto. Dopo il loro colloquio di domenica, un incontro previsto tra le delegazioni negoziali dei due partiti è stato annullato, secondo i media israeliani.",
-      "link": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html",
+      "titolo": "Hamas condanna le dichiarazioni del leader di un partito arabo israeliano che lo ha implicitamente definito \"terrorista\"",
+      "titolo_originale": "Le Hamas condamne les propos du chef d’un parti arabe israélien l’ayant implicitement qualifié de « terroriste »",
+      "sommario": "Le dichiarazioni di Mansour Abbas, che guida il partito islamista moderato RAAM, potrebbero rimuovere un ostacolo alla partecipazione del suo partito a una coalizione di governo guidata dal centrista Gadi Eisenkot, rivale del primo ministro uscente, Benjamin Netanyahu.",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/le-hamas-condamne-les-propos-du-chef-d-un-parti-arabe-israelien-l-ayant-implicitement-qualifie-de-terroriste_6816387_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 13:47:58 +0100"
+      "data": "Sun, 29 Nov 2026 21:33:46 +0100"
     },
     {
-      "titolo": "L'\"umiliazione\" di Sanae Takaichi a Shenzhen illustra l'isolamento diplomatico del Giappone",
-      "titolo_originale": "L’« humiliation » de Sanae Takaichi à Shenzhen illustre l’isolement diplomatique du Japon",
-      "sommario": "Identificata come conservatrice, contraria a qualsiasi forma di pentimento storico e promotrice di un rinnovamento militarista, la prima ministra giapponese si trova ad affrontare un deterioramento delle relazioni del suo Paese con la Cina, un inasprimento delle posizioni russe e un allontanamento da parte degli Stati Uniti.",
-      "link": "https://www.lemonde.fr/idees/article/2026/11/29/l-humiliation-de-sanae-takaichi-a-shenzhen-illustre-l-isolement-diplomatique-du-japon_6816338_3232.html",
+      "titolo": "In Yemen, la coalizione anti-houthi guidata da Riad conferma di aver colpito il porto di Ras Isa",
+      "titolo_originale": "Au Yémen, la coalition antihouthiste dirigée par Riyad confirme avoir frappé le port de Ras Isa",
+      "sommario": "La coalizione ha annunciato di aver intercettato tre missili da crociera e un drone del movimento pro-iraniano diretti verso l’ovest del Regno, regolarmente preso di mira dalla ripresa del conflitto nello Yemen la scorsa estate.",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/au-yemen-la-coalition-antihouthiste-dirigee-par-riyad-confirme-avoir-frappe-le-port-de-ras-isa_6816386_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 13:00:09 +0100"
+      "data": "Sun, 29 Nov 2026 21:24:35 +0100"
     },
     {
-      "titolo": "Oksana Mitrofanova, politologa: «L’Ucraina rappresenta già una delle principali poste in gioco delle elezioni presidenziali francesi»",
-      "titolo_originale": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
-      "sommario": "Le posizioni dei candidati Marine Le Pen e Jean-Luc Mélenchon non sono molto rassicuranti per Kiev, osserva la ricercatrice ucraina in un articolo sul \"Monde\", che ricorda al futuro capo dello Stato che la questione ucraina rappresenta una sfida esistenziale per la sicurezza europea.",
-      "link": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
+      "titolo": "Al largo della Mauritania, oltre 3.000 migranti soccorsi negli ultimi dieci giorni",
+      "titolo_originale": "Au large de la Mauritanie, plus de 3 000 migrants secourus au cours des dix derniers jours",
+      "sommario": "Negli ultimi anni, migliaia di persone sono morte o scomparse nel tentativo di raggiungere l'Europa via mare. Tuttavia, il fenomeno si è intensificato negli ultimi mesi, con un forte aumento del numero di partenze, in particolare dalle coste del Senegal e del Gambia.",
+      "link": "https://www.lemonde.fr/afrique/article/2026/11/29/au-large-de-la-mauritanie-plus-de-3-000-migrants-secourus-au-cours-des-dix-derniers-jours_6816385_3212.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 12:00:14 +0100"
+      "data": "Sun, 29 Nov 2026 21:11:00 +0100"
     },
     {
-      "titolo": "IN DIRETTA, guerra in Ucraina: Volodymyr Zelensky propone nuovamente di fermare i combattimenti sull'attuale linea del fronte per avviare i negoziati",
-      "titolo_originale": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky propose à nouveau d’arrêter les combats sur la ligne de front actuelle pour ouvrir des négociations",
-      "sommario": "In un estratto trasmesso domenica 29 novembre dal canale Al Jazeera, il presidente ucraino presenta questa proposta come un «enorme compromesso» da parte di Kiev.",
-      "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-volodymyr-zelensky-propose-a-nouveau-d-arreter-les-combats-sur-la-ligne-de-front-actuelle-pour-ouvrir-des-negociations_6816226_3210.html",
+      "titolo": "SpaceX smentisce il contenuto di un articolo del \"Washington Post\" secondo cui l'Iran avrebbe utilizzato Starlink nella guerra in Medio Oriente",
+      "titolo_originale": "SpaceX dément le contenu d’un article du « Washington Post » selon lequel l’Iran aurait utilisé Starlink dans la guerre au Moyen-Orient",
+      "sommario": "«Siamo chiari: non abbiamo alcuna prova, né interna né proveniente dal Pentagono, che indichi che Starlink sia stato utilizzato dalle forze iraniane», ha dichiarato l'azienda su X.",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 10:32:57 +0100"
+      "data": "Sun, 29 Nov 2026 20:08:16 +0100"
     },
     {
-      "titolo": "In Iraq, sette nuovi jihadisti francesi condannati all'ergastolo per la loro appartenenza all'ISIS",
-      "titolo_originale": "En Irak, sept nouveaux djihadistes français condamnés à la prison à perpétuité pour leur appartenance à l’EI",
-      "sommario": "Queste condanne rientrano nel processo di 47 islamisti radicali francesi trasferiti dalla Siria l’anno scorso, che è iniziato a settembre.",
-      "link": "https://www.lemonde.fr/international/article/2026/11/29/en-irak-sept-nouveaux-djihadistes-francais-condamnes-a-la-prison-a-perpetuite-pour-leur-appartenance-a-l-ei_6816328_3210.html",
+      "titolo": "Elezioni legislative in Spagna: il progetto del partito Vox, tra \"remigrazione\", priorità nazionale e deregolamentazione",
+      "titolo_originale": "Elections législatives en Espagne : le projet du parti Vox, entre « remigration », priorité nationale et déréglementation",
+      "sommario": "Già membro di quattro governi regionali al fianco dei conservatori del Partito Popolare, il partito di estrema destra guidato da Santiago Abascal spera di stringere un'alleanza simile a livello nazionale, a seguito delle elezioni di domenica 29 novembre.",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/elections-legislatives-en-espagne-le-projet-du-parti-vox-entre-remigration-priorite-nationale-et-dereglementation_6816380_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 10:21:25 +0100"
+      "data": "Sun, 29 Nov 2026 20:00:02 +0100"
     },
     {
-      "titolo": "\"Mahmoud Abbas è diventato il presidente della divisione palestinese e del rifiuto delle elezioni\"",
-      "titolo_originale": "« Mahmoud Abbas est devenu le président de la division palestinienne et du refus des élections »",
-      "sommario": "Il presidente palestinese, ormai novantenne, ha in gran parte dissipato l'eredità politica di Yasser Arafat, a cui è succeduto nel 2005.",
-      "link": "https://www.lemonde.fr/un-si-proche-orient/article/2026/11/29/mahmoud-abbas-est-devenu-le-president-de-la-division-palestinienne-et-du-refus-des-elections_6816286_6116995.html",
+      "titolo": "In Israele, un'inchiesta sull'uso di palestinesi come scudi umani da parte dell'esercito suscita reazioni ostili",
+      "titolo_originale": "En Israël, une enquête sur l’utilisation par l’armée de Palestiniens comme boucliers humains suscite des réactions hostiles",
+      "sommario": "Trasmesso dalla televisione pubblica israeliana nonostante i tentativi di censura, un documentario rivela l’entità del \"protocollo zanzara\" all'interno dell'esercito. Alcuni palestinesi sottoposti a questa pratica, che consiste nell'essere usati come scudi umani, hanno testimoniato al quotidiano \"Le Monde\".",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-une-enquete-sur-l-utilisation-de-palestiniens-comme-boucliers-humains-suscite-des-reactions-hostiles_6816377_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 29 Nov 2026 07:00:13 +0100"
+      "data": "Sun, 29 Nov 2026 19:30:00 +0100"
+    },
+    {
+      "titolo": "Nelle Filippine, i parenti delle vittime della guerra alla droga affrontano il processo Duterte: \"Quando si è poveri, è come se non si avessero diritti\"",
+      "titolo_originale": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
+      "sommario": "Mentre lunedì 30 novembre inizia dinanzi alla Corte penale internazionale il processo storico dell'ex presidente Rodrigo Duterte, le famiglie delle vittime della sua spietata lotta contro la droga, vulnerabili ed emarginate, sperano finalmente in un primo passo verso la giustizia.",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Sun, 29 Nov 2026 18:00:13 +0100"
+    },
+    {
+      "titolo": "Cile: quattordici atleti francesi arrestati per aver profanato un sito archeologico di oltre 600 anni nel deserto di Atacama",
+      "titolo_originale": "Chili : quatorze sportifs français arrêtés pour la profanation d’un site archéologique vieux de plus de 600 ans situé dans le désert d’Atacama",
+      "sommario": "Secondo la polizia, le persone arrestate stavano partecipando a una corsa nel deserto cileno e sono entrate illegalmente sulla collina sacra del Gigante di Tarapacà lunedì 23 novembre.",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/chili-quatorze-sportifs-francais-arretes-pour-la-profanation-d-un-site-archeologique_6816369_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Sun, 29 Nov 2026 17:58:12 +0100"
     },
     {
       "titolo": "Epstein e Deutsche Bank: \"I documenti hanno identificato pagamenti effettuati a favore di donne\"",
       "titolo_originale": "Epstein and Deutsche Bank: “The Filings Identfied Payments Made to Women”",
-      "sommario": "Documenti della Deutsche Bank mostrano che l'istituto finanziario ha elaborato molti più pagamenti per Jeffrey Epstein di quanto fosse noto in precedenza. Tutto ciò che la banca vedeva era un cliente con un \"patrimonio netto estremamente elevato\"",
+      "sommario": "Documenti della Deutsche Bank mostrano che l'istituto finanziario ha elaborato molti più pagamenti per Jeffrey Epstein di quanto fosse noto in precedenza. Tutto ciò che la banca vedeva era un cliente con un \"patrimonio netto ultra-elevato\"",
       "link": "https://www.spiegel.de/international/business/epstein-and-deutsche-bank-the-filings-identfied-payments-made-to-women-a-e8f529f6-c583-4c99-a432-d0684c6697d7#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -284,7 +284,7 @@
     {
       "titolo": "Il Summit di Shenzhen: Kevin Rudd mette in guardia dalla guerra a Taiwan",
       "titolo_originale": "The Summit in Shenzhen: Kevin Rudd Warns against War in Taiwan",
-      "sommario": "In un'intervista, l'ex primo ministro australiano mette in guardia sul fatto che Xi Jinping sta cercando di dominare la corsa all'intelligenza artificiale grazie alle sue dimensioni imponenti. Afferma inoltre che una presa di controllo di Taiwan da parte della Cina avrebbe conseguenze drastiche.",
+      "sommario": "In un'intervista, l'ex primo ministro australiano mette in guardia sul fatto che Xi Jinping sta cercando di dominare la corsa all'intelligenza artificiale grazie alle sue dimensioni imponenti. Afferma inoltre che un'invasione cinese di Taiwan avrebbe conseguenze drastiche.",
       "link": "https://www.spiegel.de/international/world/the-summit-in-shenzhen-kevin-rudd-warns-against-war-in-taiwan-a-b6ec4620-7c68-4896-a720-67b160598aec#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -311,25 +311,25 @@
     {
       "titolo": "L'attivista dell'opposizione bielorussa Sofia Sapega: \"Nelle carceri bielorusse fa freddo. Ghiaccia\"",
       "titolo_originale": "Belarus-Opposition Activist Sofia Sapega: “It’s Cold in the Belarusian Prisons. Freezing”",
-      "sommario": "Nel 2021, il volo Ryanair su cui viaggiava Sofia Sapega è stato dirottato su Minsk, in modo che lei e il suo fidanzato potessero essere arrestati dal regime bielorusso. Qui parla della sua vita da dissidente e di come la prigione l'abbia cambiata.",
+      "sommario": "Nel 2021, il volo Ryanair su cui viaggiava Sofia Sapega è stato dirottato a Minsk, in modo che lei e il suo fidanzato potessero essere arrestati dal regime bielorusso. Qui parla della sua vita da dissidente e di come la prigione l'abbia cambiata.",
       "link": "https://www.spiegel.de/international/europe/opposition-activist-sofia-sapega-its-cold-in-the-belarusian-prisons-freezing-a-fb4ea0a0-31e9-4c79-b01e-77e18a8c82a2#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
       "data": "Mon, 16 Nov 2026 13:27:00 +0100"
     },
     {
-      "titolo": "I diritti delle minoranze alle elezioni di metà mandato: un contraccolpo democratico ai diritti delle persone transgender",
+      "titolo": "I diritti delle minoranze nelle elezioni di metà mandato: un contraccolpo democratico ai diritti delle persone transgender",
       "titolo_originale": "Minority Rights in the Midterms: A Democratic Recoil from Transgender Rights",
-      "sommario": "In vista delle elezioni di midterm, i Repubblicani hanno inondato le onde radio di messaggi anti-transgender. In una svolta nuova e preoccupante, alcuni democratici hanno seguito l'esempio. La comunità LGBTQ+ dell'Ohio è divisa su come reagire.",
+      "sommario": "Prima delle elezioni di midterm, i Repubblicani hanno inondato le onde radio di messaggi anti-transgender. In una svolta nuova e preoccupante, alcuni democratici hanno seguito l'esempio. La comunità LGBTQ+ dell'Ohio è divisa su come reagire.",
       "link": "https://www.spiegel.de/international/world/minority-rights-in-the-midterms-a-democratic-recoil-from-transgender-rights-a-628f6205-c90b-421b-a564-58bbbac5a0e1#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
       "data": "Tue, 3 Nov 2026 10:43:00 +0100"
     },
     {
-      "titolo": "Crisi nello Yemen: \"È imperativo che le potenze mondiali difendano con risolutezza il diritto marittimo internazionale\"",
+      "titolo": "Crisi nello Yemen: \"È imperativo che le potenze mondiali difendano con determinazione il diritto marittimo internazionale\"",
       "titolo_originale": "Crisis in Yemen: \"Imperative that World Powers Resolutely Defend International Maritime Law\"",
-      "sommario": "Tutti i segnali indicano un'escalation. L'inviato speciale delle Nazioni Unite nello Yemen, Hans Grundberg, spiega quanto le due parti fossero state vicine alla pace un tempo – e quali siano ora le prospettive.",
+      "sommario": "Tutti i segnali indicano un'escalation. L'inviato speciale delle Nazioni Unite in Yemen, Hans Grundberg, spiega quanto le due parti fossero state una volta vicine alla pace e quali siano ora le prospettive.",
       "link": "https://www.spiegel.de/international/world/crisis-in-yemen-imperative-that-world-powers-resolutely-defend-international-maritime-law-a-46cd5da6-a026-495d-9f55-3f137c6814ee#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -354,9 +354,9 @@
       "data": "Sun, 11 Oct 2026 22:08:00 +0200"
     },
     {
-      "titolo": "\"Segreti di Stato sfruttati per profitto\": i servizi segreti tedeschi scossi dall'arresto per spionaggio dell'ex capo",
+      "titolo": "\"Segreti di Stato sfruttati a scopo di lucro\": i servizi segreti tedeschi scossi dall'arresto per spionaggio dell'ex capo",
       "titolo_originale": "\"Exploited State Secrets for Profit\": German Intelligence Rocked by Espionage Arrest of Former Chief",
-      "sommario": "L'arresto dell'ex capo del BND August Hanning ha scosso il mondo dei servizi segreti. Eppure, l'attività di consulenza discutibile di Hanning non era un segreto. I servizi segreti tedeschi hanno un problema sistemico?",
+      "sommario": "L'arresto dell'ex capo del BND August Hanning ha scosso il mondo dei servizi segreti. Eppure, il discutibile lavoro di consulenza di Hanning non era un segreto. I servizi segreti tedeschi hanno un problema sistemico?",
       "link": "https://www.spiegel.de/international/germany/exploited-state-secrets-for-profit-german-intelligence-rocked-by-espionage-arrest-of-former-chief-a-06a62002-0fc7-4bc0-b7c7-5e6e9c829d0f#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -408,49 +408,130 @@
       "data": "Sat, 28 Nov 2026 17:15:22 +0100"
     },
     {
-      "titolo": "L'Anm: 'Non si può avere paura delle indagini, anche quando gli effetti sono devastanti'",
-      "titolo_originale": "L'Anm: 'Non si può avere paura delle indagini, anche quando gli effetti sono devastanti'",
-      "sommario": "Il segretario generale Maruotti: 'Consapevoli dei pericoli e del potere che esercitiamo sulle vite dei cittadini'",
+      "titolo": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
+      "titolo_originale": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
+      "sommario": "Affluenza storica al 78%. 'Feijoo sarà premier', Sanchez sconfitto",
+      "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
+      "fonte": "ANSA",
+      "lingua_originale": "it",
+      "data": "Mon, 30 Nov 2026 00:25:54 +0100"
+    },
+    {
+      "titolo": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
+      "titolo_originale": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
+      "sommario": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
+      "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+      "fonte": "ANSA",
+      "lingua_originale": "it",
+      "data": "Mon, 30 Nov 2026 00:04:42 +0100"
+    },
+    {
+      "titolo": "L'Italia batte la Spagna e vince la Coppa Davis LE FOTO",
+      "titolo_originale": "L'Italia batte la Spagna e vince la Coppa Davis LE FOTO",
+      "sommario": "È il quarto successo consecutivo per gli azzurri. Decisiva la vittoria nel doppio di Musetti e Vavassori contro Alcaraz e Granollers",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/litalia-batte-la-spagna-e-vince-la-coppa-davis-le-foto_7dd75615-d982-4935-8e0d-81d0135ef0b0.html",
+      "fonte": "ANSA",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 23:41:21 +0100"
+    },
+    {
+      "titolo": "L'Anm: 'Contro i protagonismi, ma non si può avere paura delle indagini'",
+      "titolo_originale": "L'Anm: 'Contro i protagonismi, ma non si può avere paura delle indagini'",
+      "sommario": "'Anche quando gli effetti sono devastanti. Non c'è guerra tra le Procure sul caso De Gennaro'",
       "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/la-mozione-dellanm-no-ai-giudizi-anticipati-si-rifiuti-il-protagonismo_3387b0fe-aca4-4126-932a-90914bfb3866.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 14:45:56 +0100"
+      "data": "Sun, 29 Nov 2026 18:30:26 +0100"
     },
     {
-      "titolo": "Parte la finale di Coppa Davis, in campo Musetti e Jodar Sinner assente",
-      "titolo_originale": "Parte la finale di Coppa Davis, in campo Musetti e Jodar Sinner assente",
-      "sommario": "La formazione ufficiale, in finale Cobolli schierato contro Alcaraz nel secondo match",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/coppa-davis-in-finale-cobolli-schierato-contro-alcaraz-nel-secondo-match_7dd75615-d982-4935-8e0d-81d0135ef0b0.html",
-      "fonte": "ANSA",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 15:53:05 +0100"
-    },
-    {
-      "titolo": "Serie A: In campo Sassuolo-Napoli 0-0 DIRETTA",
-      "titolo_originale": "Serie A: In campo Sassuolo-Napoli 0-0 DIRETTA",
-      "sommario": "Contro il Napoli D'Aversa dovrebbe affidarsi al 4-3-3",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/29/serie-a-sassuolo-napoli-in-campo-diretta_fe1a706c-c6f5-4cc6-96df-95c331eeca3c.html",
-      "fonte": "ANSA",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 15:54:53 +0100"
-    },
-    {
-      "titolo": "In Spagna affluenza al 45,54% alle 14.00, in serata i risultati provvisori del voto",
-      "titolo_originale": "In Spagna affluenza al 45,54% alle 14.00, in serata i risultati provvisori del voto",
-      "sommario": "Si rinnovano Congresso e Senato. Urne dalle 9 alle 20. Sanchez fra i primi a votare a Madrid: 'Partecipazione epica'",
-      "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/in-spagna-seggi-aperti-per-le-elezioni-politiche_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
-      "fonte": "ANSA",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 15:54:12 +0100"
-    },
-    {
-      "titolo": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale",
-      "titolo_originale": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale",
-      "sommario": "Il leader di Change bloc invita il premier uscente a creare un governo di unità nazionale sulla base delle linee programmatiche",
+      "titolo": "Israele, Eisenkot non abbocca: 'Il Likud di Netanyahu si unisca al governo fatto'",
+      "titolo_originale": "Israele, Eisenkot non abbocca: 'Il Likud di Netanyahu si unisca al governo fatto'",
+      "sommario": "'Alla Knesset giovedì'. Herzog invita premier e procura a un'intesa sul processo",
       "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 14:27:44 +0100"
+      "data": "Sun, 29 Nov 2026 20:12:56 +0100"
+    },
+    {
+      "titolo": "Trionfo Italia, è la quarta Davis consecutiva. Musetti-Vavassori decisivi sulla Spagna",
+      "titolo_originale": "Trionfo Italia, è la quarta Davis consecutiva. Musetti-Vavassori decisivi sulla Spagna",
+      "sommario": "Il trionfo azzurro nell’Arena di Bologna è il successo della squadra contro le individualità e il numero tre del mondo, la star Alcaraz. La dedica del gruppo a Berrettini",
+      "link": "https://bologna.repubblica.it/sport/2026/11/29/news/david_trionfo_italia_quarta_vittoria_alzaraz_spagna_musetti_vavassori_cobolli_berrettini-425759702/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 22:13:21 +0000"
+    },
+    {
+      "titolo": "Benedetto doppio, più un formidabile Musetti",
+      "titolo_originale": "Benedetto doppio, più un formidabile Musetti",
+      "sommario": "La rubrica ‘Monday’s Net”",
+      "link": "https://www.repubblica.it/sport/rubriche/monday-s-net/2026/11/29/news/doppio_coppa_davis_vittoria_italia-425759701/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 22:13:19 +0000"
+    },
+    {
+      "titolo": "La Davis è il capolavoro di Volandri, ufficiale quieto",
+      "titolo_originale": "La Davis è il capolavoro di Volandri, ufficiale quieto",
+      "sommario": "Quarto successo di fila per il capitano azzurro, sempre presente nei trionfi della Nazionale del tennis",
+      "link": "https://www.repubblica.it/sport/tennis/2026/11/29/news/davis_volandri_capolavoro_quarta_vittoria-425759700/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 22:13:18 +0000"
+    },
+    {
+      "titolo": "Lorenzo Musetti, la Juve, il garage degli inizi, i tatuaggi: chi è la stella della Davis",
+      "titolo_originale": "Lorenzo Musetti, la Juve, il garage degli inizi, i tatuaggi: chi è la stella della Davis",
+      "sommario": "Tutte le curiosità sul protagonista assoluto della quarta Davis italiana",
+      "link": "https://www.repubblica.it/sport/tennis/2026/11/29/news/lorenzo_musetti_davis_juve_musica_tatuaggi_chi_e_curiosita-425759660/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 21:59:51 +0000"
+    },
+    {
+      "titolo": "Stefano De Martino da Fazio: “Ho scelto canzoni bellissime. Nelle difficoltà penso a Carlo Conti”",
+      "titolo_originale": "Stefano De Martino da Fazio: “Ho scelto canzoni bellissime. Nelle difficoltà penso a Carlo Conti”",
+      "sommario": "Lo showman, conduttore e direttore artistico del festival di Sanremo, ospite a “Che tempo che fa”, racconta il lavoro di preparazione e la scelta dei brani: “Mi emoziono con questa musica, sono mesi che piango, canto e rido. Spero che diventerà la vostra colonna sonora”",
+      "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/11/29/news/stefano_de_martino_ospite_fabio_fazio_ho_scelto_canzoni_bellissime-425759653/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 21:58:09 +0000"
+    },
+    {
+      "titolo": "Kolo Muani espulso dopo 5’ in Como-Juventus: cosa è successo",
+      "titolo_originale": "Kolo Muani espulso dopo 5’ in Como-Juventus: cosa è successo",
+      "sommario": "Rosso diretto all’attaccante francese per un fallo di reazione su Valle",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/2026/11/29/news/kolo_muani_espulsione_como_juventus_cosa_e_successo-425759470/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 20:07:31 +0000"
+    },
+    {
+      "titolo": "Il record dei 300 ultra miliardari svizzeri: un patrimonio che supera l’intero Pil del Paese",
+      "titolo_originale": "Il record dei 300 ultra miliardari svizzeri: un patrimonio che supera l’intero Pil del Paese",
+      "sommario": "È la prima volta nella storia: le loro fortune superano i mille miliardi di euro. In cima alla classifica svetta il “capitano” Gianluigi Aponte, proprietario di Msc, con circa 40 miliardi di franchi",
+      "link": "https://www.repubblica.it/economia/2026/11/29/news/svizzera_300_miliardari_ricchezza_intero_pil_paese-425759113/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 16:44:27 +0000"
+    },
+    {
+      "titolo": "Crans, i vicini del Constellation: “No a foto delle vittime sulla facciata”. La rabbia dei genitori",
+      "titolo_originale": "Crans, i vicini del Constellation: “No a foto delle vittime sulla facciata”. La rabbia dei genitori",
+      "sommario": "“I nostri figli sono indegni?”: la protesta delle famiglie dei ragazzi scomparsi nell’incendio di Capodanno. Bocciato il loro progetto alternativo per il memoriale al posto del locale andato a fuoco",
+      "link": "https://milano.repubblica.it/cronaca/2026/11/29/news/crans_polemica_palazzo_constellation_foto_vittime_facciata-425759104/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 16:29:45 +0000"
+    },
+    {
+      "titolo": "Pietro Ceccatelli muore a 21 anni: addio a una promessa dell’atletica",
+      "titolo_originale": "Pietro Ceccatelli muore a 21 anni: addio a una promessa dell’atletica",
+      "sommario": "Il velocista sardo è stato trovato senza vita a Capoterra: era giunto 6° nei 60 ai campionati italiani U18 2022",
+      "link": "https://www.repubblica.it/sport/vari/2026/11/29/news/pietro_ceccatelli_morto_21_anni_atletica-425759079/",
+      "fonte": "Repubblica",
+      "lingua_originale": "it",
+      "data": "Sun, 29 Nov 2026 16:19:53 +0000"
     },
     {
       "titolo": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi",
@@ -462,288 +543,261 @@
       "data": "Sun, 29 Nov 2026 14:01:55 +0000"
     },
     {
-      "titolo": "Fernandez vince a Valencia nell’ultima di Marquez. Bezzecchi secondo nella generale",
-      "titolo_originale": "Fernandez vince a Valencia nell’ultima di Marquez. Bezzecchi secondo nella generale",
-      "sommario": "L’Aprilia si aggiudica il primo titolo costruttori della sua storia nell’ultimo gp della stagione",
-      "link": "https://www.repubblica.it/sport/moto-gp/2026/11/29/news/moto_gp_marquez_bezzecchi_valencia_gara_ducati_aprilia-425758888/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 13:45:04 +0000"
-    },
-    {
-      "titolo": "Royal Family, re Carlo e Harry “si sono incontrati in gran segreto” in Scozia",
-      "titolo_originale": "Royal Family, re Carlo e Harry “si sono incontrati in gran segreto” in Scozia",
-      "sommario": "Il sovrano avrebbe invitato a Balmoral il secondogenito, tornato di recente a vivere in Inghilterra con Meghan e i figli, per un faccia a faccia da soli. Ecco a che punto sono le prove di riconciliazione",
-      "link": "https://www.repubblica.it/esteri/2026/11/29/news/harry_re_carlo_incontro_segreto_scozia-425758824/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 12:24:56 +0000"
-    },
-    {
-      "titolo": "Feijóo, alle elezioni spagnole il grigio funzionario stavolta è pronto a coronare il suo sogno",
-      "titolo_originale": "Feijóo, alle elezioni spagnole il grigio funzionario stavolta è pronto a coronare il suo sogno",
-      "sommario": "Presidente del Partido Popular dal 2022, di sé racconta di non essere un politico che balla e canta ma di essere un ottimo amministratore. Dopo aver mancato la Moncloa nel 2023, ci riprova",
-      "link": "https://www.repubblica.it/esteri/2026/11/29/news/alberto_nunez_feijoo_pp_elezioni_spagna-425758769/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 11:35:04 +0000"
-    },
-    {
-      "titolo": "Abascal, l’erede della dittatura spagnola che vuole la remigrazione ed è nemico dei diritti",
-      "titolo_originale": "Abascal, l’erede della dittatura spagnola che vuole la remigrazione ed è nemico dei diritti",
-      "sommario": "Dopo aver fondato Vox nel 2013, ha trasformato una formazione marginale in una delle principali forze dell’ultradestra spagnola. Erede politico del fascismo franchista e nemico delle autonomie locali. Ha come amici e modelli Giorgia Meloni, Matteo Salvini, Donald Trump e Javier Milei",
-      "link": "https://www.repubblica.it/esteri/2026/11/29/news/santiago_abascal_vox_elezioni_spagna-425758747/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 11:22:38 +0000"
-    },
-    {
-      "titolo": "Gaffe del presidente della Fia, Ben Sulayem: “È più pericoloso il Qatar del Messico o del Brasile?”",
-      "titolo_originale": "Gaffe del presidente della Fia, Ben Sulayem: “È più pericoloso il Qatar del Messico o del Brasile?”",
-      "sommario": "Le telecamere hanno catturato la battuta di pessimo gusto del dirigente emiratino mentre parlava con Norris e Russel dei pericoli nel Paese dove è in corso il week end di F1",
-      "link": "https://www.repubblica.it/sport/formulauno/2026/11/29/news/gaffe_presidente_fia_qatar_pericoli_messico-425758703/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 10:49:39 +0000"
-    },
-    {
-      "titolo": "Sánchez, il leader spagnolo dalle sette vite: modello internazionale indebolito dagli scandali",
-      "titolo_originale": "Sánchez, il leader spagnolo dalle sette vite: modello internazionale indebolito dagli scandali",
-      "sommario": "Dalla caduta alla guida del Psoe alla riconquista della segreteria, fino alla mozione di censura che nel 2018 lo portò alla Moncloa: otto anni di crisi, scandali e battaglie politiche. Ora il leader socialista cerca un'altra rimonta",
-      "link": "https://www.repubblica.it/esteri/2026/11/29/news/pedro_sanchez_psoe_elezioni_spagna-425758698/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 10:48:41 +0000"
-    },
-    {
-      "titolo": "“Teheran ha usato Starlink per colpire gli Usa, Musk furioso”: la rivelazione del Washington Post",
-      "titolo_originale": "“Teheran ha usato Starlink per colpire gli Usa, Musk furioso”: la rivelazione del Washington Post",
-      "sommario": "Lo scorso marzo l’Iran avrebbe utilizzato il sistema negli attacchi contro le forze statunitensi. Il Ceo di SpaceX era anche furioso per il fatto che il Pentagono avesse impiegato droni a senso unico con il sistema Starshield, più economico e progettato esclusivamente per operazioni terrestri",
-      "link": "https://www.repubblica.it/esteri/2026/11/29/news/iran_uso_starlink_colpire_usa_musk_furioso-425758675/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 10:32:04 +0000"
-    },
-    {
-      "titolo": "Perché durante la pandemia il Dna degli adolescenti è invecchiato più rapidamente",
-      "titolo_originale": "Perché durante la pandemia il Dna degli adolescenti è invecchiato più rapidamente",
-      "sommario": "I ricercatori hanno scoperto che il Covid ha lasciato tracce biologiche negli adolescenti, le cui cellule sono invecchiate a un ritmo particolarmente rapido. Il quotidiano tedesco Welt: i risultati indicano una possibile causa",
-      "link": "https://www.repubblica.it/esteri/dossier/lena/2026/11/29/news/covid_pandemia_stress_invecchiamento_dna_adolescenti_continental_breakfast-425758565/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 09:12:09 +0000"
-    },
-    {
-      "titolo": "Elezioni in Spagna, le news in diretta. Affluenza alle urne al 45%, superata quella del 2023",
-      "titolo_originale": "Elezioni in Spagna, le news in diretta. Affluenza alle urne al 45%, superata quella del 2023",
-      "sommario": "Testa a testa tra Partito popolare (Pp) e Partito socialista (Psoe) nelle ultime rilevazioni pubblicate prima del voto alle politiche. Alle 22:30 saranno comunicati i risultati provvisori",
-      "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/elezioni_spagna_2026_sanchez_feijoo_abascal_risultati-425758037/",
-      "fonte": "Repubblica",
-      "lingua_originale": "it",
-      "data": "Sun, 29 Nov 2026 09:00:00 +0000"
-    },
-    {
-      "titolo": "L'India aumenterà i seggi del Lok Sabha del 50%: quali sono le implicazioni?",
-      "titolo_originale": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
-      "sommario": "Il Parlamento indiano terrà una sessione speciale il 30 novembre per discutere la nuova proposta del governo.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
+      "titolo": "Il Partito Popolare conservatore spagnolo festeggia la vittoria elettorale",
+      "titolo_originale": "Spain’s conservative People’s Party celebrates election victory",
+      "sommario": "I sostenitori del Partito Popolare conservatore spagnolo festeggiano a Madrid, dopo aver ottenuto la vittoria insieme all'estrema destra di Vox.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 14:48:38 +0000"
+      "data": "Sun, 29 Nov 2026 23:19:13 +0000"
     },
     {
-      "titolo": "La Francia sprofonda nella recessione: cosa succederà all'economia in difficoltà con l'avvicinarsi delle elezioni?",
-      "titolo_originale": "France slips into recession: What next for ailing economy as elections loom",
-      "sommario": "L'INSEE, l'Istituto nazionale di statistica e studi economici francese, ha rilevato una contrazione dell'economia pari allo 0,2%.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
+      "titolo": "I fan della Formula 1 affermano che \"vale la pena spendere i soldi\"",
+      "titolo_originale": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+      "sommario": "I tifosi di Formula 1 hanno dichiarato ad Al Jazeera che il costo per assistere al Gran Premio del Qatar di quest'anno è stato \"ragionevole\".",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 14:40:04 +0000"
+      "data": "Sun, 29 Nov 2026 23:08:20 +0000"
     },
     {
-      "titolo": "La valuta iraniana raggiunge il nuovo e preoccupante traguardo di 3 milioni di rial per dollaro",
-      "titolo_originale": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
-      "sommario": "Il governo iraniano ha stampato denaro per colmare i buchi di bilancio, nel contesto della crisi economica.",
-      "link": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+      "titolo": "Trump plaude alla sconfitta elettorale del Primo Ministro spagnolo Sánchez definendola una \"ottima notizia\"",
+      "titolo_originale": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+      "sommario": "Il presidente degli Stati Uniti Donald Trump ha accolto con favore la sconfitta elettorale del primo ministro spagnolo Pedro Sánchez.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 13:45:06 +0000"
+      "data": "Sun, 29 Nov 2026 22:59:53 +0000"
     },
     {
-      "titolo": "\"La guerra può finire domani\": la coalizione guidata dall'Arabia Saudita esorta gli Houthi ad aderire al piano dell'ONU",
-      "titolo_originale": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-      "sommario": "Il portavoce della coalizione guidata dall'Arabia Saudita, Turki al-Maliki, afferma che \"la soluzione migliore è quella politica\".",
-      "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+      "titolo": "Bukele minaccia i membri delle gang haitiane se non si arrendono",
+      "titolo_originale": "Bukele threatens Haitian gang members if they do not surrender",
+      "sommario": "Il presidente salvadoregno intima alle gang di disarmarsi e di restituire i tecnici scomparsi, altrimenti \"ciò che accadrà dopo non sarà piacevole\".",
+      "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 13:40:35 +0000"
+      "data": "Sun, 29 Nov 2026 22:18:21 +0000"
     },
     {
-      "titolo": "Arsenal - Manchester City IN DIRETTA: Premier League",
-      "titolo_originale": "Arsenal vs Manchester City LIVE: Premier League",
-      "sommario": "Segui gli aggiornamenti sulla partita di Premier League, compresi i preparativi, le analisi e la cronaca testuale in diretta dell'incontro.",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league?traffic_source=rss",
+      "titolo": "\"Manifestamente falso\": SpaceX nega le accuse secondo cui l'Iran avrebbe utilizzato Starlink per attaccare gli Stati Uniti",
+      "titolo_originale": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "sommario": "La società aerospaziale ha chiesto al Washington Post di ritrattare, sostenendo che l'articolo pubblicato non fosse veritiero.",
+      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 13:30:00 +0000"
+      "data": "Sun, 29 Nov 2026 21:14:23 +0000"
     },
     {
-      "titolo": "Eisenkot e Netanyahu si incontrano: riusciranno a trovare un accordo per un governo di unità nazionale?",
-      "titolo_originale": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-      "sommario": "I colloqui si svolgono un mese dopo le elezioni del 27 ottobre, che non hanno permesso a nessun blocco politico di ottenere la maggioranza necessaria per formare il governo.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+      "titolo": "I tifosi di calcio egiziani rendono omaggio alle vittime della tragedia stradale",
+      "titolo_originale": "Egypt football fans pay tribute to victims of road tragedy",
+      "sommario": "I tifosi dell'Al Ahly hanno recitato versetti del Sacro Corano in memoria delle vittime dell'incidente sulla circonvallazione del Cairo.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 13:26:13 +0000"
+      "data": "Sun, 29 Nov 2026 21:13:20 +0000"
     },
     {
-      "titolo": "Le persone scomparse in Sudan: gli sfollamenti e le detenzioni separano le famiglie",
-      "titolo_originale": "Sudan’s disappeared: Displacement and detentions tear families apart",
-      "sommario": "Migliaia di sudanesi sono scomparsi in una guerra che ha diviso il Paese.",
-      "link": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+      "titolo": "Il nuovo campione Kimi Antonelli riuscirà a superare la leggenda della F1 Lewis Hamilton?",
+      "titolo_originale": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "sommario": "Kimi Antonelli, il più giovane campione del mondo di Formula 1, ha vinto domenica il Gran Premio del Qatar.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 13:14:03 +0000"
+      "data": "Sun, 29 Nov 2026 20:55:32 +0000"
     },
     {
-      "titolo": "Mentre gli Houthi avanzano verso Aden, un'altra via di soccorso per lo Yemen è a rischio",
-      "titolo_originale": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-      "sommario": "Aden, la capitale provvisoria del governo e il centro di distribuzione degli aiuti nello Yemen, potrebbe essere la prossima linea del fronte.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+      "titolo": "Uomini armati uccidono 11 minatori di carbone nel Pakistan sud-occidentale",
+      "titolo_originale": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "sommario": "Gli omicidi nella provincia del Belucistan si verificano nel contesto di un'ondata di violenza contro i lavoratori nella regione ricca di risorse.",
+      "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 13:12:25 +0000"
+      "data": "Sun, 29 Nov 2026 20:17:47 +0000"
     },
     {
-      "titolo": "Fiamme si levano da una nave in fiamme vicino allo Stretto di Hormuz",
-      "titolo_originale": "Flames rise from burning ship near Strait of Hormuz",
-      "sommario": "I video pubblicati online mostrano le fiamme che si levano da una nave in fiamme al largo della costa dell'Oman, vicino allo Stretto di Hormuz.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+      "titolo": "Eisenkot minimizza la prospettiva di formare un governo di unità nazionale con Netanyahu",
+      "titolo_originale": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+      "sommario": "I due tengono un incontro \"in tono professionale\" dopo che Netanyahu si è offerto di rinunciare temporaneamente al potere in un governo di unità nazionale israeliano.",
+      "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 12:55:00 +0000"
+      "data": "Sun, 29 Nov 2026 20:16:24 +0000"
     },
     {
-      "titolo": "La Bosnia-Erzegovina espelle quattro cittadini iraniani sospettati di spionaggio",
-      "titolo_originale": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
-      "sommario": "Tre dei quattro iraniani hanno lo status diplomatico presso l'ambasciata iraniana a Sarajevo.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+      "titolo": "L'AIPAC sta perdendo potere negli Stati Uniti?",
+      "titolo_originale": "Is AIPAC losing power in the US?",
+      "sommario": "Marc Lamont Hill parla con Eli Clifton del declino del potere dell'AIPAC nelle elezioni statunitensi.",
+      "link": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 29 Nov 2026 12:50:44 +0000"
+      "data": "Sun, 29 Nov 2026 20:00:00 +0000"
     },
     {
-      "titolo": "I conservatori non dovrebbero riparare i danni causati dall'USAID con i soldi dei contribuenti — CEO del Fondo russo per gli investimenti diretti (RDIF)",
-      "titolo_originale": "Conservatives should not repair damage from USAID with taxpayer money — RDIF CEO",
-      "sommario": "È così che Kirill Dmitriev ha commentato un post di Elon Musk, in cui quest'ultimo affermava che l'USAID aveva corrotto migliaia di giornalisti utilizzando i soldi dei contribuenti americani.",
-      "link": "https://tass.com/politics/2226631",
+      "titolo": "Le truppe regolari della NATO in Ucraina aumenterebbero i rischi di uno scontro del blocco con la Russia — Lavrov",
+      "titolo_originale": "Regular NATO troops in Ukraine to raise risks of bloc’s confrontation with Russia — Lavrov",
+      "sommario": "Il ministro degli Esteri russo ha fatto riferimento alle decisioni prese dalla Coalizione dei Volonterosi di avviare le esercitazioni di un \"contingente della forza multinazionale per l'Ucraina\"",
+      "link": "https://tass.com/politics/2226739",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 17:22:54 +0300"
+      "data": "Mon, 30 Nov 2026 01:13:01 +0300"
     },
     {
-      "titolo": "Oltre 60 feriti negli scontri del Giorno dell'Indipendenza albanese",
-      "titolo_originale": "Over 60 people injured in riots on Albania’s Independence Day",
-      "sommario": "Tra le 61 persone che hanno chiesto assistenza medica c'erano 25 agenti di polizia",
-      "link": "https://tass.com/emergencies/2226627",
+      "titolo": "Il Partito Popolare è sulla buona strada per vincere le elezioni in Spagna",
+      "titolo_originale": "Conservative party on track to win Spain’s elections",
+      "sommario": "Pertanto, il partito potrebbe ottenere da 131 seggi nella camera bassa del parlamento, composta da 350 seggi.",
+      "link": "https://tass.com/world/2226719",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 16:49:09 +0300"
+      "data": "Sun, 29 Nov 2026 23:51:00 +0300"
     },
     {
-      "titolo": "L'AIEA non può chiedere l'accesso ai siti nucleari iraniani finché non condanna gli attacchi — Direttore dell'AEOI",
-      "titolo_originale": "IAEA cannot demand access to Iranian nuke sites until it condemns attacks — AEOI chief",
-      "sommario": "Secondo il capo dell'Organizzazione per l'energia atomica dell'Iran, Mohammad Eslami, la Repubblica ha costruito i suoi impianti nucleari sottoterra non per motivi di segretezza, ma a causa della loro vulnerabilità.",
-      "link": "https://tass.com/world/2226625",
+      "titolo": "Il Primo Ministro armeno si dichiara pronto a dimettersi e a indire le elezioni se non si terrà il referendum sulla Costituzione",
+      "titolo_originale": "Armenian PM says ready to resign, call election, if referendum on constitution is not held",
+      "sommario": "Nikol Pashinyan ha dichiarato che avrebbe indetto nuove elezioni parlamentari",
+      "link": "https://tass.com/world/2226713",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 16:19:17 +0300"
+      "data": "Sun, 29 Nov 2026 23:30:00 +0300"
     },
     {
-      "titolo": "Le armi russe sono molto utili per il Myanmar — Presidente",
-      "titolo_originale": "Russian weapons very helpful for Myanmar — President",
-      "sommario": "Il Myanmar sta acquistando armi in modo proattivo per sostenere la sicurezza nazionale, ha dichiarato Ming Aung Hlaing",
-      "link": "https://tass.com/world/2226621",
+      "titolo": "Il candidato indipendente Stoianoglo in testa alle elezioni per la carica di capo della Gagauzia",
+      "titolo_originale": "Independent candidate Stoianoglo leading election of Gagauzia head",
+      "sommario": "Il suo avversario, il candidato del Partito dei Socialisti Fiodor Gagauz, sta ottenendo il 45,9% dei voti",
+      "link": "https://tass.com/world/2226711",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 15:42:56 +0300"
+      "data": "Sun, 29 Nov 2026 23:11:28 +0300"
     },
     {
-      "titolo": "La Russia ha dato vita a una tendenza all'uso dell'intelligenza artificiale e della robotizzazione nella produzione di carri armati",
-      "titolo_originale": "Russia formed trend to use AI, robotization in tanks productions",
-      "sommario": "Alexander Potapov, CEO di Uralvagonzavod, ha dichiarato che i nuovi sviluppi dell'azienda vengono realizzati sulla base di un approccio digitale",
-      "link": "https://tass.com/economy/2226619",
+      "titolo": "Gli Houthi affermano di aver attaccato gli impianti di trattamento del gas e il porto di Gedda",
+      "titolo_originale": "Houthis say they attacked gas treatment facilities, Jeddah port",
+      "sommario": "Oltre a ciò, i ribelli hanno attaccato un battaglione delle comunicazioni della Guardia Nazionale a Riad e un radar a Khamis Mushait.",
+      "link": "https://tass.com/world/2226709",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 15:01:21 +0300"
+      "data": "Sun, 29 Nov 2026 23:03:01 +0300"
     },
     {
-      "titolo": "Il fatturato commerciale tra Azerbaigian e Russia è diminuito di oltre 1,4 volte nei primi 10 mesi del 2023",
-      "titolo_originale": "Azerbaijani-Russian trade turnover down more than 1.4 times in 10M 2026",
-      "sommario": "È ammontato a 3,008 miliardi di dollari",
-      "link": "https://tass.com/economy/2226617",
+      "titolo": "Prima di ampliare il formato dei colloqui, la Russia vuole conoscere la posizione dell'UE — Portavoce del Cremlino",
+      "titolo_originale": "Before expanding format of talks, Russia wants to know EU’s position — Kremlin spokesman",
+      "sommario": "Secondo il portavoce del presidente russo Dmitry Peskov, gli europei hanno dichiarato di essere disposti a partecipare solo a colloqui trilaterali sull'Ucraina, trasformandoli in un formato quadrilaterale.",
+      "link": "https://tass.com/politics/2226707",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 14:52:55 +0300"
+      "data": "Sun, 29 Nov 2026 22:52:29 +0300"
     },
     {
-      "titolo": "Il tasso di cambio del dollaro in Iran raggiunge per la prima volta i 3 milioni di rial – sito web",
-      "titolo_originale": "Dollar rate in Iran first time hit 3 mln rials — website",
-      "sommario": "Nell'ultima settimana, il dollaro ha guadagnato quasi il 12% sul mercato libero",
-      "link": "https://tass.com/economy/2226611",
+      "titolo": "La Russia è pronta a continuare ad attuare iniziative umanitarie con gli ucraini — Cremlino",
+      "titolo_originale": "Russia ready to continue implementing humanitarian initiatives with Ukrainians — Kremlin",
+      "sommario": "Dmitrij Peskov, portavoce del presidente russo, ha seguito l'esempio della missione di Alyoshki",
+      "link": "https://tass.com/politics/2226703",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 14:30:57 +0300"
+      "data": "Sun, 29 Nov 2026 22:23:15 +0300"
     },
     {
-      "titolo": "Putin ha trovato AI Journey davvero interessante — Cremlino",
-      "titolo_originale": "Putin found AI Journey really interesting — Kremlin",
-      "sommario": "Il Presidente russo non ha risparmiato tempo alla conferenza AI Journey, nonostante un numero enorme di questioni lo attendesse in seguito al Cremlino, ha affermato il Presidente russo.",
-      "link": "https://tass.com/politics/2226609",
+      "titolo": "L'Europa cerca di preservare le cause profonde del conflitto in Ucraina – Portavoce del Cremlino",
+      "titolo_originale": "Europe seeks to preserve root causes of conflict in Ukraine — Kremlin spokesman",
+      "sommario": "Gli europei stanno progettando di schierare le proprie truppe sul territorio ucraino, ha dichiarato il portavoce del presidente russo Dmitry Peskov.",
+      "link": "https://tass.com/politics/2226701",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 14:19:51 +0300"
+      "data": "Sun, 29 Nov 2026 22:13:54 +0300"
     },
     {
-      "titolo": "La Russia aumenterà le importazioni di carburante dai paesi della CSI e da quelli non appartenenti alla CSI – Novak",
-      "titolo_originale": "Russia to boost fuel imports from CIS, non-CIS countries — Novak",
-      "sommario": "La Russia prevede di aumentare le forniture di carburante al mercato interno attraverso una produzione supplementare, ha dichiarato il vice primo ministro",
-      "link": "https://tass.com/economy/2226607",
+      "titolo": "La Russia vuole la pace, Putin è aperto ai colloqui per una soluzione – Portavoce del Cremlino",
+      "titolo_originale": "Russia wants peace, Putin open to settlement talks — Kremlin spokesman",
+      "sommario": "Il presidente Putin è aperto ai contatti con gli europei, ha dichiarato Dmitry Peskov",
+      "link": "https://tass.com/politics/2226693",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 13:59:34 +0300"
+      "data": "Sun, 29 Nov 2026 22:10:54 +0300"
     },
     {
-      "titolo": "Le parole del ministro degli Esteri tedesco sulla Russia dimostrano una \"profonda ignoranza\" – Cremlino",
-      "titolo_originale": "German Foreign Minister’s words on Russia show ‘profound ignorance’ — Kremlin",
-      "sommario": "\"Spero che questo sia stato in qualche modo estrapolato dal contesto e distorto\", ha sottolineato il portavoce del Cremlino Dmitry Peskov.",
-      "link": "https://tass.com/politics/2226605",
+      "titolo": "Circa 4 milioni di barili di petrolio al giorno provenienti dagli Stati del Golfo non raggiungono il mercato — Vicepremier russo",
+      "titolo_originale": "Some 4 mln barrels of oil a day from Gulf states not reaching market — Russian deputy PM",
+      "sommario": "Alexander Novak ha sottolineato che sul mercato sussistono ancora molte incertezze",
+      "link": "https://tass.com/economy/2226681",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 13:56:20 +0300"
+      "data": "Sun, 29 Nov 2026 21:54:22 +0300"
     },
     {
-      "titolo": "Olandese sosia di Hitler condannato in Germania (VIDEO)",
+      "titolo": "Mosca mette in dubbio la sobrietà del ministro degli Esteri tedesco in merito alle dichiarazioni sulla Russia",
+      "titolo_originale": "Moscow questions German FM’s sobriety over Russia remarks",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c9103203027733e3eb022.jpg\" style=\"margin-right: 10px;\" /> Mosca ha criticato duramente l'affermazione del ministro tedesco Johann Wadephul secondo cui l'UE può avere \"pace\" solo mantenendo la Russia come nemico <br /><a href=\"https://rt-english.com/news/649482-moscow-german-sobriety-russia-remarks/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "link": "https://rt-english.com/news/649482-moscow-german-sobriety-russia-remarks/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Sun, 29 Nov 2026 20:56:33 +0000"
+    },
+    {
+      "titolo": "L'Occidente deve adattarsi alla crescente influenza dei BRICS – Consigliere del Primo Ministro britannico (VIDEO)",
+      "titolo_originale": "West must adapt to growing BRICS influence – adviser to UK PM (VIDEO)",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c69a785f54032e6015062.png\" style=\"margin-right: 10px;\" /> Western nations need to rethink their approach to the Global South, an informal economic adviser to the UK has said <br /><a href=\"https://rt-english.com/news/649479-west-adapt-brics-influence/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/649479-west-adapt-brics-influence/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Sun, 29 Nov 2026 18:13:02 +0000"
+    },
+    {
+      "titolo": "Communism must be divorced from wokeness – American Communist Party co-founder",
+      "titolo_originale": "Communism must be divorced from wokeness – American Communist Party co-founder",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c68a285f5405d4e59f010.jpg\" style=\"margin-right: 10px;\" /> Edward Liger Smith argues class-first politics, not liberal identity dogma, offers Marxism its best shot at reaching US workers <br /><a href=\"https://rt-english.com/news/649481-midwestern-marx-us-communism/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/649481-midwestern-marx-us-communism/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Sun, 29 Nov 2026 18:06:40 +0000"
+    },
+    {
+      "titolo": "Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
+      "titolo_originale": "Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c65d92030272c5c4a4fd3.jpg\" style=\"margin-right: 10px;\" /> Pakistan deploys troops to Saudi Arabia under existing defense arrangements as the conflict with Yemen’s Houthis intensifies <br /><a href=\"https://rt-english.com/news/649478-pakistan-deploys-troops-saudi-houthis/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/649478-pakistan-deploys-troops-saudi-houthis/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Sun, 29 Nov 2026 17:51:52 +0000"
+    },
+    {
+      "titolo": "How USAID and the Covid cartel rammed the jab down everyone’s throat",
+      "titolo_originale": "How USAID and the Covid cartel rammed the jab down everyone’s throat",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c55b92030272947239761.jpg\" style=\"margin-right: 10px;\" /> Leaked files suggest state-platform collusion shaped opinion, policed debate, and sidelined skeptics to boost uptake and profits <br /><a href=\"https://rt-english.com/news/649480-usaid-covid-cartel-vaccines/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/649480-usaid-covid-cartel-vaccines/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Sun, 29 Nov 2026 16:42:21 +0000"
+    },
+    {
+      "titolo": "Zelensky’s press gang rams man with minivan (VIDEO) – media",
+      "titolo_originale": "Zelensky’s press gang rams man with minivan (VIDEO) – media",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c095385f5402fb35698eb.png\" style=\"margin-right: 10px;\" /> Footage captures another alleged case of ‘busification’ as a man is rammed with a minivan, pepper-sprayed and then hauled off <br /><a href=\"https://rt-english.com/russia/649472-minivan-pepper-spray-busification-ukraine/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/russia/649472-minivan-pepper-spray-busification-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Sun, 29 Nov 2026 15:47:00 +0000"
+    },
+    {
+      "titolo": "Dutch Hitler look-alike convicted in Germany (VIDEO)",
       "titolo_originale": "Dutch Hitler look-alike convicted in Germany (VIDEO)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c35002030274ef35c4d4e.jpg\" style=\"margin-right: 10px;\" /> Il neonazista olandese Stefan Wijkamp è stato condannato a otto mesi di reclusione con sospensione della pena per aver celebrato Adolf Hitler <br /><a href=\"https://rt-english.com/news/649477-hitler-look-alike-sentenced-nazi/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c35002030274ef35c4d4e.jpg\" style=\"margin-right: 10px;\" /> Dutch neo-Nazi Stefan Wijkamp has received an eight-month suspended prison sentence for glorifying Adolf Hitler <br /><a href=\"https://rt-english.com/news/649477-hitler-look-alike-sentenced-nazi/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
       "link": "https://rt-english.com/news/649477-hitler-look-alike-sentenced-nazi/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
       "data": "Sun, 29 Nov 2026 14:45:34 +0000"
     },
     {
-      "titolo": "Il Tribunale Arbitrale dello Sport smaschera i doppi standard nel divieto imposto all'hockey russo",
+      "titolo": "Sports court exposes double standards in Russian hockey ban",
       "titolo_originale": "Sports court exposes double standards in Russian hockey ban",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c345d85f54030c079bd1e.jpg\" style=\"margin-right: 10px;\" /> Il TAS, che ha disposto il ritorno della Russia ai Mondiali Juniores in Canada, ha stabilito che l'IIHF ha discriminato le squadre di hockey russe <br /><a href=\"https://rt-english.com/news/649476-cas-russia-hockey-double-standards/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c345d85f54030c079bd1e.jpg\" style=\"margin-right: 10px;\" /> CAS, which ordered Russia’s return to the World Juniors in Canada, has ruled that the IIHF discriminated against Russian hockey teams <br /><a href=\"https://rt-english.com/news/649476-cas-russia-hockey-double-standards/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
       "link": "https://rt-english.com/news/649476-cas-russia-hockey-double-standards/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
       "data": "Sun, 29 Nov 2026 14:33:19 +0000"
     },
     {
-      "titolo": "La Spagna vota alle elezioni anticipate con il futuro di Sánchez in gioco",
-      "titolo_originale": "Spain votes in snap election with Sanchez’s future at stake",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0c18b92030272b32033e13.jpg\" style=\"margin-right: 10px;\" /> Spain is voting in a snap election that could end Pedro Sanchez’s eight-year rule and bring a Vox-backed conservative coalition to power <br /><a href=\"https://rt-english.com/news/649474-spain-general-election-voting/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "titolo": "Spanish conservatives poised to oust Sanchez",
+      "titolo_originale": "Spanish conservatives poised to oust Sanchez",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0ca1ef85f54021e852ade5.jpg\" style=\"margin-right: 10px;\" /> Spain’s conservative People’s Party is set to win the general election, dealing a blow to Socialist Prime Minister Pedro Sanchez <br /><a href=\"https://rt-english.com/news/649474-spain-general-election-voting/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
       "link": "https://rt-english.com/news/649474-spain-general-election-voting/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
@@ -757,60 +811,6 @@
       "fonte": "RT",
       "lingua_originale": "ru",
       "data": "Sun, 29 Nov 2026 13:10:06 +0000"
-    },
-    {
-      "titolo": "Italian PM ‘fed up’ with Zelensky – media",
-      "titolo_originale": "Italian PM ‘fed up’ with Zelensky – media",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0bfb9e85f5402bea749249.jpg\" style=\"margin-right: 10px;\" /> Italy’s PM Giorgia Meloni is reportedly fed up with Zelensky after Ukraine struck Russian ships in Libya without informing European backers <br /><a href=\"https://rt-english.com/news/649471-meloni-fed-up-zelensky-libya/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649471-meloni-fed-up-zelensky-libya/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 11:11:47 +0000"
-    },
-    {
-      "titolo": "As Trump, Xi and Putin met, India was more than a spectator",
-      "titolo_originale": "As Trump, Xi and Putin met, India was more than a spectator",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0b066f85f540326f567c91.jpg\" style=\"margin-right: 10px;\" /> The Shenzhen meeting highlighted the important strategic role New Delhi can play along with Russia, the US, and China <br /><a href=\"https://rt-english.com/india/649448-trump-xi-and-putin-shenzhen-india/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/india/649448-trump-xi-and-putin-shenzhen-india/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 10:28:36 +0000"
-    },
-    {
-      "titolo": "Two suspected Ukrainian spies detained in Vienna – media",
-      "titolo_originale": "Two suspected Ukrainian spies detained in Vienna – media",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0be6de20302729d970f988.jpg\" style=\"margin-right: 10px;\" /> Two suspected Ukrainian intelligence operatives have been detained in Austria over alleged plans to abduct people wanted by Kiev <br /><a href=\"https://rt-english.com/news/649470-austria-ukrainian-spies-detained/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649470-austria-ukrainian-spies-detained/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 09:23:00 +0000"
-    },
-    {
-      "titolo": "Zelensky tightens censorship of Russian strikes",
-      "titolo_originale": "Zelensky tightens censorship of Russian strikes",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0be05420302714b202e7d5.jpg\" style=\"margin-right: 10px;\" /> Ukrainian leader Vladimir Zelensky has ordered a media blackout on Russian strikes, fueling allegations of a corruption cover-up <br /><a href=\"https://rt-english.com/russia/649469-zelensky-tightens-censorship-russian-strikes/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/russia/649469-zelensky-tightens-censorship-russian-strikes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 08:52:00 +0000"
-    },
-    {
-      "titolo": "US envoy blames ‘propaganda’ for decline in Israel support",
-      "titolo_originale": "US envoy blames ‘propaganda’ for decline in Israel support",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0bb4f72030272bcc2d6e47.jpg\" style=\"margin-right: 10px;\" /> US Ambassador to Israel Mike Huckabee blamed “propaganda” for declining support for Israel among Americans <br /><a href=\"https://rt-english.com/news/649463-us-envoy-blames-propaganda-decline/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649463-us-envoy-blames-propaganda-decline/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 07:36:21 +0000"
-    },
-    {
-      "titolo": "Israeli settlers attack Spanish journalist (VIDEO)",
-      "titolo_originale": "Israeli settlers attack Spanish journalist (VIDEO)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b0b9cf820302717bc39b1b3.jpeg\" style=\"margin-right: 10px;\" /> Israeli settlers were filmed assaulting Spanish reporter Laura de Chiclana as she covered attacks against Palestinians in the West Bank <br /><a href=\"https://rt-english.com/news/649462-israeli-settlers-attack-lone-spanish/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649462-israeli-settlers-attack-lone-spanish/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Sun, 29 Nov 2026 03:48:36 +0000"
     }
   ]
 }
