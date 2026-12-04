@@ -1,163 +1,145 @@
 {
-  "aggiornato": "2026-12-04T07:36:47.035377",
+  "aggiornato": "2026-12-04T20:26:22.342901",
   "totale_notizie": 90,
   "notizie": [
     {
-      "titolo": "Jensen Huang afferma che i chip per l'intelligenza artificiale sono stati contrabbandati in Cina durante un'audizione al Senato molto dura",
-      "titolo_originale": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "sommario": "Il capo di Nvidia ha dovuto affrontare un duro interrogatorio da parte dei legislatori statunitensi per il contrabbando di chip per l'intelligenza artificiale, la sua relazione con una presunta spia cinese e le preoccupazioni per la sicurezza nazionale.",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "titolo": "Secondo le autorità, cinque persone sono rimaste uccise nell'esplosione avvenuta in un centro nucleare russo",
+      "titolo_originale": "Five killed in explosion at Russian nuclear centre, officials say",
+      "sommario": "I funzionari della Protezione Civile affermano che \"non sussiste alcun pericolo\" dopo l'incidente avvenuto presso la struttura di ricerca e sviluppo di armi nucleari.",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 07:16:32 GMT"
+      "data": "Fri, 04 Dec 2026 18:19:52 GMT"
     },
     {
-      "titolo": "L'ex marito e i suoceri dell'influencer di Hong Kong Abby Choi sono stati condannati per il suo omicidio",
-      "titolo_originale": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-      "sommario": "Il caso ha scosso profondamente Hong Kong a causa della notorietà di Choi e della natura raccapricciante della sua morte.",
+      "titolo": "Trump difende Jensen Huang il giorno dopo l'interrogatorio del CEO di Nvidia al Congresso",
+      "titolo_originale": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "sommario": "Il presidente degli Stati Uniti ha definito i chip \"l'arma più potente del mondo\" e ha affermato che Huang deve essere protetto.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 04 Dec 2026 18:24:10 GMT"
+    },
+    {
+      "titolo": "L'ex consigliere di Trump John Bolton incarcerato per aver gestito in modo improprio materiale classificato",
+      "titolo_originale": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "sommario": "L'ex consigliere per la sicurezza nazionale di Trump è stato condannato a sei mesi per aver condiviso con la sua famiglia gli appunti del suo diario relativi a briefing e riunioni di alto livello.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 04 Dec 2026 20:13:49 GMT"
+    },
+    {
+      "titolo": "L'ex marito e i suoceri dell'influencer di Hong Kong Abby Choi sono stati condannati per il suo brutale omicidio",
+      "titolo_originale": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "sommario": "Il caso ha scosso profondamente Hong Kong a causa della notorietà di Choi e della violenza della sua morte.",
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
       "data": "Fri, 04 Dec 2026 04:38:48 GMT"
     },
     {
-      "titolo": "Gli Stati Uniti sono \"preoccupati\" dalle notizie sui piani di estendere il canone della BBC alle piattaforme di streaming",
-      "titolo_originale": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "sommario": "Il governo del Regno Unito non ha confermato le voci su costi aggiuntivi per i clienti di servizi di streaming che non guardano la TV in diretta o non utilizzano iPlayer.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "titolo": "Le affermazioni della Russia sulla telefonata tra Burnham e Macron sono \"un nuovo livello di bassezza\", affermano Regno Unito e Francia",
+      "titolo_originale": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "sommario": "I due governi condannano le affermazioni di Mosca relative alla divulgazione di una conversazione telefonica tra i loro leader e alla convocazione dei loro ambasciatori.",
+      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 07:12:22 GMT"
+      "data": "Fri, 04 Dec 2026 18:34:47 GMT"
     },
     {
-      "titolo": "Il leader dell'opposizione esiliato Edmundo González torna in Venezuela",
-      "titolo_originale": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "sommario": "Molti lo considerano il legittimo vincitore delle contestate elezioni del 2024, rivendicate da Nicolás Maduro.",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "titolo": "Le azioni Nvidia crollano e i mercati statunitensi scendono a causa delle continue preoccupazioni sull'IA",
+      "titolo_originale": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "sommario": "Diversi aspetti cruciali nel settore tecnologico e dell'IA stavano pesando sugli investitori, facendo scendere le principali azioni dell'IA e i mercati statunitensi in generale.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 04:22:31 GMT"
+      "data": "Fri, 04 Dec 2026 18:33:59 GMT"
     },
     {
-      "titolo": "Carney abbandona l'obiettivo climatico per il 2030 mentre avanza il suo disegno di legge sui grandi progetti",
-      "titolo_originale": "Carney abandons 2030 climate target as his major projects bill advances",
-      "sommario": "Carney afferma che i precedenti obiettivi climatici non rispondono alle sfide attuali che il Canada deve affrontare, mentre il disegno di legge C-39, che accelera l'approvazione dei grandi progetti, supera un voto cruciale alla Camera dei Comuni.",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "titolo": "Il diamante Botswana Star è pronto per un tour mondiale prima di essere tagliato e messo all'asta",
+      "titolo_originale": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "sommario": "Il diamante da 1.098 carati si è formato a oltre 160 chilometri sotto la superficie terrestre ed è uno dei più grandi al mondo.",
+      "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 01:41:18 GMT"
+      "data": "Fri, 04 Dec 2026 14:55:25 GMT"
+    },
+    {
+      "titolo": "Un secondo giudice statunitense blocca il progetto di Trump di costruire un arco gigantesco",
+      "titolo_originale": "Second US judge blocks Trump's plan to build giant arch",
+      "sommario": "L'ordinanza del giudice impone un divieto temporaneo di costruzione, che si aggiunge a un altro divieto già in vigore emesso da un altro giudice.",
+      "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 04 Dec 2026 14:05:34 GMT"
+    },
+    {
+      "titolo": "Sorprendente calo di 6.000 posti di lavoro negli Stati Uniti a novembre, in vista della decisione sui tassi della Fed",
+      "titolo_originale": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "sommario": "Gli economisti si aspettavano che l'economia aggiungesse 90.000 posti di lavoro nel corso del mese.",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 04 Dec 2026 14:59:42 GMT"
     },
     {
       "titolo": "Il numero di miliardari raggiunge un livello record, afferma il colosso bancario",
       "titolo_originale": "Number of billionaires hits record high, banking giant says",
-      "sommario": "Secondo la banca svizzera UBS, la ricchezza complessiva dei miliardari del mondo ammonta ora a quasi 20.000 miliardi di dollari.",
+      "sommario": "Secondo la banca svizzera UBS, la ricchezza complessiva dei miliardari del mondo ammonta ora a quasi 20 trilioni di dollari.",
       "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
       "data": "Fri, 04 Dec 2026 01:51:56 GMT"
     },
     {
-      "titolo": "La città di New York vieterà le e-bike veloci dopo gli incidenti mortali",
-      "titolo_originale": "New York City to ban fast e-bikes after fatal crashes",
-      "sommario": "La città di New York ha votato a favore del divieto di utilizzo delle e-bike più veloci sul mercato, dopo che quest'anno sono morte 19 persone in incidenti che hanno coinvolto biciclette elettriche.",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 00:19:25 GMT"
-    },
-    {
-      "titolo": "La Cina cerca di regolamentare i rapporti tra esseri umani e robot",
-      "titolo_originale": "China seeks to regulate relationships between humans and robots",
-      "sommario": "Le norme proposte mirano a impedire che le persone si innamorino dei robot e a frenare \"l'eccessiva compagnia emotiva\".",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Thu, 03 Dec 2026 18:53:03 GMT"
-    },
-    {
-      "titolo": "Il capo della marina è stato ucciso durante un'esercitazione saudita, afferma la Siria, mentre gli Houthi rivendicano l'attacco",
-      "titolo_originale": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "sommario": "I funzionari siriani hanno dichiarato all'agenzia di stampa Reuters di essere stati uccisi in un attacco degli Houthi yemeniti, i quali affermano di aver attaccato due basi saudite.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Thu, 03 Dec 2026 19:10:57 GMT"
-    },
-    {
-      "titolo": "La Russia colpisce un centro commerciale mentre un'ondata di attacchi mortali provoca il caos a Kiev",
-      "titolo_originale": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "sommario": "Il volume di droni e missili ha sopraffatto le difese aeree e causato spargimenti di sangue a Kiev.",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Thu, 03 Dec 2026 22:21:29 GMT"
-    },
-    {
-      "titolo": "A porte chiuse e a tutta velocità: il piano di PP e Vox per siglare l'alleanza prima che emergano le crepe",
-      "titolo_originale": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
-      "sommario": "Feijóo e Abascal concordano una linea comunicativa unica e di nascondere l'identità dei negoziatori. Non si darà notizia delle riunioni, ma solo dei contenuti concordati. Il processo durerà da quattro a sei settimane",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
+      "titolo": "I leader territoriali del PSOE propongono figure di loro assoluta fiducia per la commissione che guiderà il partito",
+      "titolo_originale": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
+      "sommario": "Sabato prossimo, il comitato federale ratificherà la direzione ad interim con figure come Adriana Lastra, Antonio Rodríguez Osuna e una decina di vicesegretari e segretari dell'organizzazione regionale",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 04 Dec 2026 04:30:01 GMT"
+      "data": "Fri, 04 Dec 2026 11:48:40 GMT"
     },
     {
-      "titolo": "Il PP cerca \"il suo\" tecnocrate economico per gestire il ministero che si interfaccia con Bruxelles",
-      "titolo_originale": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
-      "sommario": "I ministri dell'Economia di maggior successo in democrazia non hanno avuto la tessera di partito, ma la polarizzazione restringe sempre di più il profilo del candidato",
-      "link": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
+      "titolo": "La Corte Suprema respinge la denuncia di Vox contro Sánchez e Bolaños per il rapporto dell'UCO",
+      "titolo_originale": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
+      "sommario": "L'alta corte ritiene che la memoria del partito guidato da Santiago Abascal si limitasse a fornire una \"trascrizione parziale\" del documento della Guardia Civil",
+      "link": "https://elpais.com/espana/2026-12-04/el-supremo-rechaza-la-querella-de-vox-contra-sanchez-y-bolanos-por-el-informe-de-la-uco.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 04 Dec 2026 06:52:22 GMT"
+      "data": "Fri, 04 Dec 2026 16:35:15 GMT"
     },
     {
-      "titolo": "Sant Climent Sescebes, il paese di ERC dove Vox ha vinto il 29 novembre",
-      "titolo_originale": "Sant Climent Sescebes, el pueblo de ERC donde Vox ganó el 29-N",
-      "sommario": "Il comune di Girona, con 703 abitanti di cui un centinaio sono militari, registra un aumento dei voti per il partito di estrema destra",
-      "link": "https://elpais.com/espana/catalunya/2026-12-04/sant-climent-sescebes-el-pueblo-de-erc-donde-vox-gano-el-29-n.html",
+      "titolo": "Belarra annuncia la convocazione di un'assemblea straordinaria di Podemos a marzo e lascerà la direzione",
+      "titolo_originale": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
+      "sommario": "La segretaria generale non si presenterà come candidata per la Comunità di Madrid. La debacle del 29 novembre e le dimissioni di Irene Montero costringono il partito a un processo di \"riflessione e riorganizzazione\"",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 04 Dec 2026 04:30:01 GMT"
+      "data": "Fri, 04 Dec 2026 18:40:03 GMT"
     },
     {
-      "titolo": "La richiesta della Procura Anticorruzione allunga i tempi giudiziari per Sánchez e il PSOE",
-      "titolo_originale": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
-      "sommario": "Il giudice Pedraz dovrà trovare uno spazio nel calendario per convocare Díez, Dolset e Cerdán e questi tempi correranno parallelamente alla fine del Governo in carica",
-      "link": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
+      "titolo": "Il voto dei residenti all'estero non cambia il risultato elettorale di Vox del 29 novembre",
+      "titolo_originale": "El voto de los residentes en el extranjero no mueve el resultado electoral de Vox del 29-N",
+      "sommario": "Il partito di Abascal mantiene i suoi seggi ad Almería e Cuenca, che erano minacciati dal PP",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-voto-de-los-residentes-en-el-extranjero-no-mueve-el-resultado-electoral-de-vox-del-29-n.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 04 Dec 2026 04:30:01 GMT"
+      "data": "Fri, 04 Dec 2026 20:05:31 GMT"
     },
     {
-      "titolo": "Cosa c'è dietro la richiesta dell'UCO contro Pedro Sánchez",
-      "titolo_originale": "Qué hay detrás de la petición de la UCO contra Pedro Sánchez",
-      "sommario": "Irene Dorta e Óscar Fonseca spiegano cosa dice il rapporto della Guardia Civil, quale iter giudiziario potrebbe seguire e quale ruolo svolge l'immunità del presidente in carica",
-      "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-04/que-hay-detras-de-la-peticion-de-la-uco-contra-pedro-sanchez.html",
+      "titolo": "Vox denuncia l'hackeraggio di file contenenti dati personali dei suoi iscritti",
+      "titolo_originale": "Vox denuncia el ‘hackeo’ de ficheros con datos personales de sus afiliados",
+      "sommario": "Il partito di estrema destra ha inviato un messaggio di allerta ai suoi membri affinché adottino misure di sicurezza più rigorose",
+      "link": "https://elpais.com/espana/2026-12-04/vox-denuncia-el-hackeo-de-ficheros-con-datos-personales-de-sus-afiliados.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 04 Dec 2026 04:45:01 GMT"
+      "data": "Fri, 04 Dec 2026 18:54:18 GMT"
     },
     {
-      "titolo": "La Procura evita le precipitazioni",
-      "titolo_originale": "La Fiscalía evita precipitaciones",
-      "sommario": "La Procura chiede di ascoltare Santos Cerdán, Leire Díez e Dolset prima di prendere una decisione su Pedro Sánchez",
-      "link": "https://elpais.com/espana/2026-12-04/la-fiscalia-evita-precipitaciones.html",
-      "fonte": "El País",
-      "lingua_originale": "es",
-      "data": "Fri, 04 Dec 2026 04:30:01 GMT"
-    },
-    {
-      "titolo": "Prime dimissioni per la “caccia alle streghe” del governo di Ayuso: tre responsabili didattici e 16 responsabili di dipartimento di due istituti scolastici",
-      "titolo_originale": "Primeras dimisiones por “la caza de brujas” del Gobierno de Ayuso: tres jefes de estudios y 16 de departamento de dos institutos",
-      "sommario": "Gli insegnanti si dimettono per non seguire le istruzioni inviate dalla Comunità di Madrid che consentono a genitori, alunni e colleghi di denunciare in forma anonima gli insegnanti che parlano dello sciopero",
-      "link": "https://elpais.com/espana/madrid/2026-12-04/primeras-dimisiones-por-la-caza-de-brujas-de-ayuso-tres-jefes-de-estudios-y-16-de-departamento-de-dos-institutos.html",
-      "fonte": "El País",
-      "lingua_originale": "es",
-      "data": "Fri, 04 Dec 2026 04:30:01 GMT"
-    },
-    {
-      "titolo": "La polizia identifica le prime vittime minorenni in Spagna della rete virtuale ultra-violenta \"The Com\"",
-      "titolo_originale": "La Policía identifica a las primeras menores víctimas en España de la red virtual ultraviolenta ‘The Com’",
+      "titolo": "La polizia identifica le prime vittime minorenni in Spagna della rete virtuale ultra-violenta The Com",
+      "titolo_originale": "La Policía identifica a las primeras menores víctimas en España de la red virtual ultraviolenta The Com",
       "sommario": "Arrestati a Madrid e in Colombia due presunti capi del gruppetto EsqueleSquad, accusati di aver umiliato e istigato al suicidio due adolescenti",
       "link": "https://elpais.com/sociedad/2026-12-04/la-policia-identifica-a-las-primeras-menores-victimas-en-espana-de-la-red-virtual-ultraviolenta-the-com.html",
       "fonte": "El País",
@@ -165,13 +147,13 @@
       "data": "Fri, 04 Dec 2026 04:30:01 GMT"
     },
     {
-      "titolo": "In che modo la minaccia dell'IA alla crittografia così come la conosciamo influisce sulla tua vita",
-      "titolo_originale": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
-      "sommario": "Gli utenti di Internet possono fare ben poco, ma conoscere i pericoli è un modo per proteggersi",
-      "link": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+      "titolo": "Droga impregnata nei fogli, 28 intossicati nelle celle e un cellulare in carcere: così operava la rete dell'\"hacker\" Alcasec",
+      "titolo_originale": "Droga impregnada en folios, 28 intoxicados en celdas y un móvil en la cárcel: así operaba la red del ‘hacker’ Alcasec",
+      "sommario": "Il collaboratore di \"El hormiguero\" Anas Andaloussi non partecipava all'organizzazione criminale, ma ha aiutato Alcasec a falsificare un documento per diventare convivente di fatto di una ragazza e ottenere una comunicazione intima in carcere",
+      "link": "https://elpais.com/espana/2026-12-04/droga-impregnada-en-folios-28-intoxicados-en-celdas-y-un-movil-en-la-carcel-asi-operaba-la-red-del-hacker-alcasec.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 04 Dec 2026 04:30:01 GMT"
+      "data": "Fri, 04 Dec 2026 19:00:08 GMT"
     },
     {
       "titolo": "L'improvvisa fine di Pedro Sánchez",
@@ -183,94 +165,112 @@
       "data": "Fri, 04 Dec 2026 04:30:01 GMT"
     },
     {
-      "titolo": "In Papua, la provincia più orientale dell'Indonesia, 62 persone sono rimaste uccise in rivolte legate alle rivendicazioni indipendentiste",
-      "titolo_originale": "En Papouasie, province la plus orientale d’Indonésie, 62 personnes tuées dans des émeutes liées aux revendications indépendantistes",
-      "sommario": "Le violenze sono scoppiate dopo l'attacco a un residence universitario di Kendari, sull'isola di Sulawesi, durante il quale è stato ucciso uno studente originario della Papua e ne sono rimasti feriti altri.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/04/en-papouasie-province-la-plus-orientale-d-indonesie-62-personnes-tuees-dans-des-emeutes-liees-aux-revendications-independantistes_6818197_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 08:14:39 +0100"
+      "titolo": "Blanca Romero e Karla Sofía Gascón: sui divani e sulle donne a disagio",
+      "titolo_originale": "Blanca Romero y Karla Sofía Gascón: sobre sofás y mujeres incómodas",
+      "sommario": "Romero entrò in scena, guardò il cielo, fece una mossa da torero, parlò un po' in francese e un po' in asturiano. Gascón avrebbe preferito che gli piantassero una forchetta nella rotula piuttosto che sedersi di fronte a David Broncano.",
+      "link": "https://elpais.com/television/2026-12-04/blanca-romero-y-karla-sofia-gascon-sobre-sofas-y-mujeres-incomodas.html",
+      "fonte": "El País",
+      "lingua_originale": "es",
+      "data": "Fri, 04 Dec 2026 04:30:01 GMT"
     },
     {
-      "titolo": "Le difficoltà nell'organizzare un vertice tra Kim Jong-un e Donald Trump, segno del nuovo status acquisito dalla Corea del Nord",
-      "titolo_originale": "Les difficultés d’organiser un sommet entre Kim Jong-un et Donald Trump, signe du nouveau statut acquis par la Corée du Nord",
-      "sommario": "Il leader nordcoreano ha ora il lusso di potersi interrogare sui reali poteri del presidente americano, dopo aver consolidato la posizione della Corea del Nord come detentrice dell'arma nucleare e aver rafforzato in modo significativo le sue collaborazioni con la Cina e la Russia.",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/04/les-difficultes-d-organiser-un-sommet-entre-kim-jong-un-et-donald-trump-signe-du-nouveau-statut-acquis-par-la-coree-du-nord_6818192_3232.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 08:00:10 +0100"
+      "titolo": "Fernando Trueba: \"L'umorismo deve servire a ridere di tutto, anche della morte\"",
+      "titolo_originale": "Fernando Trueba: “El humor tiene que servir para reírse de todo, incluso de la muerte”",
+      "sommario": "Nel nono episodio di questa stagione di \"Tercer Acto\", il regista cinematografico parla con Fernando Navarro di musica, delle sue passioni cinefile, dei limiti dell'umorismo, dell'educazione dei figli e della sua più grande preoccupazione sociale.",
+      "link": "https://elpais.com/eps/2026-12-04/fernando-trueba-el-humor-tiene-que-servir-para-reirse-de-todo-incluso-de-la-muerte.html",
+      "fonte": "El País",
+      "lingua_originale": "es",
+      "data": "Fri, 04 Dec 2026 15:00:00 GMT"
     },
     {
-      "titolo": "IN DIRETTA, guerra in Ucraina: Mosca afferma di credere nell’«autenticità» del documento, definito un «falso grossolano» da Parigi, che ha portato il Cremlino a convocare gli ambasciatori francese e britannico",
-      "titolo_originale": "EN DIRECT, guerre en Ukraine : Moscou dit croire à « l’authenticité » du document, qualifié de « faux grossier » par Paris, à l’origine de la convocation par le Kremlin des ambassadeurs français et britannique",
-      "sommario": "Il portavoce del Cremlino e il Ministero della Difesa russo hanno affermato giovedì che diversi paesi europei stanno preparando l'annessione dell'enclave russa di Kaliningrad, situata tra la Polonia e la Lituania. Queste accuse fanno eco a una presunta trascrizione di una conversazione telefonica tra Emmanuel Macron e il primo ministro britannico, Andy Burnham.",
-      "link": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-moscou-dit-croire-a-l-authenticite-du-document-qualifie-de-faux-grossier-par-paris-a-l-origine-de-la-convocation-par-moscou-des-ambassadeurs-francais-et-britannique_6816226_3210.html",
+      "titolo": "John Bolton, ex consigliere di Donald Trump, condannato a sei mesi di carcere per aver trattenuto documenti relativi alla difesa nazionale",
+      "titolo_originale": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
+      "sommario": "La condanna di John Bolton segna una svolta nella battaglia legale condotta da Donald Trump contro i suoi ex collaboratori diventati critici nei confronti della sua presidenza.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 07:01:12 +0100"
+      "data": "Fri, 04 Dec 2026 20:58:22 +0100"
     },
     {
-      "titolo": "Germania: \"L’AfD presenta un programma educativo e culturale esplicitamente basato su un discorso nazista del 1933\"",
-      "titolo_originale": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
-      "sommario": "In un editoriale sul quotidiano \"Le Monde\", il filosofo Emmanuel Faye lancia l'allarme sulla politica culturale promossa, in un nuovo libro, da Hans-Thomas Tillschneider, ideologo del partito di estrema destra Alternativa per la Germania, che equipara la cultura all'affermazione dell'identità nazionale.",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
+      "titolo": "IN DIRETTA, guerra in Ucraina: Parigi e Londra invitano la Russia a impegnarsi seriamente nei negoziati di pace, mentre Mosca le minaccia di ritorsioni",
+      "titolo_originale": "EN DIRECT, guerre en Ukraine : Paris et Londres appellent la Russie à s’engager sérieusement dans les négociations de paix, tandis que Moscou les menace de représailles",
+      "sommario": "Downing Street e l'Eliseo ritengono che le accuse russe riguardanti un presunto scambio tra Emmanuel Macron e Andy Burnham, nonché la convocazione degli ambasciatori francese e britannico a Mosca, \"segnino un nuovo punto più basso per il Cremlino\".",
+      "link": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-paris-et-londres-appellent-la-russie-a-s-engager-serieusement-dans-les-negociations-de-paix-tandis-que-moscou-les-menace-de-represailles_6816226_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 06:30:03 +0100"
+      "data": "Fri, 04 Dec 2026 20:49:02 +0100"
     },
     {
-      "titolo": "Nelle Isole Shetland, in Scozia, i marinai delusi dalla Brexit denunciano la perdita delle loro zone di pesca tradizionali",
-      "titolo_originale": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
-      "sommario": "L’arcipelago scozzese contava sulla Brexit per riprendere il controllo delle sue acque. Ma dieci anni dopo, i pescatori delle Shetland si sentono invasi dalle navi francesi, spagnole e norvegesi.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
+      "titolo": "A Cuba, un aereo lancia volantini sull'Avana chiedendo «l'indipendenza del popolo cubano»",
+      "titolo_originale": "A Cuba, un avion lâche des tracts à La Havane appelant à l’« indépendance du peuple cubain »",
+      "sommario": "Il presidente Miguel Diaz-Canel ha denunciato una «provocazione controrivoluzionaria», in un momento in cui le relazioni tra L'Avana e Washington stanno conoscendo un forte aumento delle tensioni.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/04/a-cuba-un-avion-lache-des-tracts-a-la-havane-appelant-a-l-independance-du-peuple-cubain_6818297_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 06:00:35 +0100"
+      "data": "Fri, 04 Dec 2026 19:50:38 +0100"
     },
     {
-      "titolo": "Jean Tirole e Karine Van der Straeten: \"La reindustrializzazione non è un obiettivo di per sé\"",
-      "titolo_originale": "Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi »",
-      "sommario": "Per preservare la sua prosperità e la sua sovranità, l’Europa deve cambiare metodo in materia di politica industriale, dando la priorità alle innovazioni dirompenti e sottoponendo le altre forme di sostegno pubblico a regole di governance più rigorose, sostengono i due economisti in un editoriale sul quotidiano \"Le Monde\".",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html",
+      "titolo": "Negli Stati Uniti, il saldo migratorio negativo contribuisce alla diminuzione della disoccupazione",
+      "titolo_originale": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
+      "sommario": "A novembre, la disoccupazione è scesa oltreoceano al 4%, nonostante la perdita di 6.000 posti di lavoro, secondo l'Ufficio per le statistiche del lavoro.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 06:00:22 +0100"
+      "data": "Fri, 04 Dec 2026 19:30:17 +0100"
     },
     {
-      "titolo": "La caduta dell'ambasciatore francese nella Repubblica Centrafricana, travolto da uno scandalo sessuale",
-      "titolo_originale": "La chute de l’ambassadeur de France en Centrafrique, rattrapé par un scandale sexuel",
-      "sommario": "Bruno Foucher, diplomatico di lungo corso, era stato messo alla berlina su \"Le Canard enchaîné\" per aver ricevuto giovani donne nella sua residenza presso l'ambasciata di Francia a Bangui. È stato richiamato a Parigi e potrebbe lasciare il suo incarico.",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/04/la-chute-de-l-ambassadeur-de-france-en-centrafrique-rattrape-par-un-scandale-sexuel_6818181_3212.html",
+      "titolo": "Romain Le Cour Grandmaison, politologo: nella lotta contro le gang ad Haiti, «il totale lassismo sta trasformando il paese in un laboratorio di politiche di sicurezza»",
+      "titolo_originale": "Romain Le Cour Grandmaison, politiste : dans la lutte contre les gangs en Haïti, « le laisser-faire total transforme le pays en laboratoire des politiques de sécurité »",
+      "sommario": "Dalla fine di ottobre, El Salvador ha inviato fino a 2.500 soldati ad Haiti, un'ulteriore forza straniera per combattere le gang. In un'intervista a \"Le Monde\", lo specialista della criminalità organizzata ritiene che, dietro le operazioni spettacolari rivendicate dal presidente Nayib Bukele, si profili un'escalation della violenza, senza una strategia per pacificare il Paese.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/04/romain-le-cour-grandmaison-politiste-dans-la-lutte-contre-les-gangs-en-haiti-le-laisser-faire-total-transforme-le-pays-en-laboratoire-des-politiques-de-securite_6818294_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 06:00:09 +0100"
+      "data": "Fri, 04 Dec 2026 19:30:10 +0100"
     },
     {
-      "titolo": "Venezuela: l’ex candidato dell’opposizione alle elezioni presidenziali Edmundo González Urrutia torna in patria dopo due anni di esilio",
-      "titolo_originale": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
-      "sommario": "L'ex diplomatico si era rifugiato in Spagna dopo le elezioni del 2024, in occasione delle quali l'allora presidente Nicolás Maduro era stato dichiarato vincitore. Al suo arrivo a Caracas, giovedì, è stato accolto dalla leader dell'opposizione e Premio Nobel per la pace Maria Corina Machado.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
+      "titolo": "Andreas Malm, attivista anticapitalista e pro-Palestina, espulso dalla Francia e rimpatriato in Svezia",
+      "titolo_originale": "Andreas Malm, militant anticapitaliste et propalestinien, expulsé de France vers la Suède",
+      "sommario": "L’accademico, fermato e trattenuto per la verifica del suo diritto di soggiorno giovedì 3 dicembre a Parigi, «è sull’aereo che lo riporta in Svezia», ha dichiarato venerdì il ministro dell’Interno, Laurent Nuñez.",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/04/andreas-malm-militant-anticapitaliste-et-pro-palestinien-expulse-de-france-vers-la-suede_6818289_823448.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 05:37:23 +0100"
+      "data": "Fri, 04 Dec 2026 18:58:13 +0100"
     },
     {
-      "titolo": "\"Avrei dovuto essere più cauto\": sotto pressione da parte dei senatori statunitensi, Jensen Huang ammette che i chip Nvidia sono stati oggetto di traffico verso la Cina",
-      "titolo_originale": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
-      "sommario": "Sentito dalla Commissione bancaria del Senato mentre lo scandalo dell’adulterio e dello spionaggio che sta scuotendo l’azienda è destinato a diventare una questione di Stato e di sicurezza nazionale, l’amministratore delegato ha ammesso l’esistenza di un contrabbando, ma ha negato di essere stato informato di qualsiasi rischio.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+      "titolo": "Ava DuVernay, regista di \"14th\": \"L'amministrazione Trump sta cercando di stabilire una gerarchia tra i gruppi all'interno degli Stati Uniti\"",
+      "titolo_originale": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
+      "sommario": "Il giorno dopo le elezioni di midterm, la regista americana racconta la nascita del suo documentario, una cronaca degli attacchi del movimento MAGA all'uguaglianza sancita dal 14° emendamento.",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 05:28:26 +0100"
+      "data": "Fri, 04 Dec 2026 18:40:02 +0100"
     },
     {
-      "titolo": "Guerra in Ucraina: gli alleati cercano di unirsi a Kiev per soffocare le rotte marittime russe",
-      "titolo_originale": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
-      "sommario": "Su iniziativa del Regno Unito e della Francia, venerdì 4 dicembre si terrà a Parigi una conferenza internazionale sulla flotta fantasma russa. L’Ucraina e i suoi sostenitori cercano di rafforzare il loro coordinamento contro le navi soggette a sanzioni, in particolare per quanto riguarda l’intelligence.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
+      "titolo": "In Bielorussia, un francese detenuto da aprile senza accuse ufficiali: \"Non sappiamo nemmeno se sia vivo, non abbiamo notizie da oltre un mese\"",
+      "titolo_originale": "En Biélorussie, un Français emprisonné depuis avril sans accusation officielle : « On ne sait même pas s’il est vivant, on n’a aucune information depuis plus d’un mois »",
+      "sommario": "La famiglia di Boris Chomenko, pensionato di 65 anni, rivela a «Le Monde» la sua incarcerazione, avvenuta mentre era in vacanza nel paese con la moglie bielorussa. La Francia è stata informata del suo arresto solo il 10 settembre.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/04/en-bielorussie-un-francais-emprisonne-depuis-avril-sans-accusation-officielle-on-ne-sait-meme-pas-s-il-est-vivant-on-n-a-aucune-information-depuis-plus-d-un-mois_6818282_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 04 Dec 2026 05:00:07 +0100"
+      "data": "Fri, 04 Dec 2026 18:30:00 +0100"
+    },
+    {
+      "titolo": "In Ghana, una nuova piattaforma favorisce l'accesso allo screening dell'HIV in tutta riservatezza",
+      "titolo_originale": "Au Ghana, une nouvelle plateforme favorise l’accès au dépistage du VIH en toute confidentialité",
+      "sommario": "In un Paese in cui il clima è sempre più ostile nei confronti della comunità LGBT+, l'apertura di un sito che consente di ricevere a casa un kit di autotest evita il rischio di discriminazione nei confronti delle persone sieropositive o presunte tali.",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/04/au-ghana-une-nouvelle-plateforme-favorise-l-acces-au-depistage-du-vih-en-toute-confidentialite_6818277_3212.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Fri, 04 Dec 2026 18:00:13 +0100"
+    },
+    {
+      "titolo": "Il suonatore di kora Ballaké Sissoko rende omaggio a suo padre con l'album \"Djelimady n° 1\"",
+      "titolo_originale": "Le joueur de kora Ballaké Sissoko rend hommage à son père avec l’album « Djelimady n° 1 »",
+      "sommario": "Spinto dal dovere di trasmettere la tradizione musicale mandinga, il suonatore di kora maliano di 58 anni ha aspettato di raggiungere l'età della saggezza per rendere omaggio al padre defunto, il griot Djelimady Sissoko.",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/04/le-joueur-de-kora-ballake-sissoko-rend-hommage-a-son-pere-avec-l-album-djelimady-n-1_6818270_3246.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Fri, 04 Dec 2026 17:00:11 +0100"
     },
     {
       "titolo": "In House: giornalista di DER SPIEGEL aggredito dai coloni in Cisgiordania",
@@ -282,7 +282,7 @@
       "data": "Mon, 30 Nov 2026 13:13:00 +0100"
     },
     {
-      "titolo": "Epstein e Deutsche Bank: \"I documenti hanno identificato pagamenti effettuati a donne\"",
+      "titolo": "Epstein e Deutsche Bank: \"I documenti hanno identificato pagamenti effettuati a favore di donne\"",
       "titolo_originale": "Epstein and Deutsche Bank: “The Filings Identfied Payments Made to Women”",
       "sommario": "Documenti della Deutsche Bank mostrano che l'istituto finanziario ha elaborato molti più pagamenti per Jeffrey Epstein di quanto fosse noto in precedenza. Tutto ciò che la banca vedeva era un cliente con un \"patrimonio netto altissimo\"",
       "link": "https://www.spiegel.de/international/business/epstein-and-deutsche-bank-the-filings-identfied-payments-made-to-women-a-e8f529f6-c583-4c99-a432-d0684c6697d7#ref=rss",
@@ -291,7 +291,7 @@
       "data": "Thu, 19 Nov 2026 16:19:00 +0100"
     },
     {
-      "titolo": "Il Summit di Shenzhen: Kevin Rudd mette in guardia dalla guerra a Taiwan",
+      "titolo": "Il Summit di Shenzhen: Kevin Rudd mette in guardia contro una guerra a Taiwan",
       "titolo_originale": "The Summit in Shenzhen: Kevin Rudd Warns against War in Taiwan",
       "sommario": "In un'intervista, l'ex primo ministro australiano mette in guardia sul fatto che Xi Jinping sta cercando di dominare la corsa all'intelligenza artificiale grazie alle sue dimensioni. Afferma inoltre che un'invasione cinese di Taiwan avrebbe conseguenze drastiche.",
       "link": "https://www.spiegel.de/international/world/the-summit-in-shenzhen-kevin-rudd-warns-against-war-in-taiwan-a-b6ec4620-7c68-4896-a720-67b160598aec#ref=rss",
@@ -320,7 +320,7 @@
     {
       "titolo": "L'attivista dell'opposizione bielorussa Sofia Sapega: \"Nelle carceri bielorusse fa freddo. Ghiaccia\"",
       "titolo_originale": "Belarus-Opposition Activist Sofia Sapega: “It’s Cold in the Belarusian Prisons. Freezing”",
-      "sommario": "Nel 2021, il volo Ryanair su cui viaggiava Sofia Sapega è stato dirottato su Minsk, in modo che lei e il suo fidanzato potessero essere arrestati dal regime bielorusso. Qui parla della sua vita da dissidente e di come la prigione l'abbia cambiata.",
+      "sommario": "Nel 2021, il volo Ryanair su cui viaggiava Sofia Sapega è stato dirottato a Minsk affinché lei e il suo fidanzato potessero essere arrestati dal regime bielorusso. Qui parla della sua vita da dissidente e di come la prigione l'abbia cambiata.",
       "link": "https://www.spiegel.de/international/europe/opposition-activist-sofia-sapega-its-cold-in-the-belarusian-prisons-freezing-a-fb4ea0a0-31e9-4c79-b01e-77e18a8c82a2#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -329,16 +329,16 @@
     {
       "titolo": "I diritti delle minoranze nelle elezioni di metà mandato: un contraccolpo democratico ai diritti delle persone transgender",
       "titolo_originale": "Minority Rights in the Midterms: A Democratic Recoil from Transgender Rights",
-      "sommario": "In vista delle elezioni di midterm, i Repubblicani hanno inondato le onde radio di messaggi anti-transgender. In una svolta nuova e preoccupante, alcuni democratici hanno seguito l'esempio. La comunità LGBTQ+ dell'Ohio è divisa su come reagire.",
+      "sommario": "Prima delle elezioni di midterm, i Repubblicani hanno inondato le onde radio di messaggi anti-transgender. In una svolta nuova e preoccupante, alcuni democratici hanno seguito l'esempio. La comunità LGBTQ+ dell'Ohio è divisa su come reagire.",
       "link": "https://www.spiegel.de/international/world/minority-rights-in-the-midterms-a-democratic-recoil-from-transgender-rights-a-628f6205-c90b-421b-a564-58bbbac5a0e1#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
       "data": "Tue, 3 Nov 2026 10:43:00 +0100"
     },
     {
-      "titolo": "Crisi nello Yemen: \"È imperativo che le potenze mondiali difendano con determinazione il diritto marittimo internazionale\"",
+      "titolo": "Crisi nello Yemen: \"È imperativo che le potenze mondiali difendano con risolutezza il diritto marittimo internazionale\"",
       "titolo_originale": "Crisis in Yemen: \"Imperative that World Powers Resolutely Defend International Maritime Law\"",
-      "sommario": "Tutti gli indizi indicano un'escalation. L'inviato speciale delle Nazioni Unite in Yemen, Hans Grundberg, spiega quanto le due parti fossero state vicine alla pace un tempo e quali siano ora le prospettive.",
+      "sommario": "Tutti gli indizi indicano un'escalation. L'inviato speciale delle Nazioni Unite in Yemen, Hans Grundberg, spiega quanto le due parti fossero state vicine alla pace un tempo – e quali siano ora le prospettive.",
       "link": "https://www.spiegel.de/international/world/crisis-in-yemen-imperative-that-world-powers-resolutely-defend-international-maritime-law-a-46cd5da6-a026-495d-9f55-3f137c6814ee#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -347,7 +347,7 @@
     {
       "titolo": "Lasciare gli Stati Uniti: l'erosione del mio sogno americano",
       "titolo_originale": "Leaving the US: The Erosion of My American Dream",
-      "sommario": "Dopo oltre 30 anni come corrispondente di DER SPIEGEL negli Stati Uniti, me ne vado. Il Paese che pensavo di conoscere non esiste più. Era un'illusione – e viene sostituita dall'ignoto.",
+      "sommario": "Dopo oltre 30 anni come corrispondente di DER SPIEGEL negli Stati Uniti, me ne vado. Il Paese che pensavo di conoscere non esiste più. Era un'illusione – e sta venendo sostituita dall'ignoto.",
       "link": "https://www.spiegel.de/international/world/leaving-the-us-the-erosion-of-my-american-dream-a-509fdb80-9895-4612-a6b7-5c2f253982f4#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -372,445 +372,445 @@
       "data": "Fri, 4 Dec 2026 07:16:12 +0100"
     },
     {
-      "titolo": "Natale, l'Italia si accende di magia",
-      "titolo_originale": "Natale, l'Italia si accende di magia",
-      "sommario": "Viaggio tra i più suggestivi festival delle luci, da Roma a Torino, da Merano a Monopoli",
-      "link": "https://www.ansa.it/canale_viaggi/notizie/green/2026/12/02/natale-litalia-si-accende-di-magia_01211494-3ea9-437e-90d6-c769b5e38222.html",
+      "titolo": "Tutti pazzi per Monet, si chiude l'anno delle celebrazioni",
+      "titolo_originale": "Tutti pazzi per Monet, si chiude l'anno delle celebrazioni",
+      "sommario": "Mostre, aste e iniziative ricordano l'artista che morì a Giverny il 5 dicembre 1926",
+      "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/04/tutti-pazzi-per-monet-si-chiude-lanno-delle-celebrazioni_b9c53cce-4f28-4bd7-8cd6-99cfda683ca1.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Thu, 3 Dec 2026 11:25:57 +0100"
+      "data": "Fri, 4 Dec 2026 16:41:52 +0100"
+    },
+    {
+      "titolo": "Osservate le fasi del risveglio da un pisolino",
+      "titolo_originale": "Osservate le fasi del risveglio da un pisolino",
+      "sommario": "Alcuni cambiamenti nell'attività cerebrale persistono più del previsto",
+      "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/03/cervello-osservate-le-fasi-del-risveglio-da-un-pisolino_a9052a22-5264-4ade-b0d4-4801c3a595a2.html",
+      "fonte": "ANSA",
+      "lingua_originale": "it",
+      "data": "Fri, 4 Dec 2026 16:45:45 +0100"
+    },
+    {
+      "titolo": "Spaghetti all'Assassina, la pasta ribelle di Bari alla conquista del mondo",
+      "titolo_originale": "Spaghetti all'Assassina, la pasta ribelle di Bari alla conquista del mondo",
+      "sommario": "Tutto nacque da un errore ma ormai da Roma a Milano e New York è tendenza",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/03/spaghetti-allassassina-la-pasta-ribelle-di-bari-alla-conquista-del-mondo_25c43ef0-61c4-4846-b95a-74183ccaa4e8.html",
+      "fonte": "ANSA",
+      "lingua_originale": "it",
+      "data": "Fri, 4 Dec 2026 17:18:08 +0100"
+    },
+    {
+      "titolo": "Come salvarsi se l'auto finisce in acqua: in Francia una campagna fornisce i consigli",
+      "titolo_originale": "Come salvarsi se l'auto finisce in acqua: in Francia una campagna fornisce i consigli",
+      "sommario": "Sécurité Routière indica 4 azioni da fare subito, senza attendere l'arrivo dei soccorsi",
+      "link": "https://www.ansa.it/canale_motori/notizie/sicurezza/2026/12/04/come-salvarsi-se-lauto-finisce-in-acqua-in-francia-una-campagna-fornisce-i-consigli_64f1ca3a-b24a-493e-b76c-dbefb88b3242.html",
+      "fonte": "ANSA",
+      "lingua_originale": "it",
+      "data": "Fri, 4 Dec 2026 11:30:07 +0100"
+    },
+    {
+      "titolo": "Un nuovo virus su Android può spiare lo schermo del telefono in diretta",
+      "titolo_originale": "Un nuovo virus su Android può spiare lo schermo del telefono in diretta",
+      "sommario": "Ricercatori scoprono il programma nascosto dietro una falsa app di Chrome",
+      "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/individuato-nuovo-virus-su-android-che-puo-spiare-lo-schermo-del-telefono_0180a921-5094-47b7-aa86-7dcf77454e6f.html",
+      "fonte": "ANSA",
+      "lingua_originale": "it",
+      "data": "Fri, 4 Dec 2026 14:40:22 +0100"
     },
     {
       "titolo": "Alex Fontana ha vinto X Factor 2026",
       "titolo_originale": "Alex Fontana ha vinto X Factor 2026",
-      "sommario": "Avrà un contratto di collaborazione con Warner",
-      "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/04/alex-fontana-ha-vinto-x-factor-2026_b021d164-4d91-4f6b-86b9-9f82cef56e7d.html",
+      "sommario": "Al quarto posto Giacomo Calò, al terzo Patrizia, al secondo i Mad Dog",
+      "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/04/alex-fontana-ha-vinto-x-factor-2026-_7b2247d1-310c-49fb-a985-0b2f1407a806.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Fri, 4 Dec 2026 00:21:29 +0100"
+      "data": "Fri, 4 Dec 2026 05:17:02 +0100"
     },
     {
-      "titolo": "Il restyling di ANSA.it, notizie al centro in una veste più moderna",
-      "titolo_originale": "Il restyling di ANSA.it, notizie al centro in una veste più moderna",
-      "sommario": "Da oggi online. In evidenza foto, video verticali, podcast e streaming",
-      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/02/il-restyling-di-ansa.it-notizie-al-centro-in-una-veste-piu-moderna_a0181e8e-1ea4-4e21-a57c-add02be89228.html",
+      "titolo": "OpenAI porta anche in Italia 'dots', gli assistenti personali basati sull'IA",
+      "titolo_originale": "OpenAI porta anche in Italia 'dots', gli assistenti personali basati sull'IA",
+      "sommario": "Possono confrontare offerte e portare avanti un compito anche a computer spento",
+      "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/02/openai-porta-anched-in-italia-dots-gli-assistenti-personali-basati-sullia_b9baee51-3e83-4c4f-9f54-23c03c2088c2.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Wed, 2 Dec 2026 15:59:23 +0100"
+      "data": "Wed, 2 Dec 2026 20:01:36 +0100"
     },
     {
-      "titolo": "Giuseppe Fiorello, 'torno a casa su Rai1 con Una storia più grande di noi' / VIDEO",
-      "titolo_originale": "Giuseppe Fiorello, 'torno a casa su Rai1 con Una storia più grande di noi' / VIDEO",
-      "sommario": "Sullo sfondo l'impresa di Fiume. In tour a teatro con Educazione Sentimentale di Cotroneo",
-      "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/02/giuseppe-fiorello-torna-su-rai1-con-una-storia-piu-grande-di-noi_475f0c92-58d5-4e4c-81e9-96cf5eea6dd9.html",
+      "titolo": "Garlasco, indagato il colonnello del Ris dei Carabinieri Marino",
+      "titolo_originale": "Garlasco, indagato il colonnello del Ris dei Carabinieri Marino",
+      "sommario": "Perquisizioni disposte dai pm di Pavia a casa e nella sede del Reparto",
+      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Wed, 2 Dec 2026 19:09:01 +0100"
+      "data": "Fri, 4 Dec 2026 20:44:35 +0100"
     },
     {
-      "titolo": "Neve e sole ad alta quota, solo il 13% degli adulti protegge la propria pelle",
-      "titolo_originale": "Neve e sole ad alta quota, solo il 13% degli adulti protegge la propria pelle",
-      "sommario": "Oncologo Ascierto, 'd'inverno i danni si accumulano come ad agosto'. I 6 errori da evitare",
-      "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/02/neve-e-sole-ad-alta-quota-solo-il-13-degli-adulti-protegge-la-propria-pelle_b67fae03-1ac7-472e-b5e2-a161d17723d5.html",
+      "titolo": "Serie A, in campo Bologna-Roma DIRETTA",
+      "titolo_originale": "Serie A, in campo Bologna-Roma DIRETTA",
+      "sommario": "Si gioca l'anticipo della 14ma giornata di campionato",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-in-campo-bologna-roma-diretta_a985800e-ce7e-421f-9afe-da432a06d09f.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Wed, 2 Dec 2026 15:43:15 +0100"
+      "data": "Fri, 4 Dec 2026 21:18:06 +0100"
     },
     {
-      "titolo": "L'amore di Jackie Kennedy per gli abiti Chanel",
-      "titolo_originale": "L'amore di Jackie Kennedy per gli abiti Chanel",
-      "sommario": "Complice un'amica italiana, per il pubblico americano sceglieva il 'made in Usa'",
-      "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/03/lamore-di-jackie-kennedy-per-gli-abiti-chanel_0386355f-7d84-48af-94ab-788bd785dff4.html",
-      "fonte": "ANSA",
-      "lingua_originale": "it",
-      "data": "Thu, 3 Dec 2026 20:00:26 +0100"
-    },
-    {
-      "titolo": "Non solo noioso, stare in coda aumenta il rischio di infezioni",
-      "titolo_originale": "Non solo noioso, stare in coda aumenta il rischio di infezioni",
-      "sommario": "Meglio avanzare facendo meno passi, ma più lunghi",
-      "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/03/non-solo-noioso-stare-in-coda-aumenta-il-rischio-di-infezioni_dd6375a4-3d33-4331-9427-9119fabe4f8d.html",
-      "fonte": "ANSA",
-      "lingua_originale": "it",
-      "data": "Thu, 3 Dec 2026 08:25:22 +0100"
-    },
-    {
-      "titolo": "Meloni incalza von der Leyen: 'Serve un bilancio Ue equilibrato'",
-      "titolo_originale": "Meloni incalza von der Leyen: 'Serve un bilancio Ue equilibrato'",
-      "sommario": "Un'ora di incontro a Palazzo Chigi. E Le Pen chiederà alla premier di rallentare l'iter",
-      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/meloni-riceve-von-der-leyen-serve-un-accordo-equilibrato-sul-bilancio_4aa4e48f-5900-4697-8e4f-874439aee3d7.html",
-      "fonte": "ANSA",
-      "lingua_originale": "it",
-      "data": "Fri, 4 Dec 2026 07:25:33 +0100"
-    },
-    {
-      "titolo": "Sciopero di 24 ore dei sindacati di base, disagi per bus e metro",
-      "titolo_originale": "Sciopero di 24 ore dei sindacati di base, disagi per bus e metro",
-      "sommario": "Oggi a rischio anche i servizi di sanità e scuola",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html",
-      "fonte": "ANSA",
-      "lingua_originale": "it",
-      "data": "Fri, 4 Dec 2026 07:33:01 +0100"
-    },
-    {
-      "titolo": "Generazione curriculum perfetto. Andrea e Elias: “A 30 anni ci dicono che siamo troppo qualificati”",
-      "titolo_originale": "Generazione curriculum perfetto. Andrea e Elias: “A 30 anni ci dicono che siamo troppo qualificati”",
-      "sommario": "Hanno laurea, master, sanno almeno due lingue ma molti Millennials restano intrappolati tra precariato e rinunce: “Il lavoro stabile resta un miraggio, costretti ad abbandonare i nostri sogni”",
-      "link": "https://www.repubblica.it/cronaca/2026/12/04/news/avere_30_anni_lavoro_studi_precariato_storie-425770047/",
+      "titolo": "Antonelli campione, la Zecca dello Stato celebra Kimi: una moneta per la vittoria del mondiale",
+      "titolo_originale": "Antonelli campione, la Zecca dello Stato celebra Kimi: una moneta per la vittoria del mondiale",
+      "sommario": "Valore nominale di tre euro, coniata in 3979 esemplari",
+      "link": "https://www.repubblica.it/sport/formulauno/2026/12/04/news/antonelli_moneta_zecca_dello_stato-425773237/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 01:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 19:08:16 +0000"
     },
     {
-      "titolo": "Condono dei vecchi abusi per 4 milioni di italiani, l’opposizione: è un liberi tutti",
-      "titolo_originale": "Condono dei vecchi abusi per 4 milioni di italiani, l’opposizione: è un liberi tutti",
-      "sommario": "Nuova bozza di maxi-sanatoria: costerà 2 mila euro a pratica, incasso di 8,6 miliardi. Allarme dei Comuni ma la maggioranza insiste. Schlein: la contrasteremo con forza",
-      "link": "https://www.repubblica.it/politica/2026/12/04/news/condono_vecchi_abusi_4_milioni_italiani_opposizione-425770425/",
+      "titolo": "Riti sessuali in latino, orfani violentati, finti lockdown: gli orrori dell’accademia Vivarium Novum",
+      "titolo_originale": "Riti sessuali in latino, orfani violentati, finti lockdown: gli orrori dell’accademia Vivarium Novum",
+      "sommario": "Nelle 106 pagine dell’ordinanza della Dda di Napoli, il sistema costruito dal fondatore e direttore Luigi Miraglia tra Frascati e Montella: dieci vittime accertate, tra cui due minorenni, violenze sessuali, riti iniziatici e isolamento. Il gip: “Un sistema organizzato di assoggettamento e sfruttamento sessuale”. Lo stop di Oxford alla collaborazione nel 2020",
+      "link": "https://roma.repubblica.it/cronaca/2026/12/04/news/vivarium_novum_accademia_orrori_abusi_riti_esoterici_ragazzi_maestro_miraglia-425773195/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 18:53:10 +0000"
     },
     {
-      "titolo": "Napoli, l’odissea nell’ufficio condono: “Sommersi da migliaia di carte”",
-      "titolo_originale": "Napoli, l’odissea nell’ufficio condono: “Sommersi da migliaia di carte”",
-      "sommario": "Viaggio nelle stanze del Comune dove giacciono richieste vecchie anche di 40 anni: sono oltre 42 mila le istanze. A fronteggiarle solo 7 dipendenti",
-      "link": "https://napoli.repubblica.it/cronaca/2026/12/04/news/napoli_l_odissea_nell_ufficio_condono_sono_42mila_le_pratiche_arretrate-425770365/",
+      "titolo": "John Bolton, ex consigliere di Trump, condannato a 6 mesi di carcere: diffuse informazioni riservate",
+      "titolo_originale": "John Bolton, ex consigliere di Trump, condannato a 6 mesi di carcere: diffuse informazioni riservate",
+      "sommario": "Aveva inviato informazioni classificate a dei familiari, un reato che i procuratori hanno definito una minaccia sconsiderata alla sicurezza nazionale degli Stati Uniti. Trump: “Non ha servito bene il Paese, e quando non lo si fa è giusto che accada questo”",
+      "link": "https://www.repubblica.it/esteri/2026/12/04/news/ex_consigliere_trump_john_bolton_condannato_6_mesi_diffusione_informazioni_riservate-425773147/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 18:39:30 +0000"
     },
     {
-      "titolo": "Manovra 2027, cosa cambia: dalle pensioni al condono, la guida completa",
-      "titolo_originale": "Manovra 2027, cosa cambia: dalle pensioni al condono, la guida completa",
-      "sommario": "Addio al bollo sulle auto fino a 80 kW, Irpef al 33% fino a 55 mila euro, bonus mamme da 100 euro, carta sanitaria per gli over 75 e più fondi alla sanità. Ecco i 157 articoli della manovra 2027, spiegati e aggiornati in tempo reale con le modifiche in discussione: filtra per parola chiave, tema o profilo - famiglie, lavoratori, donne - e scarica il pdf delle norme che ti interessano",
-      "link": "https://www.repubblica.it/economia/2026/12/04/news/manovra_2027_pensioni_condono_rottamazione_cartelle-425769106/",
+      "titolo": "Condono: migliaia di pratiche, pochi dipendenti. Da Roma a Bari, Comuni sommersi dagli arretrati",
+      "titolo_originale": "Condono: migliaia di pratiche, pochi dipendenti. Da Roma a Bari, Comuni sommersi dagli arretrati",
+      "sommario": "La Fp Cgil: “Architetti e ingegneri le professionalità più difficili da assumere e trattenere per gli enti locali”",
+      "link": "https://www.repubblica.it/economia/2026/12/04/news/condono_pratiche_dipendenti_comuni_arretrati-425773076/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 18:04:50 +0000"
     },
     {
-      "titolo": "Domande e risposte: cosa è la crittografia che difende conti, chat e sistemi informatici",
-      "titolo_originale": "Domande e risposte: cosa è la crittografia che difende conti, chat e sistemi informatici",
-      "sommario": "La minaccia non è imminente ma neanche così lontana. La corsa ad aggiornare i sistemi di protezione di pc e aziende",
-      "link": "https://www.repubblica.it/economia/2026/12/04/news/crittografia_ia_chat_conti_sistemi_informatici-425770558/",
+      "titolo": "Alicia Giménez-Bartlett: “Questa destra è una catastrofe, ci riporta verso Franco”",
+      "titolo_originale": "Alicia Giménez-Bartlett: “Questa destra è una catastrofe, ci riporta verso Franco”",
+      "sommario": "L’autrice di Petra Delicado commenta il quadro politico dopo la vittoria di Vox in Spagna. “Ho paura, a rischio le conquiste sui diritti delle donne”",
+      "link": "https://www.repubblica.it/cultura/2026/12/04/news/alicia_gimenez-bartlett_vox_destra_catastrofe_ci_riporta_verso_franco-425773061/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 17:59:01 +0000"
     },
     {
-      "titolo": "Vitelli: “La formazione tecnica non è un ripiego. Il 60% delle nostre aziende non trova figure”",
-      "titolo_originale": "Vitelli: “La formazione tecnica non è un ripiego. Il 60% delle nostre aziende non trova figure”",
-      "sommario": "La presidente di Altagamma ha scritto alla premier Meloni per affrontare il nodo: “Va superata la contrapposizione tra lavoro manuale e intellettuale”",
-      "link": "https://www.repubblica.it/economia/2026/12/04/news/vitelli_azimut_altagamma_formazione_universita_ia_lavoro_manuale-425770536/",
+      "titolo": "Camilla non c’è più: morta la ragazzina malata di tumore che era entrata al Foro Italico con Sinner",
+      "titolo_originale": "Camilla non c’è più: morta la ragazzina malata di tumore che era entrata al Foro Italico con Sinner",
+      "sommario": "Sei mesi dopo la finale degli Internazionali di tennis, si è spenta la giovane che aveva tirato la monetina per il sorteggio",
+      "link": "https://www.repubblica.it/cronaca/2026/12/04/news/camilla_ritelli_morta_sinner_foro_italico-425772984/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 17:39:52 +0000"
     },
     {
-      "titolo": "Ulivieri: “Mancini ha il diritto di andare ad Atreju, ma non parli di figuracce”",
-      "titolo_originale": "Ulivieri: “Mancini ha il diritto di andare ad Atreju, ma non parli di figuracce”",
-      "sommario": "Il presidente di Assoallenatori: “Abbiamo scelto di sostenere Galliani perché Malagò non ci ha mai coinvolto nelle sue scelte”",
-      "link": "https://www.repubblica.it/sport/calcio/nazionale/2026/12/04/news/ulivieri_intervista_mancini_atreju-425770529/",
+      "titolo": "Lega, lo spettro della scissione dei nordisti. Scontro Garavaglia-Salvini",
+      "titolo_originale": "Lega, lo spettro della scissione dei nordisti. Scontro Garavaglia-Salvini",
+      "sommario": "Tanti non si riconoscono più nel Carroccio e mettono in dubbio una ricandidatura. Tra le ipotesi un’associazione o un nuovo partito",
+      "link": "https://www.repubblica.it/politica/2026/12/04/news/lega_scissione_scontro_salvini_garavaglia_dissidenti_lombardia-425772919/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 17:11:58 +0000"
     },
     {
-      "titolo": "Pizzini, misteri e hard disk: nelle carte di De Gennaro la lezione di Eco sui complotti",
-      "titolo_originale": "Pizzini, misteri e hard disk: nelle carte di De Gennaro la lezione di Eco sui complotti",
-      "sommario": "Lo scoop delle indagini su Berlusconi nel ‘94, l’agenda rossa di Borsellino e il paradosso del passo indietro sulla tecnologia. Tutti elementi che compaiono in questa storia",
-      "link": "https://www.repubblica.it/cronaca/2026/12/04/news/pizzini_misteri_e_hard_disk_nelle_carte_di_de_gennaro_la_lezione_di_eco_sui_complotti-425770254/",
+      "titolo": "Brunori Sas: “La coerenza è stata una gabbia. Oggi so perdonarmi”",
+      "titolo_originale": "Brunori Sas: “La coerenza è stata una gabbia. Oggi so perdonarmi”",
+      "sommario": "Gli inizi da parcheggiatore notturno, i primi concerti pagati pochissimo. La Calabria e il rapporto con le origini. A pochi giorni dalla pubblicazione del suo album live e del doc su Sky il cantautore si racconta. “Cominciare tardi aiuta, a vent’anni ero un coglione”. “Mio padre votava Msi. Imprenditore, credeva che i comunisti fossero dei perdigiorno. Le discussioni infuriavano ma era più vicino a me di quanto potesse immaginare”",
+      "link": "https://www.repubblica.it/spettacoli/musica/2026/12/04/news/brunori_sas_intervista_album_live_tuttobrunori_coerenza_una_gabbia-425772902/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 17:07:29 +0000"
     },
     {
-      "titolo": "Garlasco, Alberto Stasi ai giudici: “La mia storia è una tragedia, ma non ho mai perso la speranza”",
-      "titolo_originale": "Garlasco, Alberto Stasi ai giudici: “La mia storia è una tragedia, ma non ho mai perso la speranza”",
-      "sommario": "Nell’istanza di revisione il condannato per l’omicidio di Chiara Poggi parla in prima persona: “Mi auguro che il grido di dolore del giovane me stesso trovi una risposta”",
-      "link": "https://milano.repubblica.it/cronaca/2026/12/04/news/stasi_richiesta_revisione_omicidio_garlasco-425770207/",
+      "titolo": "Corrado di tutti. A Più libri più liberi a Roma il nostro omaggio al grande Augias",
+      "titolo_originale": "Corrado di tutti. A Più libri più liberi a Roma il nostro omaggio al grande Augias",
+      "sommario": "Sabato 5 dicembre all’Auditorium della Nuvola dell’Eur alle 12,30 l’appuntamento per ricordare il giornalista e divulgatore culturale anima di Repubblica",
+      "link": "https://www.repubblica.it/cultura/2026/12/04/news/corrado_augias_evento_ricordo_roma_auditorium_piu_libri_piu_liberi-425772826/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 16:50:25 +0000"
     },
     {
-      "titolo": "Italy’s nuclear comeback takes shape with 2035 as the target",
-      "titolo_originale": "Italy’s nuclear comeback takes shape with 2035 as the target",
-      "sommario": "The key questions surrounding the return of nuclear power in the form of small modular reactors, from technology and potential locations to timelines and investment",
-      "link": "https://www.repubblica.it/en/europe/news/2026/12/04/news/italy-nuclear-energy-comeback-smr-2035-425769685/",
+      "titolo": "In Ferrari si litiga ancora. Il team principal Vasseur bacchetta Hamilton: “Il capo sono io, non lui”",
+      "titolo_originale": "In Ferrari si litiga ancora. Il team principal Vasseur bacchetta Hamilton: “Il capo sono io, non lui”",
+      "sommario": "Il pilota britannico aveva proposto una soluzione per gestire i duelli con Leclerc, ma l’ingegnere francese gli ricorda le gerarchie interne. Intanto Norris vola nelle libere di Abu Dhabi, Ferrari in difficoltà",
+      "link": "https://www.repubblica.it/sport/formulauno/2026/12/04/news/vasseur_hamilton_ferrari_gp_abu_dhabi-425772780/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 04 Dec 2026 00:00:00 +0000"
+      "data": "Fri, 04 Dec 2026 16:34:04 +0000"
     },
     {
-      "titolo": "I coloni israeliani vogliono liberare la Terra Santa dai cristiani",
-      "titolo_originale": "Israeli settlers want to rid the Holy Land of Christians",
-      "sommario": "Sostenuti dallo Stato israeliano e incoraggiati dall'inerzia internazionale, i coloni hanno rivolto la loro attenzione alle chiese.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
+      "titolo": "L'Iran cerca una cooperazione collettiva mentre ospita il vertice dell'ECO a pochi mesi dall'inizio della guerra",
+      "titolo_originale": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "sommario": "Alti funzionari di 10 nazioni si riuniscono a Teheran in un contesto di conflitto, sanzioni, inflazione e blocco navale da parte degli Stati Uniti.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 06:48:59 +0000"
+      "data": "Fri, 04 Dec 2026 20:05:19 +0000"
     },
     {
-      "titolo": "Barrow, il Presidente del Gambia, cerca la rielezione dopo aver infranto una promessa",
-      "titolo_originale": "The Gambia’s Barrow seeks re-election on a broken promise",
-      "sommario": "Il presidente sta cercando di ottenere un terzo mandato in base alla costituzione che ha ripetutamente promesso di sostituire.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
+      "titolo": "La stella pakistana del squash femminile: \"Trasforma la tua sordità in un punto di forza\"",
+      "titolo_originale": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+      "sommario": "La giocatrice di squash femminile numero uno in Pakistan, Sana Bahadar, afferma che i suoi problemi di udito e di linguaggio non l'hanno mai frenata.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 06:47:39 +0000"
+      "data": "Fri, 04 Dec 2026 19:34:49 +0000"
     },
     {
-      "titolo": "L'allevamento di quaglie diventa una ancora di salvezza per le famiglie nella Striscia di Gaza",
-      "titolo_originale": "Quail farming becoming a lifeline for families in Gaza Strip",
-      "sommario": "Gli allevatori di quaglie di Gaza stanno ricostruendo i loro allevamenti per nutrire le proprie famiglie e guadagnarsi da vivere.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+      "titolo": "Perché Jared Kushner sta facendo causa per un libro sui suoi affari in Medio Oriente?",
+      "titolo_originale": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+      "sommario": "Il genero di Trump sta citando in giudizio un autore e il suo editore per le affermazioni secondo cui i leader del Golfo gli avrebbero fornito l'accesso ad almeno 2 miliardi di dollari.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 06:14:51 +0000"
+      "data": "Fri, 04 Dec 2026 19:28:06 +0000"
     },
     {
-      "titolo": "Perché il Regno Unito sta posticipando una decisione sul petrolio di Rosebank fino al 2027?",
-      "titolo_originale": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-      "sommario": "Il Regno Unito rinvia la decisione sul giacimento petrolifero di Rosebank al prossimo anno, mentre i deputati laburisti sono divisi su clima, posti di lavoro e sicurezza energetica.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+      "titolo": "Un giudice statunitense afferma che il Kennedy Center potrebbe chiudere a causa di Trump",
+      "titolo_originale": "US judge says Kennedy Center can close in bump for Trump",
+      "sommario": "La ristrutturazione della sede delle arti dello spettacolo è uno dei diversi sforzi compiuti da Trump per trasformare la capitale degli Stati Uniti a sua immagine e somiglianza.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 05:24:06 +0000"
+      "data": "Fri, 04 Dec 2026 18:53:21 +0000"
     },
     {
-      "titolo": "Mappatura di 150 attacchi navali nello Stretto di Hormuz e oltre, nel contesto della guerra tra Iran e Stati Uniti",
-      "titolo_originale": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-      "sommario": "Gli incidenti marittimi sono stati confermati nello Stretto di Hormuz e nelle sue vicinanze, interrompendo il flusso di petrolio.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "titolo": "Cos'è Sarov e perché è fondamentale per il programma di armamenti nucleari della Russia?",
+      "titolo_originale": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+      "sommario": "Sarov, una città russa chiusa, rimane avvolta nel mistero dopo un'esplosione mortale nel suo centro di ricerca nucleare.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 05:22:45 +0000"
+      "data": "Fri, 04 Dec 2026 18:47:22 +0000"
     },
     {
-      "titolo": "Rodriguez del Venezuela chiede unità al ritorno di Edmundo dall'esilio",
-      "titolo_originale": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-      "sommario": "Il leader dell'opposizione venezuelana Edmundo Gonzalez è stato accolto come un eroe dopo due anni di esilio.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+      "titolo": "I democratici ottengono 260 seggi alla Camera dei rappresentanti degli Stati Uniti, il numero più alto in oltre 30 anni",
+      "titolo_originale": "Democrats secure 260 seats in US House – the most in more than 30 years",
+      "sommario": "La vittoria in un distretto rurale del Minnesota contribuirà a definire gli ultimi due anni controversi della presidenza di Trump.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 05:12:21 +0000"
+      "data": "Fri, 04 Dec 2026 18:46:21 +0000"
     },
     {
-      "titolo": "Il CEO del Museo Canadese per i Diritti Umani si dimette dopo le reazioni negative alla mostra sulla Nakba",
-      "titolo_originale": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-      "sommario": "Le dimissioni di Isha Khan seguono le critiche mosse da gruppi ebraico-canadesi in merito a una mostra.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
+      "titolo": "L'ex consigliere per la sicurezza nazionale di Trump, Bolton, è stato condannato a sei mesi di carcere",
+      "titolo_originale": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+      "sommario": "Il principale critico di Trump, che ha prestato servizio durante il primo mandato del presidente, si è dichiarato colpevole di aver gestito in modo improprio informazioni classificate nel mese di giugno.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 05:07:15 +0000"
+      "data": "Fri, 04 Dec 2026 18:31:20 +0000"
     },
     {
-      "titolo": "Taybeh accende l'albero di Natale pochi giorni dopo che i coloni israeliani hanno incendiato la chiesa",
-      "titolo_originale": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-      "sommario": "Taybeh, l'unico villaggio interamente cristiano nella Cisgiordania occupata, ha organizzato un evento di accensione dell'albero di Natale.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
+      "titolo": "Jerusalem Daily: un neonato muore di freddo a Gaza",
+      "titolo_originale": "Jerusalem Daily: Newborn dies of cold in Gaza",
+      "sommario": "Un neonato muore di freddo in una tenda a Gaza mentre la forza di stabilizzazione internazionale si prepara a intervenire.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 04:36:06 +0000"
+      "data": "Fri, 04 Dec 2026 18:12:02 +0000"
     },
     {
-      "titolo": "Uno studio avverte che l'IA consente la sorveglianza di massa e la profilazione del pubblico",
-      "titolo_originale": "AI enables mass surveillance and profiling of the public, study warns",
-      "sommario": "Secondo i ricercatori, gli agenti IA stanno erodendo la \"pratica dell'oscurità\" che in passato rendeva impraticabile la sorveglianza di massa.",
-      "link": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
+      "titolo": "Gli alleati occidentali dell'Ucraina promettono una stretta più severa sulla \"flotta ombra\" della Russia",
+      "titolo_originale": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+      "sommario": "La dichiarazione rilasciata dopo l'incontro di Parigi afferma che i Paesi imporranno ispezioni più rigorose, sanzioni e divieti alle petroliere.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 04:20:32 +0000"
+      "data": "Fri, 04 Dec 2026 18:00:30 +0000"
     },
     {
-      "titolo": "Sydney soffoca nella prima grande ondata di caldo della stagione degli incendi boschivi australiana",
-      "titolo_originale": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-      "sommario": "L'ondata di caldo arriva mentre l'Australia si prepara ad affrontare un forte El Niño quest'estate, il che fa temere una stagione di incendi boschivi particolarmente difficile.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+      "titolo": "L'esercito israeliano uccide sei persone vicino alla zona cuscinetto nel sud della Siria",
+      "titolo_originale": "Israeli army kills six people near southern Syria buffer zone",
+      "sommario": "L'agenzia di stampa siriana riferisce che il governo sta indagando su un gruppo armato sospettato di aver tentato di entrare nella zona.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 04 Dec 2026 03:50:26 +0000"
+      "data": "Fri, 04 Dec 2026 17:37:57 +0000"
     },
     {
-      "titolo": "Il piano regolatore di Ulan-Ude vince il premio di architettura dell'Estremo Oriente",
-      "titolo_originale": "Ulan-Ude development master plan wins Far East's architecture award",
-      "sommario": "Al concorso sono state presentate oltre 300 candidature provenienti da tutte e undici le regioni dell'Estremo Oriente",
-      "link": "https://tass.com/economy/2229403",
+      "titolo": "Colloquio Macron-Burnham, i preparativi dell'Europa per la guerra: alto diplomatico russo",
+      "titolo_originale": "Macron-Burnham conversation, Europe’s preparations for war: senior Russian diplomat",
+      "sommario": "Il viceministro degli Esteri Alexander Grushko ha affermato che la Russia giudica \"la direzione in cui si sta muovendo l'Europa non dalle sue parole, ma dalle sue azioni concrete, soprattutto nel campo del rafforzamento militare\".",
+      "link": "https://tass.com/politics/2229969",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 10:29:52 +0300"
+      "data": "Fri, 04 Dec 2026 23:21:57 +0300"
     },
     {
-      "titolo": "Le regioni artiche potrebbero ricevere ogni anno fino a 240 milioni di dollari da progetti di investimento — esperto",
-      "titolo_originale": "Arctic regions may receive annually up to $240 million from investment projects — expert",
-      "sommario": "Il Direttore Generale del Centro di esperti - Ufficio progetti per lo sviluppo dell'Artico ha osservato che i finanziamenti aumenteranno grazie a progetti nuovi e già realizzati",
-      "link": "https://tass.com/economy/2229401",
+      "titolo": "La FIBA proroga la sospensione della Russia dal basket internazionale fino a febbraio 2027",
+      "titolo_originale": "FIBA extends Russia's suspension from int'l basketball until February 2027",
+      "sommario": "Secondo un altro comunicato, l'organizzazione ha approvato la partecipazione della Russia e della Bielorussia alla regione Asia-Pacifico di eFIBA, la competizione ufficiale di eSport della FIBA.",
+      "link": "https://tass.com/sports/2229963",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 10:27:59 +0300"
+      "data": "Fri, 04 Dec 2026 23:05:32 +0300"
     },
     {
-      "titolo": "L'Afghanistan è interessato allo status di osservatore presso l'UEE – Inviato speciale del Presidente",
-      "titolo_originale": "Afghanistan interested in observer status with EAEU — special presidential envoy",
-      "sommario": "Il Paese deve \"soddisfare le condizioni\" per farlo, ha dichiarato l'inviato speciale presidenziale russo Zamir Kabulov.",
-      "link": "https://tass.com/politics/2229399",
+      "titolo": "Londra e Parigi affermano che il colloquio Macron-Burnham non ha mai avuto luogo",
+      "titolo_originale": "London, Paris say Macron-Burnham talk never happened",
+      "sommario": "Anche il Regno Unito e la Francia hanno chiesto un cessate il fuoco immediato in Ucraina, il rifiuto di un'ulteriore escalation delle tensioni in Europa e colloqui di pace con l'Ucraina.",
+      "link": "https://tass.com/world/2229961",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 10:24:33 +0300"
+      "data": "Fri, 04 Dec 2026 22:57:40 +0300"
     },
     {
-      "titolo": "L'Europa preleva un quarto dei volumi di gas immessi negli impianti di stoccaggio sotterraneo (USS) in estate",
-      "titolo_originale": "Europe withdraws quarter of gas volumes injected into UGS facilities in summer",
-      "sommario": "I prelievi netti di gas dagli impianti europei di stoccaggio sotterraneo (UGS) durante i 36 giorni del periodo autunno-inverno hanno raggiunto il livello record di 13 miliardi di metri cubi, superiore del 44% rispetto alla media quinquennale",
-      "link": "https://tass.com/economy/2229397",
+      "titolo": "Per la prima volta in Russia viene certificato un diamante blu — Alrosa",
+      "titolo_originale": "Blue diamond certified in Russia for the first time — Alrosa",
+      "sommario": "La gemma a taglio pera da 1,37 carati ha ricevuto i massimi voti dagli esperti",
+      "link": "https://tass.com/economy/2229955",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 10:19:21 +0300"
+      "data": "Fri, 04 Dec 2026 22:00:02 +0300"
     },
     {
-      "titolo": "Il Gruppo tattico Ovest distrugge 195 droni ucraini e 50 sistemi robotici terrestri nell'ultima giornata",
-      "titolo_originale": "Battlegroup West destroys 195 Ukrainian UAVs, 50 ground robotic systems over past day",
-      "sommario": "Nelle ultime 24 ore, le unità del gruppo tattico hanno distrutto un sistema d'artiglieria semovente Gvozdika nemico, 17 veicoli a motore e fino a 210 uomini",
-      "link": "https://tass.com/politics/2229389",
+      "titolo": "Le tariffe di Transneft per il trasporto di petrolio aumenteranno del 5% nel 2027",
+      "titolo_originale": "Transneft’s oil transportation tariffs to increase by 5% in 2027",
+      "sommario": "L'ordinanza entrerà in vigore il 1° gennaio",
+      "link": "https://tass.com/economy/2229949",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 09:58:33 +0300"
+      "data": "Fri, 04 Dec 2026 21:49:31 +0300"
     },
     {
-      "titolo": "Due persone uccise e cinque ferite negli attacchi ucraini nella regione di Belgorod nell'ultima giornata",
-      "titolo_originale": "Two people killed, five injured in Ukrainian attacks in Belgorod Region over past day",
-      "sommario": "229 droni ucraini sono stati abbattuti o neutralizzati nella regione nell'ultima giornata",
-      "link": "https://tass.com/politics/2229381",
+      "titolo": "Il Kazakistan è pronto ad aumentare le esportazioni industriali verso i Paesi dell'ECO di 1 miliardo di dollari – Primo Ministro",
+      "titolo_originale": "Kazakhstan ready to increase industrial exports to ECO countries by $1 bln — PM",
+      "sommario": "Il fatturato commerciale del Kazakistan con i Paesi dell'ECO è aumentato del 12,1% nel 2023, superando i 15 miliardi di dollari",
+      "link": "https://tass.com/economy/2229947",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 09:50:08 +0300"
+      "data": "Fri, 04 Dec 2026 21:42:52 +0300"
     },
     {
-      "titolo": "Teheran lavorerà all'elaborazione delle regole per la navigazione sicura nello Stretto di Hormuz — politico iraniano",
-      "titolo_originale": "Tehran to work out rules of safe navigation in Hormuz Strait — Iranian politician",
-      "sommario": "Lo Stretto di Hormuz fa parte dell'Iran, quindi continuerà a proteggere lo stretto, a prendersi cura della situazione ambientale e del passaggio delle navi attraverso di esso, ha sottolineato Mohammad Ali Amani",
-      "link": "https://tass.com/world/2229379",
+      "titolo": "La Russia risponderà ai sequestri pirateschi di navi civili da parte dei Paesi occidentali – ambasciata",
+      "titolo_originale": "Russia to respond to Western countries’ pirate seizures of civilian vessels — embassy",
+      "sommario": "La parte russa risponderà utilizzando tutte le forze e i mezzi disponibili in tutte le parti degli oceani del mondo, si legge nella dichiarazione.",
+      "link": "https://tass.com/politics/2229945",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 09:49:13 +0300"
+      "data": "Fri, 04 Dec 2026 21:40:17 +0300"
     },
     {
-      "titolo": "Mosca e Teheran ottengono ottimi risultati in politica, scienza ed economia — politico iraniano",
-      "titolo_originale": "Moscow, Tehran yield excellent results in politics, science, economy — Iranian politician",
-      "sommario": "Mohammad-Ali Amani ha sottolineato che i parlamenti iraniano e russo godono di ottimi rapporti",
-      "link": "https://tass.com/world/2229377",
+      "titolo": "La NATO e l'UE intendono prolungare il conflitto ucraino — alto diplomatico russo",
+      "titolo_originale": "NATO, EU intend to protract Ukrainian conflict — senior Russian diplomat",
+      "sommario": "Alexander Grushko ha sottolineato che, al momento attuale, \"l'Europa non si comporta come una parte coinvolta nei negoziati volti a raggiungere un accordo, ma piuttosto come un grosso ostacolo a tale accordo\".",
+      "link": "https://tass.com/politics/2229941",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 09:35:05 +0300"
+      "data": "Fri, 04 Dec 2026 21:38:45 +0300"
     },
     {
-      "titolo": "Le difese aeree russe abbattano 332 droni durante la notte",
-      "titolo_originale": "Russian air defenses shoot down 332 drones overnight",
-      "sommario": "I droni ucraini sono stati intercettati sopra dieci regioni russe",
-      "link": "https://tass.com/politics/2229375",
+      "titolo": "Il viceministro degli Esteri russo afferma che Kallas continua a ripetere sempre la stessa cosa, come nel film \"Ricomincio da capo\"",
+      "titolo_originale": "Russian deputy foreign minister says Kallas keeps saying same thing, like Groundhog Day",
+      "sommario": "Alexander Grushko ha aggiunto che gli apologeti della sicurezza euro-atlantica ignorano completamente il principio dell'indivisibilità della sicurezza",
+      "link": "https://tass.com/politics/2229939",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 09:05:12 +0300"
+      "data": "Fri, 04 Dec 2026 21:37:33 +0300"
     },
     {
-      "titolo": "La Lituania sospende lo schieramento di truppe al confine con la regione di Kaliningrad, afferma il ministro",
-      "titolo_originale": "Lithuania suspends deployment of troops to border with Kaliningrad Region, minister says",
-      "sommario": "Il Ministero dell'Interno lituano aveva precedentemente elaborato un piano per rafforzare il confine con la regione di Kaliningrad",
-      "link": "https://tass.com/world/2229373",
+      "titolo": "La Russia considera le dichiarazioni dell'Europa sui preparativi per un conflitto armato come una minaccia — diplomatico",
+      "titolo_originale": "Russia views Europe’s statements on preparations for armed conflict as threat — diplomat",
+      "sommario": "Il viceministro degli Esteri russo Alexander Grushko ha affermato che molti funzionari europei stanno iniziando a dichiarare di aver accelerato i loro preparativi a tal punto da essere pronti per una guerra con la Russia.",
+      "link": "https://tass.com/politics/2229935",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 08:52:27 +0300"
+      "data": "Fri, 04 Dec 2026 21:34:32 +0300"
     },
     {
-      "titolo": "L'ex premier deposta ritarda il suo ritorno in Bangladesh (VIDEO)",
-      "titolo_originale": "Ousted PM delays return to Bangladesh (VIDEO)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b125b0d85f5405b175d0418.jpg\" style=\"margin-right: 10px;\" /> Ousted Bangladesh PM Sheikh Hasina has changed her plans to return to her country on December 16, but she’ll do it before 2027, an aide said <br /><a href=\"https://rt-english.com/news/649658-sheikh-hasina-bangladesh-return/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649658-sheikh-hasina-bangladesh-return/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "I piani di guerra di Burnham e Macron, il terrore in Cisgiordania, la nuova Cortina di ferro cala: le storie che hanno segnato la settimana",
+      "titolo_originale": "Burnham and Macron’s war plans, terror in the West Bank, the new Iron Curtain descends: The stories that shaped the week",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12db2e2030274f8743282f.png\" style=\"margin-right: 10px;\" /> Tra le notizie principali di RT di questa settimana figurano le presunte minacce di guerra da parte di Andy Burnham ed Emmanuel Macron e il ritorno della divisione della Guerra Fredda in Europa <br /><a href=\"https://rt-english.com/news/649702-rt-top-stories-burnham-macron-ukraine/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "link": "https://rt-english.com/news/649702-rt-top-stories-burnham-macron-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 06:18:32 +0000"
+      "data": "Fri, 04 Dec 2026 20:00:05 +0000"
     },
     {
-      "titolo": "Washington releases second batch of USAID files",
-      "titolo_originale": "Washington releases second batch of USAID files",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12379b20302703a11076bc.jpg\" style=\"margin-right: 10px;\" /> The second batch of USAID files details how the US agency used local influencers and paid ads to shape public opinion abroad <br /><a href=\"https://rt-english.com/news/649669-usaid-files-second-batch/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649669-usaid-files-second-batch/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Moscow names head of G20 delegation",
+      "titolo_originale": "Moscow names head of G20 delegation",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b13070f2030274f87432836.jpg\" style=\"margin-right: 10px;\" /> Russian Foreign Minister Sergey Lavrov will lead Moscow’s delegation at the G20 summit in Miami, the Kremlin has announced <br /><a href=\"https://rt-english.com/russia/649708-lavrov-g20-delegation-miami/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/russia/649708-lavrov-g20-delegation-miami/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 06:15:54 +0000"
+      "data": "Fri, 04 Dec 2026 18:34:51 +0000"
     },
     {
-      "titolo": "EU threatens Meta with massive fine over scam ads",
-      "titolo_originale": "EU threatens Meta with massive fine over scam ads",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b11daf52030276a5929b8e5.jpg\" style=\"margin-right: 10px;\" /> The European Commission has warned Meta of a potential multibillion-dollar fine over scam ads on Facebook and Instagram <br /><a href=\"https://rt-english.com/business/649667-eu-meta-scam-ads/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/business/649667-eu-meta-scam-ads/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Egypt reclaims ancient treasure from UK",
+      "titolo_originale": "Egypt reclaims ancient treasure from UK",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12cda020302750385a41ac.jpeg\" style=\"margin-right: 10px;\" /> Egypt has recovered two artifacts from Britain, including an ancient coffin lid that officials tried to stop from being sold in 2014 <br /><a href=\"https://rt-english.com/africa/649701-egypt-recovers-ancient-coffin-lid-from-uk/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/africa/649701-egypt-recovers-ancient-coffin-lid-from-uk/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 02:18:17 +0000"
+      "data": "Fri, 04 Dec 2026 18:32:07 +0000"
     },
     {
-      "titolo": "Lavrov questions talks with UK, France after alleged leak",
-      "titolo_originale": "Lavrov questions talks with UK, France after alleged leak",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b121a3420302703c049041a.jpg\" style=\"margin-right: 10px;\" /> Lavrov questions talks with the UK and France over a purported Macron-Burnham call about prolonging the Ukraine conflict <br /><a href=\"https://rt-english.com/russia/649668-lavrov-questions-uk-france-talks/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/russia/649668-lavrov-questions-uk-france-talks/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "French ambassador says Paris wants peace after ‘big war’ transcript leak (VIDEO)",
+      "titolo_originale": "French ambassador says Paris wants peace after ‘big war’ transcript leak (VIDEO)",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12ec0e85f5405b0c256da9.jpg\" style=\"margin-right: 10px;\" /> France’s envoy to Russia has claimed that Paris wants peace with Moscow, despite President Macron allegedly making plans for a “big war” <br /><a href=\"https://rt-english.com/russia/649705-france-ambassador-macron-burnham/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/russia/649705-france-ambassador-macron-burnham/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 01:47:08 +0000"
+      "data": "Fri, 04 Dec 2026 16:43:37 +0000"
     },
     {
-      "titolo": "Von der Leyen launches spy unit – media",
-      "titolo_originale": "Von der Leyen launches spy unit – media",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b119e9620302764501e5b29.jpg\" style=\"margin-right: 10px;\" /> A new intelligence unit reporting directly to European Commission President Ursula von der Leyen has begun operating, Rapporteur reports <br /><a href=\"https://rt-english.com/news/649665-von-der-leyen-launches-spy-unit/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649665-von-der-leyen-launches-spy-unit/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Russian-backed Malian forces eliminate 35 terrorists",
+      "titolo_originale": "Russian-backed Malian forces eliminate 35 terrorists",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12cb602030273eaa45edb9.jpg\" style=\"margin-right: 10px;\" /> Mali’s army has reported at least 35 militants killed in a three-day operation backed by Russia’s Africa Corps <br /><a href=\"https://rt-english.com/africa/649692-mali-russia-africa-corps-neutralize-35-terrorists/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/africa/649692-mali-russia-africa-corps-neutralize-35-terrorists/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Fri, 04 Dec 2026 00:38:59 +0000"
+      "data": "Fri, 04 Dec 2026 16:08:47 +0000"
     },
     {
-      "titolo": "Epstein files question returns to Trump’s desk",
-      "titolo_originale": "Epstein files question returns to Trump’s desk",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b11956085f5405176218317.jpg\" style=\"margin-right: 10px;\" /> The US Senate has unanimously approved a bill aimed at forcing the Justice Department to release more records related to Jeffrey Epstein <br /><a href=\"https://rt-english.com/news/649663-epstein-files-question-returns-trump/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649663-epstein-files-question-returns-trump/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "NATO industry shifting to war footing – Russian diplomat",
+      "titolo_originale": "NATO industry shifting to war footing – Russian diplomat",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12d51585f5405b175d0450.jpg\" style=\"margin-right: 10px;\" /> NATO members are putting their economies on a war footing, Russian diplomat Yulia Zhdanova has said <br /><a href=\"https://rt-english.com/russia/649700-nato-industry-shifting-war-footing/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/russia/649700-nato-industry-shifting-war-footing/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Thu, 03 Dec 2026 23:07:07 +0000"
+      "data": "Fri, 04 Dec 2026 15:16:02 +0000"
     },
     {
-      "titolo": "Ex-MP explains why 2029 matters in purported Macron-Burnham call (VIDEO)",
-      "titolo_originale": "Ex-MP explains why 2029 matters in purported Macron-Burnham call (VIDEO)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b11ab4385f5405b0c256d70.png\" style=\"margin-right: 10px;\" /> Aleksandar Pavic tells RT why the 2029 date in the purported Macron-Burnham transcript matters for Trump’s term and Europe’s Ukraine policy <br /><a href=\"https://rt-english.com/news/649660-aleksandar-pavic-2029-macron-burnham-call/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649660-aleksandar-pavic-2029-macron-burnham-call/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "The US midterms may have opened some strategic space for India",
+      "titolo_originale": "The US midterms may have opened some strategic space for India",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12cb7385f54072425395d3.png\" style=\"margin-right: 10px;\" /> Democratic gains may ease tariff pressure on India and improve the prospects for a faster, more favorable US-India trade deal <br /><a href=\"https://rt-english.com/india/649680-us-midterms-india-opportunity/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/india/649680-us-midterms-india-opportunity/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Thu, 03 Dec 2026 21:39:05 +0000"
+      "data": "Fri, 04 Dec 2026 14:28:21 +0000"
     },
     {
-      "titolo": "RT reports from West Bank church torched by Israeli settlers (VIDEOS)",
-      "titolo_originale": "RT reports from West Bank church torched by Israeli settlers (VIDEOS)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b11a3b085f5404ce242aa73.png\" style=\"margin-right: 10px;\" /> RT has filmed the aftermath of an attack on a Christian church by illegal Israeli settlers in the occupied West Bank <br /><a href=\"https://rt-english.com/news/649664-israeli-settlers-attack-christian-churches/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649664-israeli-settlers-attack-christian-churches/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "USAID ‘instrumental’ in Zelensky’s media crackdown – disclosed files",
+      "titolo_originale": "USAID ‘instrumental’ in Zelensky’s media crackdown – disclosed files",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12c82820302734007b2f9d.jpg\" style=\"margin-right: 10px;\" /> Internal USAID documents have revealed the agency’s role in drafting a law that expanded Vladimir Zelensky’s powers over Ukrainian media <br /><a href=\"https://rt-english.com/russia/649697-usaid-ukraine-media-law/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/russia/649697-usaid-ukraine-media-law/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Thu, 03 Dec 2026 21:36:08 +0000"
+      "data": "Fri, 04 Dec 2026 14:17:42 +0000"
     },
     {
-      "titolo": "EU’s Kallas rejects Moscow’s invitation for talks",
-      "titolo_originale": "EU’s Kallas rejects Moscow’s invitation for talks",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b11c93e85f54024f96a62ea.jpg\" style=\"margin-right: 10px;\" /> EU foreign policy chief Kaja Kallas has rejected Russian President Vladimir Putin’s invitation for talks in Moscow <br /><a href=\"https://rt-english.com/news/649666-kallas-rejects-russia-talks/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/649666-kallas-rejects-russia-talks/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "World’s richest get $4 trillion richer in a year – report",
+      "titolo_originale": "World’s richest get $4 trillion richer in a year – report",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12c41185f5405b175d043c.jpg\" style=\"margin-right: 10px;\" /> The world’s billionaires have reportedly amassed nearly $20 trillion in wealth, with their combined fortunes surging by almost 25% in a year <br /><a href=\"https://rt-english.com/business/649699-global-billionaire-wealth-record-ubs/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/business/649699-global-billionaire-wealth-record-ubs/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Thu, 03 Dec 2026 20:38:30 +0000"
+      "data": "Fri, 04 Dec 2026 14:06:55 +0000"
     },
     {
-      "titolo": "Russia ‘faking’ nuclear might – Baltic state’s PM",
-      "titolo_originale": "Russia ‘faking’ nuclear might – Baltic state’s PM",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b11c6dd2030275e342fe33b.jpg\" style=\"margin-right: 10px;\" /> Russia’s nuclear arsenal is merely Soviet-era leftovers and should not be feared, Latvian PM Andris Kulbergs has claimed <br /><a href=\"https://rt-english.com/russia/649662-latvia-nuclear-arsenal-doubts/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/russia/649662-latvia-nuclear-arsenal-doubts/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Macron’s nuclear slip-up: What the alleged leaked call really reveals",
+      "titolo_originale": "Macron’s nuclear slip-up: What the alleged leaked call really reveals",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b12c2cf85f54024f96a630e.jpg\" style=\"margin-right: 10px;\" /> A mistranslated phrase may show Paris is worrying less about diplomacy than about shoring up its atomic strike toolkit <br /><a href=\"https://rt-english.com/news/649698-macron-leaked-call-nuclear/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/649698-macron-leaked-call-nuclear/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Thu, 03 Dec 2026 19:48:30 +0000"
+      "data": "Fri, 04 Dec 2026 13:56:34 +0000"
     }
   ]
 }
