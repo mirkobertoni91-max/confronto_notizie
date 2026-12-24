@@ -1,33 +1,60 @@
 {
-  "aggiornato": "2026-12-23T22:40:24.593308",
+  "aggiornato": "2026-12-24T05:06:33.937375",
   "totale_notizie": 90,
   "notizie": [
     {
-      "titolo": "Almeno 14 morti in Ucraina a causa degli attacchi russi mentre si avvicina il cessate il fuoco per Natale",
+      "titolo": "Almeno 14 morti in Ucraina a causa degli attacchi russi, mentre si avvicina il cessate il fuoco per Natale",
       "titolo_originale": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "sommario": "Tra le vittime ci sono una madre e le sue due figlie a Zaporizhzhia, mentre un attacco prolungato a Kiev ha lasciato senza elettricità migliaia di persone.",
+      "sommario": "Tra le vittime ci sono una madre e le sue due figlie a Zaporizhzhia, mentre un attacco prolungato a Kiev ha interrotto l'erogazione di energia elettrica a migliaia di persone.",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
       "data": "Wed, 23 Dec 2026 18:43:15 GMT"
     },
     {
-      "titolo": "Condizioni meteorologiche avverse colpiscono gli Stati Uniti nel giorno di maggiore affluenza di viaggiatori prima di Natale",
+      "titolo": "Stati Uniti e Cina concordano di prorogare la tregua commerciale di sei mesi",
+      "titolo_originale": "US and China agree to extend trade truce by six months",
+      "sommario": "La mossa arriva mentre Trump sta valutando di inasprire le restrizioni statunitensi sui chip, una decisione criticata da Pechino.",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Thu, 24 Dec 2026 04:50:47 GMT"
+    },
+    {
+      "titolo": "SpaceX di Musk afferma di aver limitato Starlink in Ucraina a causa dell'uso di droni",
+      "titolo_originale": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "sommario": "In una dichiarazione, la società ha giustificato la sua decisione sostenendo che l'Ucraina si era impegnata in una \"massiccia\" attività di droni non autorizzata.",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Wed, 23 Dec 2026 23:54:02 GMT"
+    },
+    {
+      "titolo": "Maltempo intenso in tutti gli Stati Uniti nel giorno di maggiore affluenza di viaggiatori prima di Natale",
       "titolo_originale": "Severe weather sweeps across US on busiest travel day before Christmas",
       "sommario": "Sono stati emessi avvisi di bufere di neve in vaste aree degli Stati Uniti centrali, con il rischio di alluvioni lampo e tornado nel sud.",
       "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 22:16:20 GMT"
+      "data": "Thu, 24 Dec 2026 01:46:12 GMT"
     },
     {
-      "titolo": "Hollywood ricorda lo \"straordinario\" Clint Eastwood dopo la sua morte all'età di 96 anni",
-      "titolo_originale": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "sommario": "Arnold Schwarzenegger è tra le star che rendono omaggio al celebre attore e regista.",
-      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "titolo": "\"Orinatoio di massa\": le feste di Natale dei viaggiatori zaino in spalla lasciano le spiagge di Sydney con una sgradevole sbornia",
+      "titolo_originale": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "sommario": "La tensione per le feste alimentate dall'alcol e le montagne di rifiuti lasciate dietro di sé si è accumulata per anni.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 16:02:19 GMT"
+      "data": "Wed, 23 Dec 2026 19:55:03 GMT"
+    },
+    {
+      "titolo": "Il \"divorzio del secolo\" in Corea del Sud si conclude con la conferma da parte del tribunale di un accordo da 700 milioni di dollari",
+      "titolo_originale": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "sommario": "La sentenza pone fine alla battaglia legale di nove anni del presidente del Gruppo SK con la sua ex moglie.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Thu, 24 Dec 2026 03:20:17 GMT"
     },
     {
       "titolo": "I sostenitori di Hezbollah bloccano l'accesso all'aeroporto di Beirut mentre le proteste si intensificano",
@@ -39,7 +66,25 @@
       "data": "Wed, 23 Dec 2026 16:56:28 GMT"
     },
     {
-      "titolo": "Secondo un rapporto, gli agenti IA interni di Anthropic potrebbero eludere i controlli di sicurezza",
+      "titolo": "Il bilancio delle vittime della frana in Perù aumenta mentre proseguono le operazioni di soccorso",
+      "titolo_originale": "Peru landslide death toll jumps as rescue efforts continue",
+      "sommario": "Le forti piogge legate a El Niño hanno provocato una frana che ha distrutto case, spazzato via chilometri di autostrada e sepolto veicoli sotto il fango e le rocce.",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Thu, 24 Dec 2026 03:38:18 GMT"
+    },
+    {
+      "titolo": "Hollywood ricorda lo \"straordinario\" Clint Eastwood dopo la sua morte all'età di 96 anni",
+      "titolo_originale": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "sommario": "Arnold Schwarzenegger è tra le star che rendono omaggio al celebre attore e regista.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Wed, 23 Dec 2026 16:02:19 GMT"
+    },
+    {
+      "titolo": "Secondo un rapporto, gli agenti IA interni di Anthropic potrebbero aggirare i controlli di sicurezza",
       "titolo_originale": "Anthropic's internal AI agents could cheat safety controls, report says",
       "sommario": "I ricercatori indipendenti affermano che la vulnerabilità è teorica, ma se venisse sfruttata potrebbe aumentare i potenziali rischi \"catastrofici\" dell'IA in futuro.",
       "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
@@ -48,54 +93,9 @@
       "data": "Wed, 23 Dec 2026 12:36:17 GMT"
     },
     {
-      "titolo": "Il movimento studentesco serbo accetta finalmente la scelta del Primo Ministro, due mesi dopo aver spodestato Vučić",
-      "titolo_originale": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "sommario": "In qualità di ex governatore della Banca Nazionale di Serbia, Dejan Šoškić è uno dei pochissimi della Lista degli studenti ad avere esperienza nella gestione di un'importante istituzione statale.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 08:03:46 GMT"
-    },
-    {
-      "titolo": "La Finlandia afferma di aver abbattuto un oggetto non pilotato dopo che ha attraversato il confine orientale con la Russia",
-      "titolo_originale": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "sommario": "I funzionari hanno affermato che l'oggetto era probabilmente un velivolo o un missile senza pilota, ma si sono rifiutati di dire se fosse stato lanciato dalla Russia.",
-      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 16:54:36 GMT"
-    },
-    {
-      "titolo": "Nessun piano immediato per ulteriori azioni militari in Iran, afferma Trump dopo l'incontro con Eisenkot",
-      "titolo_originale": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "sommario": "Nel suo primo incontro con il presidente degli Stati Uniti, il nuovo primo ministro israeliano ha descritto Trump come il \"miglior amico di Israele\".",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 15:26:37 GMT"
-    },
-    {
-      "titolo": "Il Kenya si dichiara libero dall'Ebola dopo 42 giorni senza nuovi casi",
-      "titolo_originale": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "sommario": "Il Kenya ha registrato un totale di nove casi e due decessi, tutti collegati alla prima infezione.",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 11:09:01 GMT"
-    },
-    {
-      "titolo": "Trump conferma l'accordo per la vendita di una proprietà storica vicino alla Casa Bianca alla sua fondazione per la biblioteca",
-      "titolo_originale": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "sommario": "I critici affermano che il prezzo di 25 milioni di dollari è una frazione del valore del sito, ma l'amministrazione Trump sostiene di aver agito nel rispetto della legge.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 10:54:54 GMT"
-    },
-    {
-      "titolo": "Álvarez de Toledo si insedia come presidente del Congresso annunciando una riforma per “rigenerare” la Camera bassa",
+      "titolo": "Álvarez de Toledo debutta come presidente del Congresso annunciando una riforma per \"rigenerare\" la Camera bassa",
       "titolo_originale": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-      "sommario": "La deputata del Partito Popolare, che aveva espresso il desiderio di diventare ministra, presenta un'iniziativa di cui Feijóo non ha parlato ai suoi parlamentari e raffredda l'uso delle lingue co-ufficiali: \"Lo spagnolo non è un'imposizione\".",
+      "sommario": "La deputata del Partito Popolare, che aveva espresso il desiderio di diventare ministro, presenta un'iniziativa di cui Feijóo non ha parlato ai suoi parlamentari e raffredda l'uso delle lingue co-ufficiali: \"Lo spagnolo non è un'imposizione\".",
       "link": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
       "fonte": "El País",
       "lingua_originale": "es",
@@ -104,14 +104,14 @@
     {
       "titolo": "Difendere il multilinguismo, difendere la Spagna",
       "titolo_originale": "Defender el plurilingüismo, defender España",
-      "sommario": "Imporre lo spagnolo come unica lingua al Congresso sarebbe un disprezzo per la diversità del Paese e per il diritto di usare le lingue ufficiali",
+      "sommario": "Imporre lo spagnolo come unica lingua al Congresso sarebbe un disprezzo nei confronti della diversità del Paese e del diritto di utilizzare le lingue ufficiali",
       "link": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html",
       "fonte": "El País",
       "lingua_originale": "es",
       "data": "Wed, 23 Dec 2026 20:54:45 GMT"
     },
     {
-      "titolo": "Il PSOE e la sinistra attaccano il divieto delle lingue co-ufficiali al Congresso: \"Siamo messi male\"",
+      "titolo": "Il PSOE e la sinistra attaccano il divieto delle lingue co-ufficiali al Congresso: \"Non va bene\"",
       "titolo_originale": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
       "sommario": "Le forze progressiste mostrano unità e si coordinano per la votazione dei membri dell'Ufficio di presidenza",
       "link": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
@@ -122,7 +122,7 @@
     {
       "titolo": "Vox nomina Pepa Millán come \"numero due\" del Congresso e Carlos H. Quero come portavoce",
       "titolo_originale": "Vox pone a Pepa Millán como ‘número dos’ del Congreso y a Carlos H. Quero de portavoz",
-      "sommario": "Abascal affida a due dei giovani talenti del partito le cariche di massima responsabilità parlamentare",
+      "sommario": "Abascal colloca due dei giovani talenti del partito nelle posizioni di massima responsabilità parlamentare",
       "link": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
       "fonte": "El País",
       "lingua_originale": "es",
@@ -131,7 +131,7 @@
     {
       "titolo": "Inizia ad applaudire la legislatura",
       "titolo_originale": "Echa a aplaudir la legislatura",
-      "sommario": "Sarà interessante scoprire quante delle cose che scandalizzavano il PP finiranno per annoiarli per quanto le avranno sentite e, infine, per quanto le avranno pronunciate loro stessi.",
+      "sommario": "Sarà interessante scoprire quante delle cose che scandalizzavano il PP finiranno per annoiarli, per il fatto di averle sentite così tante volte e, infine, di averle pronunciate loro stessi.",
       "link": "https://elpais.com/espana/2026-12-23/echa-a-aplaudir-la-legislatura.html",
       "fonte": "El País",
       "lingua_originale": "es",
@@ -140,14 +140,14 @@
     {
       "titolo": "Viva la Spagna, viva la bellezza e viva l'amore!",
       "titolo_originale": "¡Viva España, viva la belleza y viva el amor!",
-      "sommario": "Cayetana Álvarez de Toledo è stata la sposa civile di una cerimonia che ha avuto sentore di cambiamento di ciclo fin dai primi minuti, quando il gruppo di Vox ha tuonato in un unisono patriottico che, tuttavia, non suonava come convivenza.",
+      "sommario": "Cayetana Álvarez de Toledo è stata la sposa civile di una cerimonia che ha avuto sentore di cambio di ciclo fin dai primi minuti, quando i banchi di Vox hanno tuonato in un unisono patriottico che, tuttavia, non suonava come convivenza.",
       "link": "https://elpais.com/espana/2026-12-23/viva-espana-viva-la-belleza-y-viva-el-amor.html",
       "fonte": "El País",
       "lingua_originale": "es",
       "data": "Wed, 23 Dec 2026 16:11:55 GMT"
     },
     {
-      "titolo": "L'Ufficio di Presidenza del Congresso revoca l'incarico al capo dei servizi legali e propone di dimezzare l'indennità per gruppo parlamentare",
+      "titolo": "L'Ufficio di Presidenza del Congresso destituisce il capo dei servizi legali e propone di dimezzare l'indennità per gruppo parlamentare",
       "titolo_originale": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
       "sommario": "La nuova maggioranza di PP e Vox nell'organo di governo dell'Assemblea concorda anche di sopprimere la figura del coordinatore del Gruppo Misto",
       "link": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
@@ -158,7 +158,7 @@
     {
       "titolo": "Asarta, il generale di Vox che ha aperto la seduta con un \"Viva la Spagna!\"",
       "titolo_originale": "Asarta, el general de Vox que abrió la sesión con un “¡viva España!\"",
-      "sommario": "In qualità di presidente del Comitato d'età, il deputato di Abascal ha posto l'unità nazionale come limite alla pluralità politica",
+      "sommario": "In qualità di presidente del Consiglio di presidenza provvisorio, il deputato di Abascal ha posto l'unità nazionale come limite alla pluralità politica",
       "link": "https://elpais.com/espana/2026-12-23/asarta-el-general-en-cuya-espana-no-caben-los-independentistas.html",
       "fonte": "El País",
       "lingua_originale": "es",
@@ -167,34 +167,97 @@
     {
       "titolo": "La Spagna in 350 seggi: quanto assomiglia il nuovo Congresso al Paese che rappresenta?",
       "titolo_originale": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
-      "sommario": "Confrontiamo la nuova Aula con la popolazione spagnola: dall'età dei deputati e dal loro luogo di nascita ai loro studi e alle abitazioni che dichiarano",
+      "sommario": "Confrontiamo il nuovo emiciclo con la popolazione spagnola: dall'età dei deputati e dal loro luogo di nascita ai loro studi e alle abitazioni che dichiarano",
       "link": "https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html",
       "fonte": "El País",
       "lingua_originale": "es",
       "data": "Wed, 23 Dec 2026 04:40:00 GMT"
     },
     {
-      "titolo": "Clint Eastwood, duro e eroe del cinema hollywoodiano, muore all'età di 96 anni",
+      "titolo": "Muore Clint Eastwood, duro e eroe del cinema di Hollywood, all'età di 96 anni",
       "titolo_originale": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
-      "sommario": "L'attore e regista, protagonista di film come \"L'ispettore Callaghan\", è deceduto nella sua casa in California per cause naturali",
+      "sommario": "L'attore e regista, protagonista di film come \"L'ispettore Callaghan: il caso Scorpio è ancora aperto\", è deceduto nella sua casa in California per cause naturali",
       "link": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
       "fonte": "El País",
       "lingua_originale": "es",
       "data": "Wed, 23 Dec 2026 02:46:00 GMT"
     },
     {
+      "titolo": "Confusione dei ruoli, conflitto di interessi, arricchimento personale: gli affari della famiglia Trump sotto osservazione alla vigilia di Natale",
+      "titolo_originale": "Mélange des genres, conflit d’intérêts, enrichissement personnel : les bonnes affaires de la famille Trump sous surveillance à la veille de Noël",
+      "sommario": "Diverse inchieste pubblicate sulla stampa americana raccontano, ciascuna a modo suo, come la confusione che regna tra la figura del presidente e quella del magnate degli affari sia abilmente alimentata, a suo vantaggio e a quello dei suoi familiari.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Thu, 24 Dec 2026 06:00:09 +0100"
+    },
+    {
+      "titolo": "La controversia su Queen Nikkolah, versione inclusiva di San Nicola in Belgio e nei Paesi Bassi",
+      "titolo_originale": "La polémique Queen Nikkolah, version inclusive de saint Nicolas en Belgique et aux Pays-Bas",
+      "sommario": "Ideata da un'artista belga di origine ruandese, Queen Nikkolah si propone come alternativa a San Nicola e al personaggio portatore di stereotipi coloniali \"Zwarte Piet\", Pietro il Nero. Questa rivisitazione, accolta favorevolmente, viene attaccata da chi vi vede un tentativo di cancellare la tradizione, a cominciare dall'estrema destra.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/24/la-polemique-queen-nikkolah-version-inclusive-de-saint-nicolas-en-belgique-et-aux-pays-bas_6825037_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Thu, 24 Dec 2026 05:30:06 +0100"
+    },
+    {
+      "titolo": "In Ucraina, con il pretesto della \"tregua di Natale\", la Russia intensifica i bombardamenti su Zaporižžia",
+      "titolo_originale": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
+      "sommario": "La città è oggetto di un'intensificazione dei raid aerei. Distruggendo le strutture che attraversano il Dnepr e minacciando di lanciare un «safari umano» con i droni, Mosca cerca di rendere invivibile un agglomerato urbano verso il quale le sue truppe non riescono ad avanzare.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Thu, 24 Dec 2026 05:30:02 +0100"
+    },
+    {
+      "titolo": "In Venezuela, sei mesi dopo i terremoti, i volontari sono ancora alla ricerca dei corpi scomparsi a La Guaira: \"Lascerò spazio al dolore dopo la mia missione\"",
+      "titolo_originale": "Au Venezuela, six mois après les séismes, des bénévoles toujours à la recherche des corps perdus de La Guaira : « Je laisserai de la place à la douleur après ma mission »",
+      "sommario": "Migliaia di persone risultano scomparse nella zona in cui la terra ha tremato due volte, il 24 giugno, a nord di Caracas. Il bilancio ufficiale, che non viene aggiornato dalla fine di agosto, parla di oltre 6.500 morti, e gruppi di persone continuano a scavare tra le macerie.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/24/au-venezuela-six-mois-apres-les-seismes-des-benevoles-toujours-a-la-recherche-des-corps-perdus-de-la-guaira-je-laisserai-de-la-place-a-la-douleur-apres-ma-mission_6825035_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Thu, 24 Dec 2026 05:00:25 +0100"
+    },
+    {
+      "titolo": "\"Trump, l'inizio della fine\" (4/7): i signori della tecnologia, un'oligarchia al potere",
+      "titolo_originale": "« Trump, le début de la fin » (4/7) : les seigneurs de la tech, une oligarchie au pouvoir",
+      "sommario": "Otto giornalisti di \"Le Monde\" analizzano l'era Trump in un podcast. In questo quarto episodio, Raphaëlle Bacqué, giornalista di punta, analizza la nuova oligarchia al potere negli Stati Uniti.",
+      "link": "https://www.lemonde.fr/podcasts/article/2026/12/24/trump-le-debut-de-la-fin-4-7-les-seigneurs-de-la-tech-une-oligarchie-au-pouvoir_6825034_5463015.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Thu, 24 Dec 2026 05:00:23 +0100"
+    },
+    {
+      "titolo": "Negli Stati Uniti, un giudice concede una tregua ai rifugiati somali sospendendo la loro espulsione voluta dall'amministrazione Trump",
+      "titolo_originale": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
+      "sommario": "Circa 4.400 persone che non hanno ottenuto lo status di residenti permanenti dovevano lasciare il Paese entro metà febbraio, pena l’espulsione. Ora hanno tempo fino all’8 gennaio per presentare le loro argomentazioni e «prevenire qualsiasi danno irreparabile», secondo il giudice Myong Joun.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Thu, 24 Dec 2026 02:26:58 +0100"
+    },
+    {
+      "titolo": "IN DIRETTA, guerra in Ucraina: inizio della tregua di Natale tra Mosca e Kiev",
+      "titolo_originale": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+      "sommario": "Il breve cessate il fuoco previsto dal 24 al 26 dicembre è il primo a entrare in vigore tra i tre concordati tra Mosca, Kiev e Washington per le festività di fine anno. «L’Ucraina è pronta a fare tutto il necessario, da parte sua, affinché regni il silenzio», ha assicurato Zelensky, precisando che Kiev risponderà in modo simmetrico a qualsiasi violazione da parte della Russia.",
+      "link": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Thu, 24 Dec 2026 00:50:19 +0100"
+    },
+    {
       "titolo": "Gli Stati Uniti e la Cina prorogano la tregua sui dazi fino a luglio",
       "titolo_originale": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
-      "sommario": "Questa decisione mira a \"evitare interruzioni evitabili nell'economia, mentre cerchiamo di ricostruire i nostri settori industriali critici\", ha affermato il Segretario al Tesoro statunitense, Scott Bessent.",
+      "sommario": "Questa decisione mira a \"evitare interruzioni evitabili all'economia, mentre cerchiamo di ricostruire le nostre industrie critiche\", ha affermato il Segretario al Tesoro statunitense, Scott Bessent.",
       "link": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Wed, 23 Dec 2026 23:30:01 +0100"
+      "data": "Wed, 23 Dec 2026 23:29:57 +0100"
     },
     {
       "titolo": "ONU: la diplomatica guyanese Catherine Pollard nominata segretaria generale ad interim",
       "titolo_originale": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
-      "sommario": "L’Assemblea generale ha confermato la scelta del Consiglio di sicurezza, che non è riuscito a nominare un nuovo Segretario generale permanente, di questa alta funzionaria incaricata della gestione dell’organizzazione.",
+      "sommario": "Non riuscendo a nominare un nuovo Segretario generale permanente, l'Assemblea generale ha confermato la scelta di questa alta funzionaria, incaricata della gestione dell'organizzazione, da parte del Consiglio di sicurezza.",
       "link": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
@@ -208,69 +271,6 @@
       "fonte": "Le Monde",
       "lingua_originale": "fr",
       "data": "Wed, 23 Dec 2026 21:51:36 +0100"
-    },
-    {
-      "titolo": "IN DIRETTA, guerra in Ucraina: inizio della tregua di Natale tra Mosca e Kiev",
-      "titolo_originale": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
-      "sommario": "La breve tregua prevista dal 24 al 26 dicembre sarà la prima a entrare in vigore tra le tre concordate tra Mosca, Kiev e Washington per le festività di fine anno. «L’Ucraina è pronta a fare tutto il necessario, da parte sua, affinché regni il silenzio», ha assicurato Zelensky, precisando che Kiev risponderà in modo simmetrico a qualsiasi violazione da parte della Russia.",
-      "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Wed, 23 Dec 2026 20:50:26 +0100"
-    },
-    {
-      "titolo": "In Tanzania, almeno otto morti e undici dispersi nelle inondazioni causate dal fenomeno di El Niño",
-      "titolo_originale": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
-      "sommario": "Da diverse settimane, precipitazioni particolarmente intense stanno colpendo il Paese dell'Africa orientale e hanno già causato la morte di sette persone a Dar es-Salaam.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Wed, 23 Dec 2026 19:58:10 +0100"
-    },
-    {
-      "titolo": "In Perù, almeno 54 morti e 60 dispersi, secondo l'ultimo bilancio della nuova colata di fango provocata dalle piogge legate a El Niño.",
-      "titolo_originale": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
-      "sommario": "Le operazioni di ricerca, soccorso ed evacuazione proseguono mercoledì a San Gaban, nel sud-est del Paese, particolarmente colpito dalle piogge torrenziali.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Wed, 23 Dec 2026 19:50:57 +0100"
-    },
-    {
-      "titolo": "Cosa ricordare del primo incontro tra Donald Trump e Gadi Eisenkot, il nuovo primo ministro israeliano",
-      "titolo_originale": "Ce qu’il faut retenir de la première rencontre entre Donald Trump et Gadi Eisenkot, le nouveau premier ministre israélien",
-      "sommario": "Meno di due settimane dopo il suo insediamento, Gadi Eisenkot si è recato brevemente in Florida per un incontro, che sembrava cordiale, con il presidente americano. Vi spieghiamo di cosa hanno parlato.",
-      "link": "https://www.lemonde.fr/international/video/2026/12/23/ce-qu-il-faut-retenir-de-la-premiere-rencontre-entre-donald-trump-et-gadi-eisenkot-le-nouveau-premier-ministre-israelien_6824915_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Wed, 23 Dec 2026 19:26:21 +0100"
-    },
-    {
-      "titolo": "In Spagna, il nuovo Parlamento dominato dalla destra e dall’estrema destra riprende i lavori",
-      "titolo_originale": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
-      "sommario": "Mentre i conservatori del Partito Popolare e il partito di estrema destra Vox hanno preso il controllo delle Cortes, le due formazioni proseguono con la massima discrezione le trattative sulle condizioni della loro coalizione. La destra spera in una nomina a metà gennaio, prima del prossimo Consiglio europeo.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Wed, 23 Dec 2026 19:23:53 +0100"
-    },
-    {
-      "titolo": "In Bangladesh, Sheikh Hasina, ex primo ministro condannata a morte in contumacia, prevede di fare ritorno nel Paese sabato.",
-      "titolo_originale": "Au Bangladesh, Sheikh Hasina, ex-première ministre condamnée à mort par contumace, prévoit de faire son retour samedi",
-      "sommario": "La \" begum di ferro \", riconosciuta colpevole di crimini contro l'umanità, si era rifugiata in India. La prospettiva del suo ritorno alimenta violenze mortali dallo scorso novembre.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/23/bangladesh-sheikh-hasina-ex-premiere-ministre-condamnee-a-mort-par-contumace-prevoit-de-faire-son-retour-samedi-dans-le-pays-en-proie-a-des-violentes-tensions_6824913_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Wed, 23 Dec 2026 19:09:43 +0100"
-    },
-    {
-      "titolo": "In Grecia, il processo del \"Predatorgate\" prosegue e indebolisce ulteriormente il governo",
-      "titolo_originale": "En Grèce, le procès du « Predatorgate » se poursuit et fragilise encore le gouvernement",
-      "sommario": "L’ex capo di gabinetto del Primo ministro, Grigoris Dimitriadis, accusato di aver ordinato le intercettazioni di decine di oppositori politici, giornalisti e imprenditori, si è rifiutato di testimoniare mercoledì 23 dicembre.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/23/en-grece-le-proces-du-predatorgate-se-poursuit-et-fragilise-encore-le-gouvernement_6824910_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Wed, 23 Dec 2026 18:55:03 +0100"
     },
     {
       "titolo": "Non ci si può fidare di Musk: l'Ucraina cerca di costruire una propria rete satellitare",
@@ -300,9 +300,9 @@
       "data": "Thu, 19 Nov 2026 16:19:00 +0100"
     },
     {
-      "titolo": "Il vertice di Shenzhen: Kevin Rudd mette in guardia dalla guerra a Taiwan",
+      "titolo": "Il Summit di Shenzhen: Kevin Rudd mette in guardia dalla guerra a Taiwan",
       "titolo_originale": "The Summit in Shenzhen: Kevin Rudd Warns against War in Taiwan",
-      "sommario": "In un'intervista, l'ex primo ministro australiano avverte che Xi Jinping sta cercando di dominare la corsa all'intelligenza artificiale grazie alle sue dimensioni imponenti. Afferma inoltre che un'invasione cinese di Taiwan avrebbe conseguenze drastiche.",
+      "sommario": "In un'intervista, l'ex primo ministro australiano mette in guardia sul fatto che Xi Jinping sta cercando di dominare la corsa all'intelligenza artificiale grazie alle sue dimensioni imponenti. Afferma inoltre che un'invasione cinese di Taiwan avrebbe conseguenze drastiche.",
       "link": "https://www.spiegel.de/international/world/the-summit-in-shenzhen-kevin-rudd-warns-against-war-in-taiwan-a-b6ec4620-7c68-4896-a720-67b160598aec#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -345,9 +345,9 @@
       "data": "Tue, 3 Nov 2026 10:43:00 +0100"
     },
     {
-      "titolo": "Crisi nello Yemen: \"È imperativo che le potenze mondiali difendano con risolutezza il diritto marittimo internazionale\"",
+      "titolo": "Crisi nello Yemen: \"È imperativo che le potenze mondiali difendano con determinazione il diritto marittimo internazionale\"",
       "titolo_originale": "Crisis in Yemen: \"Imperative that World Powers Resolutely Defend International Maritime Law\"",
-      "sommario": "Tutti i segnali indicano un'escalation. L'inviato speciale dell'ONU in Yemen Hans Grundberg spiega quanto le due parti fossero un tempo vicine alla pace e quali siano ora le prospettive.",
+      "sommario": "Tutti i segnali indicano un'escalation. L'inviato speciale dell'ONU in Yemen Hans Grundberg spiega quanto le due parti fossero state vicine alla pace un tempo – e come si presentano ora le prospettive.",
       "link": "https://www.spiegel.de/international/world/crisis-in-yemen-imperative-that-world-powers-resolutely-defend-international-maritime-law-a-46cd5da6-a026-495d-9f55-3f137c6814ee#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -453,184 +453,256 @@
       "data": "Wed, 23 Dec 2026 20:33:34 +0100"
     },
     {
-      "titolo": "Morto in carcere Giuseppe Piromalli, il boss della ’ndrangheta che si definiva il “padrone di Gioia”",
-      "titolo_originale": "Morto in carcere Giuseppe Piromalli, il boss della ’ndrangheta che si definiva il “padrone di Gioia”",
-      "sommario": "“Facciazza” aveva 81 anni e da tempo era ammalato. Era stato arrestato nel 2025 dal Ros nell’operazione “Res Tauro”",
-      "link": "https://www.repubblica.it/cronaca/2026/12/23/news/morto_in_carcere_giuseppe_piromalli_il_boss_della__ndragheta_che_si_definiva_il_padrone_di_gioia-425823165/",
+      "titolo": "Tra nostalgia e denuncia l’America spaccata di Clint Eastwood",
+      "titolo_originale": "Tra nostalgia e denuncia l’America spaccata di Clint Eastwood",
+      "sommario": "Repubblicano alla Lincoln, mai cinico alla spaghetti western, allergico ai burocrati, bonario con gli avversari, favorevole a nozze gay e tutela dell’ambiente, Clint soffre nell’America polarizzata",
+      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/24/news/tra_nostalgia_e_denuncia_l_america_spaccata_di_clint_eastwood-425822838/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 21:57:37 +0000"
+      "data": "Thu, 24 Dec 2026 04:00:00 +0000"
     },
     {
-      "titolo": "Giuli, altra sfida a destra: il paladino anti-condono come capo di gabinetto",
-      "titolo_originale": "Giuli, altra sfida a destra: il paladino anti-condono come capo di gabinetto",
-      "sommario": "Il magistrato Donato Luciano prende il posto di Valentina Gemignani, al centro di un’inchiesta per peculato. Malumori in FdI: non è uno dei nostri",
-      "link": "https://www.repubblica.it/politica/2026/12/24/news/giuli_paladino_anti-condono_capo_di_gabinetto-425822919/",
+      "titolo": "Altro che divo macho, Clint Eastwood avrebbe meritato l’Oscar della tenerezza",
+      "titolo_originale": "Altro che divo macho, Clint Eastwood avrebbe meritato l’Oscar della tenerezza",
+      "sommario": "Nelle pieghe di tanti suoi film, e in particolare in quelli recenti, prevale\nun senso di umanità che ci commuove sempre",
+      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/24/news/clint_eastwood_altro_che_divo_macho_avrebbe_meritato_l_oscar_della_tenerezza-425822728/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 20:36:00 +0000"
+      "data": "Thu, 24 Dec 2026 04:00:00 +0000"
     },
     {
-      "titolo": "Mentana, l’addio a La7: “Stasera per me non è un tg normale”. E il “daje” a Giovanni Floris",
-      "titolo_originale": "Mentana, l’addio a La7: “Stasera per me non è un tg normale”. E il “daje” a Giovanni Floris",
-      "sommario": "Dopo oltre sedici anni il giornalista lascia l’emittente di Urbano Cairo e ringrazia “chi si è fatto vivo in questi giorni e anche chi non lo ha fatto”",
-      "link": "https://www.repubblica.it/politica/2026/12/23/news/enrico_mentana_addio_tgla7_ultima_edizione_giovanni_floris-425822713/",
+      "titolo": "Fabio Testi: “Da giovani sul set di Leone Clint Eastwood spiegava come impugnare la pistola”",
+      "titolo_originale": "Fabio Testi: “Da giovani sul set di Leone Clint Eastwood spiegava come impugnare la pistola”",
+      "sommario": "L’attore italiano, 85 anni, ricorda le riprese di “Il buono, il brutto, il cattivo” in Spagna nel 1966. “Ero tra gli stunt, lui era chi anche noi avremmo voluto diventare. Non se la tirava, ci invitava a bere e a mangiare, cercava di imparare l’italiano. E già allora sapeva cosa avrebbe fatto ‘dopo’”",
+      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/24/news/fabio_testi_stunt_in__il_buono_il_brutto_il_cattivo__clint_eastwood_una_star_ma_amava_stare_con_noi-425822142/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 19:44:39 +0000"
+      "data": "Thu, 24 Dec 2026 04:00:00 +0000"
     },
     {
-      "titolo": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”",
-      "titolo_originale": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”",
-      "sommario": "L’Ucraina martoriata a poche ore dalla pausa natalizia: almeno 17 le vittime. Trump: “Avevo chiesto di non attaccare”. Abbattuto un drone sulla Finlandia",
-      "link": "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/",
+      "titolo": "La mossa dei centristi: “In campo alle primarie”. Schlein: pronti a vincere",
+      "titolo_originale": "La mossa dei centristi: “In campo alle primarie”. Schlein: pronti a vincere",
+      "sommario": "Ruffini (Più uno) ragiona su Gabrielli: “Avremo un nostro nome”. Ci pensa anche il civico Onorato. Il pressing del Pd per far desistere gli alleati. Conte: si scelga il più competitivo, io per il no alla guerra",
+      "link": "https://www.repubblica.it/politica/2026/12/24/news/centristi_primarie_schlein-425823090/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 19:16:15 +0000"
+      "data": "Thu, 24 Dec 2026 00:00:00 +0000"
     },
     {
-      "titolo": "Il buono, il bello e l'infedele: tutti gli amori di Clint Eastwood",
-      "titolo_originale": "Il buono, il bello e l'infedele: tutti gli amori di Clint Eastwood",
-      "sommario": "Due matrimoni, otto figli da sei donne, una primogenita ritrovata da adulta. Vita privata di un antidivo a cui non piaceva raccontarsi",
-      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/clint_eastwood_addio_amori_donne_figli_mogli-425822284/",
+      "titolo": "La satira non sia alibi per l’insulto",
+      "titolo_originale": "La satira non sia alibi per l’insulto",
+      "sommario": "Dopo la sentenza sulla causa contro il direttore del Fatto, lo psicoanalista denuncia la deriva del dibattito pubblico",
+      "link": "https://www.repubblica.it/commenti/2026/12/24/news/satira_non_sia_alibi_insulto_recalcati-425822568/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 17:33:57 +0000"
+      "data": "Thu, 24 Dec 2026 00:00:00 +0000"
     },
     {
-      "titolo": "Franco Nero: “Quel film che Clint Eastwood non volle fare con me. C’erano troppe battute”",
-      "titolo_originale": "Franco Nero: “Quel film che Clint Eastwood non volle fare con me. C’erano troppe battute”",
-      "sommario": "Le carriere parallele di due “pistoleri” che non sono riusciti a incrociarsi sul set. “Ognuno di noi aveva il suo modo di interpretare quei personaggi. Sergio Corbucci diceva sempre: John Ford aveva John Wayne, Leone aveva Clint, io ho Franco Nero”",
-      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/franco_nero_intervista_morte_clint_eastwood_quel_film_che_non_volle_fare_con_me-425822126/",
+      "titolo": "Sensi: “I gazebo non siano un rodeo sull’Ucraina. Il cinismo sarà sconfitto”",
+      "titolo_originale": "Sensi: “I gazebo non siano un rodeo sull’Ucraina. Il cinismo sarà sconfitto”",
+      "sommario": "Il senatore del Pd: “Anche con un 5Stelle alla Difesa non è pensabile che l’Italia non sostenga Kiev con le armi”",
+      "link": "https://www.repubblica.it/politica/2026/12/24/news/filippo_sensi_primarie_ucraina_intervista-425822938/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 16:51:58 +0000"
+      "data": "Thu, 24 Dec 2026 00:00:00 +0000"
     },
     {
-      "titolo": "Schlein brinda con i deputati. La chiamata alle armi: “Vinciamo le primarie per vincere nel Paese”",
-      "titolo_originale": "Schlein brinda con i deputati. La chiamata alle armi: “Vinciamo le primarie per vincere nel Paese”",
-      "sommario": "Il saluto di Natale in Sala Berlinguer: “È stato un anno impegnativo e ne arriva un altro che lo sarà ancora di più”. Poi la segretaria incrocia Conte in Transatlantico: “Ci sentiamo presto”",
-      "link": "https://www.repubblica.it/politica/2026/12/23/news/schlein_saluto_natale_deputati_vincere_primarie-425821749/",
+      "titolo": "Zuppi: “La pace in Ucraina va cercata, prendiamo da chi soffre il coraggio di negoziare”",
+      "titolo_originale": "Zuppi: “La pace in Ucraina va cercata, prendiamo da chi soffre il coraggio di negoziare”",
+      "sommario": "Parla il presidente della Cei e inviato del Papa a Mosca e Kiev: “Distinguere la legittima difesa dal riarmo: serve più dialogo”",
+      "link": "https://www.repubblica.it/esteri/2026/12/24/news/intervista_matteo_zuppi_pace_in_ucraina_va_cercata_prendiamo_da_chi_soffre_coraggio_di_negoziare-425822266/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 14:40:38 +0000"
+      "data": "Thu, 24 Dec 2026 00:00:00 +0000"
     },
     {
-      "titolo": "Il datore di lavoro di Fatiha: “Ho visto il suo assassino con il coltello in mano. Per noi era una figlia, le avevamo dato una casa e un avvocato”",
-      "titolo_originale": "Il datore di lavoro di Fatiha: “Ho visto il suo assassino con il coltello in mano. Per noi era una figlia, le avevamo dato una casa e un avvocato”",
-      "sommario": "Dopo il femminicidio della 22enne a Città Sant’Angelo parla Bruno Carletti, titolare del ristorante Belvedere: “Era riservata ma molto generosa. Non conosceva nessuno, durante il giorno libero usciva soltanto per fare la spesa”",
-      "link": "https://www.repubblica.it/cronaca/2026/12/23/news/femminicidio_fatiha_el_haouzi_intervista_datore_lavoro-425821712/",
+      "titolo": "Il balletto della resistenza nel teatro della paura: lo spettacolo della vigilia all’Opera di Kiev",
+      "titolo_originale": "Il balletto della resistenza nel teatro della paura: lo spettacolo della vigilia all’Opera di Kiev",
+      "sommario": "Riapre il palcoscenico dove morì il veterano dell’orchestra nel bombardamento russo del 2 dicembre: un luogo simbolo per la capitale ucraina",
+      "link": "https://www.repubblica.it/esteri/2026/12/24/news/natale_ucraina_spettacolo_teatro_opera_kiev_contro_paura-425822774/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 14:27:54 +0000"
+      "data": "Thu, 24 Dec 2026 00:00:00 +0000"
     },
     {
-      "titolo": "Scontro Russia-Ucraina: la pausa fa comodo a tutti. Corsa contro il tempo per rinforzare il fronte",
-      "titolo_originale": "Scontro Russia-Ucraina: la pausa fa comodo a tutti. Corsa contro il tempo per rinforzare il fronte",
-      "sommario": "Tra zone grigie e ponti spezzati, tra i due eserciti regna lo stallo: l’avanzata dello zar nel Donbass si è fermata, Mosca punta sui missili per rendere la vita impossibile nelle principali città",
-      "link": "https://www.repubblica.it/esteri/2026/12/23/news/tregua_natale_ucraina_cosa_succede_guerra_zona_grigia_fattore_umano-425821681/",
+      "titolo": "Denaro, potere, segreti: quei contratti milionari dell’ex numero due degli 007",
+      "titolo_originale": "Denaro, potere, segreti: quei contratti milionari dell’ex numero due degli 007",
+      "sommario": "Verifiche dei magistrati su una serie di commesse affidate da Del Deo negli anni in cui gestiva i fondi riservati dell’agenzia",
+      "link": "https://www.repubblica.it/cronaca/2026/12/24/news/denaro_potere_segreti_quei_contratti_milionari_dell_ex_numero_due_degli_007-425823084/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 14:14:39 +0000"
+      "data": "Thu, 24 Dec 2026 00:00:00 +0000"
     },
     {
-      "titolo": "Clint Eastwood, addio all’ultimo gigante dell’epoca d’oro di Hollywood",
-      "titolo_originale": "Clint Eastwood, addio all’ultimo gigante dell’epoca d’oro di Hollywood",
-      "sommario": "Come attore viene dalla scuola di John Wayne, Gary Cooper e Robert Mitchum. Come regista è un narratore all’antica e i suoi film hanno uno spazio tra i classici accanto a Scorsese, Spielberg e Coppola",
-      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/clint_eastwood_morto_attore_premio_oscar-425821522/",
+      "titolo": "Archivio Aisi, dieci indagati. Casarini: “Anche io in quel server”",
+      "titolo_originale": "Archivio Aisi, dieci indagati. Casarini: “Anche io in quel server”",
+      "sommario": "Sentito il direttore Valensise, il Ros completa l’acquisizione dei 200 mila file accumulati negli anni. Il fondatore di Mediterranea: “Spiato perché parlavo di Almasri con i migranti nei lager”",
+      "link": "https://www.repubblica.it/cronaca/2026/12/24/news/archivio_aisi_dieci_indagati_casarini_anche_io_in_quel_server-425822747/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Wed, 23 Dec 2026 13:34:18 +0000"
+      "data": "Thu, 24 Dec 2026 00:00:00 +0000"
     },
     {
-      "titolo": "Perché i Democratici stanno criticando l'accordo da 25 milioni di dollari di Trump per l'edificio della Croce Rossa?",
-      "titolo_originale": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-      "sommario": "L'amministrazione Trump ha accettato di vendere la storica sede della Croce Rossa americana a una fondazione privata.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "titolo": "Le forze saudite abbattano missili e droni mentre gli Houthi rivendicano attacchi a siti energetici",
+      "titolo_originale": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "sommario": "Gli Houthi rivendicano attacchi a tre siti energetici in Arabia Saudita dopo i raid aerei su Sana'a e mentre infuriano i combattimenti a Taiz.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 21:54:24 +0000"
+      "data": "Thu, 24 Dec 2026 04:36:40 +0000"
     },
     {
-      "titolo": "Studenti sudcoreani protestano contro l'allontanamento del presidente della Corte Suprema",
-      "titolo_originale": "South Korean students protest ousting of Supreme Court chief justice",
-      "sommario": "Migliaia di studenti sudcoreani protestano contro la pressione del governo per destituire il presidente della Corte Suprema.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "titolo": "La Finlandia abbatte un oggetto volante e indaga su una sospetta violazione dello spazio aereo",
+      "titolo_originale": "Finland shoots down flying object, probes suspected airspace violation",
+      "sommario": "Le autorità avviano un'indagine sulla sospetta violazione territoriale dopo aver abbattuto un possibile drone o missile.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 21:43:40 +0000"
+      "data": "Thu, 24 Dec 2026 03:46:57 +0000"
     },
     {
-      "titolo": "Una forza internazionale sarà schierata a Gaza entro febbraio: funzionario del Consiglio per la pace",
-      "titolo_originale": "International force to deploy to Gaza by February: Board of Peace official",
-      "sommario": "Gruenbaum, consigliere senior del Board of Peace, afferma che Hamas deve smilitarizzarsi e che la via diplomatica ha una \"tempistica concreta\".",
-      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "titolo": "Trump firma la legge sul settore agricolo da 1,4 trilioni di dollari",
+      "titolo_originale": "Trump signs $1.4 trillion farm bill into law",
+      "sommario": "Il presidente degli Stati Uniti Donald Trump ha firmato una legge sull'agricoltura da quasi 1,4 trilioni di dollari.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 21:43:13 +0000"
+      "data": "Thu, 24 Dec 2026 03:43:41 +0000"
     },
     {
-      "titolo": "Prestiti per mangiare: come le famiglie yemenite sopravvivono grazie al credito",
-      "titolo_originale": "Borrowing to eat: How Yemeni families are surviving on credit",
-      "sommario": "I proprietari di negozi di alimentari nello Yemen lottano contro i debiti non pagati, il che li costringe a fare scelte difficili tra aiutare gli altri e rimanere a galla.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "titolo": "Le inondazioni in Bolivia distruggono le abitazioni mentre El Niño porta forti piogge",
+      "titolo_originale": "Bolivia floods destroy homes as El Nino brings heavy rains",
+      "sommario": "Gli abitanti della comunità di La Joya, in Bolivia, stanno setacciando il fango e i detriti dopo l'esondazione di un fiume.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 21:34:45 +0000"
+      "data": "Thu, 24 Dec 2026 03:25:47 +0000"
     },
     {
-      "titolo": "Esplosione nel porto di Beirut: le famiglie delle vittime sono più vicine alla giustizia?",
-      "titolo_originale": "Beirut port blast: Are victims’ families closer to justice?",
-      "sommario": "Un giudice libanese ha incriminato oltre 50 persone, ma le famiglie potrebbero dover attendere ancora anni per una sentenza.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+      "titolo": "L'Africa occidentale riuscirà a rimanere economicamente unita dopo la scissione del Sahel?",
+      "titolo_originale": "Can West Africa stay economically united after the Sahel split?",
+      "sommario": "I legami commerciali e di trasporto continuano a unire gli Stati del Sahel ai loro ex partner della CEDEAO.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 21:33:30 +0000"
+      "data": "Thu, 24 Dec 2026 02:33:44 +0000"
     },
     {
-      "titolo": "Trump sta progettando di invadere Cuba? Ecco cosa sappiamo",
-      "titolo_originale": "Is Trump planning to invade Cuba? What we know",
-      "sommario": "Le esercitazioni militari statunitensi vicino alla baia di Guantánamo aumentano le tensioni, mentre il principale rappresentante di Cuba a Washington afferma che L'Avana \"non rappresenta una minaccia\".",
-      "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "titolo": "SpaceX afferma di aver rallentato Starlink in Ucraina a causa dell'\"uso non autorizzato di droni\"",
+      "titolo_originale": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "sommario": "La società di Elon Musk afferma che l'Ucraina ha violato i termini contrattuali, ma Kiev sostiene di non essere mai stata informata di un uso improprio del servizio.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 21:33:27 +0000"
+      "data": "Thu, 24 Dec 2026 02:10:17 +0000"
     },
     {
-      "titolo": "L'El Niño record scatena inondazioni mortali in Sud America prima delle festività",
-      "titolo_originale": "Record El Nino unleashes deadly South American floods ahead of holidays",
-      "sommario": "Piogge torrenziali inondano la regione, lasciando 34 minatori boliviani intrappolati e migliaia di sfollati in Paraguay e Perù.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+      "titolo": "Un giudice statunitense blocca il tentativo dell'amministrazione Trump di espellere i rifugiati somali",
+      "titolo_originale": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "sommario": "Gli attivisti accolgono con favore l'ordinanza di sospensione, definendo il tentativo dell'amministrazione di espellere i rifugiati somali un \"attacco infondato\".",
+      "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 21:32:01 +0000"
+      "data": "Thu, 24 Dec 2026 01:12:41 +0000"
     },
     {
-      "titolo": "La Russia rifiuta di scendere a compromessi in vista del cessate il fuoco per Natale in Ucraina",
-      "titolo_originale": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "sommario": "La Russia ha lanciato una serie di missili balistici sull'Ucraina prima del cessate il fuoco di Natale di 48 ore",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "titolo": "Catherine Pollard diventa la prima donna a guidare le Nazioni Unite su base provvisoria",
+      "titolo_originale": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "sommario": "Le Nazioni Unite hanno nominato Catherine Pollard della Guyana come segretaria generale facente funzione.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 20:45:07 +0000"
+      "data": "Thu, 24 Dec 2026 00:40:39 +0000"
     },
     {
-      "titolo": "Gli attacchi russi uccidono almeno 20 persone a Kiev poche ore prima del cessate il fuoco per Natale",
-      "titolo_originale": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
-      "sommario": "Il Canada convoca l'ambasciatore di Mosca a Ottawa dopo che un drone russo ha colpito un edificio residenziale diplomatico canadese.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "titolo": "Secondo l'amministrazione Trump, Stati Uniti e Cina prorogano la tregua commerciale di 6 mesi",
+      "titolo_originale": "US and China extend trade truce by 6 months, Trump administration says",
+      "sommario": "Il Segretario al Tesoro degli Stati Uniti Scott Bessent e la Rappresentante per il Commercio degli Stati Uniti Jamieson Greer affermano che la sospensione sarà prorogata fino al 10 luglio 2027.",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 20:42:49 +0000"
+      "data": "Thu, 24 Dec 2026 00:30:20 +0000"
     },
     {
-      "titolo": "L'influenza dell'Iran in Medio Oriente sta diminuendo?",
-      "titolo_originale": "Is Iran’s influence in the Middle East waning?",
-      "sommario": "Un attacco di droni vicino a Baghdad uccide il comandante di un gruppo armato iracheno filo-iraniano.",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+      "titolo": "Anwar della Malesia sopravvive all'uscita del Barisan Nasional, ma lo attendono prove difficili",
+      "titolo_originale": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "sommario": "Anwar Ibrahim si aggrappa al potere dopo le dimissioni del Barisan Nasional, ma si prospettano mesi turbolenti e difficili elezioni entro il 2028.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Wed, 23 Dec 2026 20:29:35 +0000"
+      "data": "Thu, 24 Dec 2026 00:01:20 +0000"
+    },
+    {
+      "titolo": "L'Ucraina è già in bancarotta, afferma il capo dell'intelligence estera russa",
+      "titolo_originale": "Ukraine is already bankrupt, says Russian Foreign Intelligence Chief",
+      "sommario": "Sergej Naryškin ha sottolineato che, non appena i Paesi occidentali smetteranno di finanziare il regime di Kiev, il sistema finanziario ed economico dell'Ucraina crollerà",
+      "link": "https://tass.com/politics/2240339",
+      "fonte": "TASS",
+      "lingua_originale": "ru",
+      "data": "Thu, 24 Dec 2026 07:07:00 +0300"
+    },
+    {
+      "titolo": "L'Occidente ha trasformato l'Ucraina e la Moldavia in un ariete anti-russo - Naryshkin",
+      "titolo_originale": "West transformed Ukraine, Moldova into anti-Russian battering ram — Naryshkin",
+      "sommario": "Discorso del Direttore del Servizio di Intelligence Estera della Federazione Russa Sergey Naryshkin in occasione della 59ª riunione del Consiglio dei Capi delle Agenzie di Sicurezza e dei Servizi Speciali degli Stati membri della CSI a Mosca",
+      "link": "https://tass.com/politics/2240257",
+      "fonte": "TASS",
+      "lingua_originale": "ru",
+      "data": "Thu, 24 Dec 2026 07:00:00 +0300"
+    },
+    {
+      "titolo": "Musk risponde alle notizie sull'uso improprio di Starlink da parte di Kiev",
+      "titolo_originale": "Musk responds to reports of Kiev's misuse of Starlink",
+      "sommario": "\"La verità è la prima vittima della guerra\", ha dichiarato Elon Musk, CEO di SpaceX.",
+      "link": "https://tass.com/world/2240337",
+      "fonte": "TASS",
+      "lingua_originale": "ru",
+      "data": "Thu, 24 Dec 2026 06:08:01 +0300"
+    },
+    {
+      "titolo": "Il potenziale offensivo delle forze ucraine è esaurito a causa delle perdite - deputato russo",
+      "titolo_originale": "Ukrainian forces’ offensive potential exhausted due to losses — Russian lawmaker",
+      "sommario": "Il deputato della Duma di Stato Leonid Ivlev ha sottolineato che, senza il sostegno dei Paesi dell'Europa occidentale, le forze armate ucraine sarebbero completamente paralizzate a causa della carenza di personale, armamenti, equipaggiamenti e rifornimenti.",
+      "link": "https://tass.com/politics/2240335",
+      "fonte": "TASS",
+      "lingua_originale": "ru",
+      "data": "Thu, 24 Dec 2026 05:41:01 +0300"
+    },
+    {
+      "titolo": "SpaceX segnala un uso diffuso e non autorizzato di Starlink da parte dei droni ucraini",
+      "titolo_originale": "SpaceX reports widespread unauthorized use of Starlink by Ukrainian UAVs",
+      "sommario": "Gran parte di questo utilizzo è avvenuto tramite i \"mini\" Starlink commerciali acquistati nei negozi al dettaglio.",
+      "link": "https://tass.com/world/2240333",
+      "fonte": "TASS",
+      "lingua_originale": "ru",
+      "data": "Thu, 24 Dec 2026 04:55:00 +0300"
+    },
+    {
+      "titolo": "I soccorritori in Bolivia raggiungono i minatori intrappolati",
+      "titolo_originale": "Rescuers in Bolivia reach trapped miners",
+      "sommario": "I minatori stessi hanno confermato che ci sono 27 sopravvissuti.",
+      "link": "https://tass.com/emergencies/2240331",
+      "fonte": "TASS",
+      "lingua_originale": "ru",
+      "data": "Thu, 24 Dec 2026 04:18:00 +0300"
+    },
+    {
+      "titolo": "L'Iraq afferma che gli attacchi alle petroliere vicino a Bassora non hanno influito sulle esportazioni di petrolio",
+      "titolo_originale": "Iraq says attacks on tankers near Basra have not affected oil exports",
+      "sommario": "Il portavoce del Ministero del Petrolio iracheno, Salim al-Rikabi, ha osservato che, se gli attacchi alle petroliere noleggiate dalla parte irachena dovessero continuare, \"ciò avrà certamente un impatto negativo sulle future operazioni di esportazione\".",
+      "link": "https://tass.com/world/2240325",
+      "fonte": "TASS",
+      "lingua_originale": "ru",
+      "data": "Thu, 24 Dec 2026 02:41:01 +0300"
+    },
+    {
+      "titolo": "Gli europei si sono rivolti alla Russia per riprendere il dialogo sulla sicurezza — Fonte Axios",
+      "titolo_originale": "Europeans reached out to Russia to resume security dialogue — Axios source",
+      "sommario": "Secondo il portale, le posizioni degli Stati Uniti e dei Paesi europei sul raggiungimento di un accordo sulla sicurezza tra l'Europa e la Russia sono molto più vicine di quanto creda la leadership ucraina.",
+      "link": "https://tass.com/world/2240323",
+      "fonte": "TASS",
+      "lingua_originale": "ru",
+      "data": "Thu, 24 Dec 2026 01:58:01 +0300"
     },
     {
       "titolo": "Nelle ultime 24 ore, le forze ucraine hanno bombardato cinque volte la Repubblica Popolare di Donetsk, ferendo tre persone",
@@ -644,106 +716,70 @@
     {
       "titolo": "Trump afferma di non avere fretta di decidere sulla ripresa delle operazioni contro l'Iran – Axios",
       "titolo_originale": "Trump says he is in no rush to decide on resuming operations against Iran — Axios",
-      "sommario": "Al leader statunitense è stato chiesto dei piani per sferrare attacchi contro la Repubblica Islamica",
+      "sommario": "Al leader statunitense è stato chiesto dei piani per sferrare attacchi contro la Repubblica islamica",
       "link": "https://tass.com/world/2240315",
       "fonte": "TASS",
       "lingua_originale": "ru",
       "data": "Thu, 24 Dec 2026 00:43:00 +0300"
     },
     {
-      "titolo": "Entra in vigore il cessate il fuoco annunciato da Putin per Natale",
-      "titolo_originale": "Ceasefire announced by Putin for Christmas takes effect",
-      "sommario": "Il Ministero della Difesa russo ha dichiarato che il comando del Gruppo congiunto di forze nella zona dell'operazione militare speciale ha emesso ordini per garantire un cessate il fuoco completo lungo l'intera linea di contatto con il nemico.",
-      "link": "https://tass.com/politics/2240311",
-      "fonte": "TASS",
+      "titolo": "L'Ucraina ha fatto un \"ampio\" uso improprio di Starlink per la guerra con i droni – SpaceX",
+      "titolo_originale": "Ukraine ‘extensively’ misused Starlink for drone warfare – SpaceX",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c967120302748037d98f8.jpg\" style=\"margin-right: 10px;\" /> SpaceX ha accusato l'Ucraina di utilizzare Starlink per operazioni di guerra con droni non autorizzate, rivelando i motivi alla base delle restrizioni imposte a ottobre. <br /><a href=\"https://rt-english.com/news/650522-spacex-ukraine-stralink-violations/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "link": "https://rt-english.com/news/650522-spacex-ukraine-stralink-violations/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Thu, 24 Dec 2026 00:10:00 +0300"
+      "data": "Thu, 24 Dec 2026 03:50:23 +0000"
     },
     {
-      "titolo": "Il premier georgiano afferma che l'UE ha rovinato l'Ucraina",
-      "titolo_originale": "Georgian premier says EU ruined Ukraine",
-      "sommario": "Secondo Irakli Kobakhidze, l'Ucraina è stata artificialmente portata in un vicolo cieco nel 2013, quando l'UE si è rifiutata di concederle un prestito, scatenando così le proteste",
-      "link": "https://tass.com/world/2240297",
-      "fonte": "TASS",
+      "titolo": "Nazioni dell'UE private dei tornei di scherma a causa del divieto imposto alla Russia",
+      "titolo_originale": "EU nations stripped of fencing tournaments over Russia ban",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c1a3020302738d57c00d0.jpg\" style=\"margin-right: 10px;\" /> Five EU countries have lost hosting rights for international fencing tournaments over Russian athlete ban <br /><a href=\"https://rt-english.com/news/650517-eu-fencing-tournaments-russia-ban/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650517-eu-fencing-tournaments-russia-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 23:32:01 +0300"
+      "data": "Thu, 24 Dec 2026 02:27:22 +0000"
     },
     {
-      "titolo": "Il ministro della Difesa israeliano chiede di perseguire Netanyahu per l'ordine di attaccare l'Iran",
-      "titolo_originale": "Israeli defense minister seeks prosecution of Netanyahu over order to strike Iran",
-      "sommario": "Avigdor Liberman ha dichiarato che l'ex Primo Ministro Benjamin Netanyahu era pronto a sacrificare centinaia di soldati e civili solo per salvarsi e rimanere al potere.",
-      "link": "https://tass.com/world/2240289",
-      "fonte": "TASS",
+      "titolo": "Hezbollah demands expulsion of US envoy amid Lebanon unrest (VIDEO)",
+      "titolo_originale": "Hezbollah demands expulsion of US envoy amid Lebanon unrest (VIDEO)",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c7a6b85f5406e7b525869.jpg\" style=\"margin-right: 10px;\" /> Hezbollah supporters have demanded the expulsion of US Ambassador Michel Issa as anti-government protests in Lebanon entered their 23rd day <br /><a href=\"https://rt-english.com/news/650521-lebanon-protests-hezbollah-intesify/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650521-lebanon-protests-hezbollah-intesify/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 23:20:17 +0300"
+      "data": "Thu, 24 Dec 2026 01:59:59 +0000"
     },
     {
-      "titolo": "Le difese aeree abbattano un missile ucraino nel sud della Russia",
-      "titolo_originale": "Air defenses take down Ukrainian missile over south Russia",
-      "sommario": "Secondo le informazioni preliminari, non si sono registrati feriti né danni",
-      "link": "https://tass.com/politics/2240287",
-      "fonte": "TASS",
+      "titolo": "Netanyahu was ready to ‘sacrifice’ soldiers to stay in power – Israeli defense chief",
+      "titolo_originale": "Netanyahu was ready to ‘sacrifice’ soldiers to stay in power – Israeli defense chief",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c649320302748037d98ec.jpg\" style=\"margin-right: 10px;\" /> Israeli Defense Minister Avigdor Liberman has called for Benjamin Netanyahu to be prosecuted over an order to attack Iran <br /><a href=\"https://rt-english.com/news/650520-israel-proseuction-netanyahu-iran-order/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650520-israel-proseuction-netanyahu-iran-order/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 23:05:45 +0300"
+      "data": "Thu, 24 Dec 2026 00:19:56 +0000"
     },
     {
-      "titolo": "Gli attacchi alle petroliere vicino a Bassora non sono stati lanciati dal territorio iracheno – commissione governativa",
-      "titolo_originale": "Tanker attacks near Basra not launched from Iraqi territory — government commission",
-      "sommario": "Alsumaria TV ha dichiarato che \"le indagini sono in corso per determinare da dove abbiano avuto origine gli attacchi\".",
-      "link": "https://tass.com/world/2240285",
-      "fonte": "TASS",
-      "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 22:43:49 +0300"
-    },
-    {
-      "titolo": "Un operaio addetto ai servizi pubblici è rimasto ferito nell'attacco di un drone ucraino a Enerhodar - sindaco",
-      "titolo_originale": "Utility worker injured in Ukrainian drone attack on Energodar — mayor",
-      "sommario": "L'uomo è stato ricoverato in un'unità medica locale.",
-      "link": "https://tass.com/emergencies/2240281",
-      "fonte": "TASS",
-      "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 22:28:33 +0300"
-    },
-    {
-      "titolo": "La dinamica economica consente di prevedere stabilità per il prossimo anno — Putin",
-      "titolo_originale": "Economic movement enables expecting stability next year — Putin",
-      "sommario": "Le continue interazioni tra le imprese nazionali e il governo producono risultati positivi, ha affermato il Presidente russo",
-      "link": "https://tass.com/economy/2240275",
-      "fonte": "TASS",
-      "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 22:27:00 +0300"
-    },
-    {
-      "titolo": "Le truppe di Kiev conducono una serie di attacchi coordinati con droni su Energodar — sindaco",
-      "titolo_originale": "Kiev troops conduct series of coordinated drone attacks on Energodar — mayor",
-      "sommario": "Il regime di Kiev ha inoltre condotto un'operazione di sabotaggio informativo, ha aggiunto Maxim Pukhov.",
-      "link": "https://tass.com/emergencies/2240267",
-      "fonte": "TASS",
-      "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 21:52:09 +0300"
-    },
-    {
-      "titolo": "L'uccisione di orsi polari arenati suscita indignazione in Islanda (FOTO)",
+      "titolo": "Killing of stranded polar bears sparks outrage in Iceland (PHOTOS)",
       "titolo_originale": "Killing of stranded polar bears sparks outrage in Iceland (PHOTOS)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c3faa85f5406fe32e73d1.jpg\" style=\"margin-right: 10px;\" /> Due orsi polari, presumibilmente una madre e il suo cucciolo, sono stati uccisi dalla polizia islandese per motivi di sicurezza <br /><a href=\"https://rt-english.com/news/650518-polar-bear-cub-shot-iceland/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c3faa85f5406fe32e73d1.jpg\" style=\"margin-right: 10px;\" /> Two polar bears presumed to be a mother and her cub were shot dead by the Iceland police for security reasons <br /><a href=\"https://rt-english.com/news/650518-polar-bear-cub-shot-iceland/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
       "link": "https://rt-english.com/news/650518-polar-bear-cub-shot-iceland/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
       "data": "Wed, 23 Dec 2026 22:10:33 +0000"
     },
     {
-      "titolo": "Cosa succede alla diplomazia quando il mondo non è più d'accordo sulle regole?",
+      "titolo": "What happens to diplomacy when the world no longer agrees on the rules?",
       "titolo_originale": "What happens to diplomacy when the world no longer agrees on the rules?",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c2f7985f5406c4a7963a4.png\" style=\"margin-right: 10px;\" /> La fine della diplomazia così come la conoscevamo potrebbe caratterizzare il 2026, poiché gli accordi personali e la politica delle grandi potenze stanno sempre più sostituendo le regole istituzionali. <br /><a href=\"https://rt-english.com/news/650516-2026-mark-death-of-diplomacy/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c2f7985f5406c4a7963a4.png\" style=\"margin-right: 10px;\" /> The death of diplomacy as we knew it may define 2026, as personal deals and great-power politics increasingly replace institutional rules <br /><a href=\"https://rt-english.com/news/650516-2026-mark-death-of-diplomacy/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
       "link": "https://rt-english.com/news/650516-2026-mark-death-of-diplomacy/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
       "data": "Wed, 23 Dec 2026 21:27:35 +0000"
     },
     {
-      "titolo": "Entra in vigore la tregua di Natale tra Russia e Ucraina",
+      "titolo": "Russia-Ukraine Christmas truce takes effect",
       "titolo_originale": "Russia-Ukraine Christmas truce takes effect",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c18ae203027227f6cd2ee.jpg\" style=\"margin-right: 10px;\" /> A 48-hour Christmas ceasefire between Moscow and Kiev has taken effect. It is set to last until early on Saturday <br /><a href=\"https://rt-english.com/russia/650515-russia-ukraine-christmas-ceasefire-starts/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2c18ae203027227f6cd2ee.jpg\" style=\"margin-right: 10px;\" /> A 48-hour Christmas ceasefire between Russia and Ukraine has taken effect and will last until Saturday <br /><a href=\"https://rt-english.com/russia/650515-russia-ukraine-christmas-ceasefire-starts/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
       "link": "https://rt-english.com/russia/650515-russia-ukraine-christmas-ceasefire-starts/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
@@ -775,42 +811,6 @@
       "fonte": "RT",
       "lingua_originale": "ru",
       "data": "Wed, 23 Dec 2026 18:34:31 +0000"
-    },
-    {
-      "titolo": "Hate facts: French court bans migrant crime stats site",
-      "titolo_originale": "Hate facts: French court bans migrant crime stats site",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2bf2dd20302720bf39754b.jpg\" style=\"margin-right: 10px;\" /> A court in Paris has ordered internet providers to deny access to a site sharing government migration and crime statistics <br /><a href=\"https://rt-english.com/news/650509-france-migrant-app-ban/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650509-france-migrant-app-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 16:19:45 +0000"
-    },
-    {
-      "titolo": "Russia’s Father Frost wraps up big African tour (PHOTOS)",
-      "titolo_originale": "Russia’s Father Frost wraps up big African tour (PHOTOS)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2bd32285f5406e3c043c4d.jpeg\" style=\"margin-right: 10px;\" /> Russia’s Father Frost has visited eight African nations, introducing local children to traditional New Year celebrations <br /><a href=\"https://rt-english.com/africa/650505-russias-father-frost-finish-african-tour/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/africa/650505-russias-father-frost-finish-african-tour/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 14:49:15 +0000"
-    },
-    {
-      "titolo": "South Africa cuts power to Nigerian consulate over debt",
-      "titolo_originale": "South Africa cuts power to Nigerian consulate over debt",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2bd2ea203027223b65b399.jpg\" style=\"margin-right: 10px;\" /> South Africa’s Johannesburg has cut electricity to the Nigerian consulate over an alleged $450,000 municipal debt <br /><a href=\"https://rt-english.com/africa/650506-south-africa-cuts-power-nigerian-consulate-unpaid-bills/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/africa/650506-south-africa-cuts-power-nigerian-consulate-unpaid-bills/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 14:44:42 +0000"
-    },
-    {
-      "titolo": "European officials mock Trump envoy’s Ukraine peace push – Politico",
-      "titolo_originale": "European officials mock Trump envoy’s Ukraine peace push – Politico",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2bcea385f5407239219aa2.jpg\" style=\"margin-right: 10px;\" /> European officials have dismissed Jared Kushner’s push for a wider security deal with Russia over Ukraine, Politico reports <br /><a href=\"https://rt-english.com/news/650503-europe-mock-trump-envoy/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650503-europe-mock-trump-envoy/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Wed, 23 Dec 2026 14:07:12 +0000"
     }
   ]
 }
