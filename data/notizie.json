@@ -1,24 +1,24 @@
 {
-  "aggiornato": "2026-12-27T12:46:25.902742",
+  "aggiornato": "2026-12-27T21:56:37.393151",
   "totale_notizie": 90,
   "notizie": [
     {
-      "titolo": "Hezbollah's top military commander killed in Israeli air strike",
-      "titolo_originale": "Hezbollah's top military commander killed in Israeli air strike",
+      "titolo": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "titolo_originale": "Funeral held for Hezbollah commander killed in Israeli strike",
       "sommario": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 12:36:21 GMT"
+      "data": "Sun, 27 Dec 2026 17:51:10 GMT"
     },
     {
-      "titolo": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "titolo_originale": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "sommario": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "titolo": "Serbia's student-led movement declares victory in presidential election",
+      "titolo_originale": "Serbia's student-led movement declares victory in presidential election",
+      "sommario": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 09:13:58 GMT"
+      "data": "Sun, 27 Dec 2026 21:08:48 GMT"
     },
     {
       "titolo": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -30,6 +30,51 @@
       "data": "Sun, 27 Dec 2026 08:33:11 GMT"
     },
     {
+      "titolo": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "titolo_originale": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "sommario": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Sun, 27 Dec 2026 13:34:38 GMT"
+    },
+    {
+      "titolo": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "titolo_originale": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "sommario": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Sun, 27 Dec 2026 18:18:37 GMT"
+    },
+    {
+      "titolo": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "titolo_originale": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "sommario": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Sun, 27 Dec 2026 15:37:15 GMT"
+    },
+    {
+      "titolo": "Historic Paris BHV department store closes after 170 years",
+      "titolo_originale": "Historic Paris BHV department store closes after 170 years",
+      "sommario": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Sun, 27 Dec 2026 16:09:39 GMT"
+    },
+    {
+      "titolo": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "titolo_originale": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "sommario": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Sun, 27 Dec 2026 09:13:58 GMT"
+    },
+    {
       "titolo": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "titolo_originale": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "sommario": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
@@ -39,15 +84,6 @@
       "data": "Sun, 27 Dec 2026 12:01:12 GMT"
     },
     {
-      "titolo": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "titolo_originale": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "sommario": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Sat, 26 Dec 2026 16:48:08 GMT"
-    },
-    {
       "titolo": "Beirut flights to resume after street protests stopped air travel",
       "titolo_originale": "Beirut flights to resume after street protests stopped air travel",
       "sommario": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
@@ -55,42 +91,6 @@
       "fonte": "BBC World",
       "lingua_originale": "en",
       "data": "Sun, 27 Dec 2026 09:18:03 GMT"
-    },
-    {
-      "titolo": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "titolo_originale": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "sommario": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 07:26:19 GMT"
-    },
-    {
-      "titolo": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "titolo_originale": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "sommario": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Sat, 26 Dec 2026 20:45:16 GMT"
-    },
-    {
-      "titolo": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "titolo_originale": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "sommario": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Sat, 26 Dec 2026 19:03:59 GMT"
-    },
-    {
-      "titolo": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "titolo_originale": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "sommario": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Sat, 26 Dec 2026 16:14:23 GMT"
     },
     {
       "titolo": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
@@ -129,13 +129,13 @@
       "data": "Sun, 27 Dec 2026 04:45:01 GMT"
     },
     {
-      "titolo": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
-      "titolo_originale": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
-      "sommario": "El maltrato a los reclusos en las prisiones y centros militares de detención, agravado desde 2023, vuelve al foco con el cambio de Gobierno en Israel",
-      "link": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
+      "titolo": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+      "titolo_originale": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+      "sommario": "El presidente cubano reiteró que defenderán su soberanía, mientras Washington realiza maniobras cerca de la costa cubana, lo que agudiza las expectativas de una acción militar",
+      "link": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Sun, 27 Dec 2026 04:45:01 GMT"
+      "data": "Sun, 27 Dec 2026 21:47:58 GMT"
     },
     {
       "titolo": "La batalla de Cayetana",
@@ -183,94 +183,94 @@
       "data": "Sun, 27 Dec 2026 04:30:00 GMT"
     },
     {
-      "titolo": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
-      "titolo_originale": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
-      "sommario": "Le troisième samedi consécutif de manifestations, appelées par l’ex-premier ministre Benyamin Nétanyahou, a réuni des milliers de personnes à Tel-Aviv, où des émeutes se sont encore produites.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
+      "titolo": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires",
+      "titolo_originale": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires",
+      "sommario": "Novice en politique, le professeur de chimie a remporté 86,6 % des voix selon des résultats préliminaires, annoncés par la Liste étudiante. La participation, estimée aux alentours de 33 % à la sortie des urnes, a été faible.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 13:06:04 +0100"
+      "data": "Sun, 27 Dec 2026 22:19:04 +0100"
     },
     {
-      "titolo": "Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système",
-      "titolo_originale": "Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système",
-      "sommario": "Le président gabonais, Brice Oligui Nguema, a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et muselle la presse.",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html",
+      "titolo": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
+      "titolo_originale": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
+      "sommario": "Des partisans du mouvement pro-iranien ont de nouveau bloqué dimanche, dans la soirée, d’importantes routes de la capitale après les funérailles de Bilal Abou Issa, tué samedi dans une frappe israélienne.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 12:00:20 +0100"
+      "data": "Sun, 27 Dec 2026 21:06:00 +0100"
     },
     {
-      "titolo": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
-      "titolo_originale": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
-      "sommario": "Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil personnel. Ils révèlent ainsi des informations sur les déplacements et les lieux de villégiature du chef du Kremlin.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+      "titolo": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+      "titolo_originale": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+      "sommario": "Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du pays, à Pyhäjärvi.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 12:00:13 +0100"
+      "data": "Sun, 27 Dec 2026 20:48:54 +0100"
     },
     {
-      "titolo": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
-      "titolo_originale": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
-      "sommario": "Des données disponibles publiquement sur l’application sportive ont permis de constater, lors d’absences du président russe en août 2025, que l’un de ses gardes du corps courait près de luxueuses villas, au nord de Saint-Pétersbourg. Accréditant les enquêtes qui en prêtent la propriété à Vladimir Poutine.",
-      "link": "https://www.lemonde.fr/videos/video/2026/12/27/stravaleaks-comment-le-monde-a-enquete-sur-les-deplacements-indiscrets-d-agents-de-securite-de-vladimir-poutine_6825868_1669088.html",
+      "titolo": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+      "titolo_originale": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+      "sommario": "Au moins 21 personnes sont mortes samedi 26 décembre au cours d’un mouvement de foule qui s’est produit à l’entrée du stade de Yaoundé où devait se produire l’artiste. Après un autre concert à l’organisation défaillante en Côte d’Ivoire, Tiakola a décidé d’annuler sa tournée en Afrique.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 12:00:08 +0100"
+      "data": "Sun, 27 Dec 2026 19:20:42 +0100"
     },
     {
-      "titolo": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
-      "titolo_originale": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+      "titolo": "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche",
+      "titolo_originale": "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche",
+      "sommario": "« L’attaque se poursuit », selon l’armée de l’air ukrainienne. La Russie a pour sa part déclaré avoir intercepté 16 drones ukrainiens dimanche.",
+      "link": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Sun, 27 Dec 2026 18:51:39 +0100"
+    },
+    {
+      "titolo": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
+      "titolo_originale": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
+      "sommario": "D’après les secours, une fillette de 11 ans « a été tuée par des tirs de l’armée israélienne à l’est de Deir Al-Balah », dans le centre de la bande de Gaza.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/27/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825899_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Sun, 27 Dec 2026 18:34:35 +0100"
+    },
+    {
+      "titolo": "En images. Au concert de Tiakola à Yaoundé, au moins 21 personnes décèdent dans une bousculade",
+      "titolo_originale": "En images. Au concert de Tiakola à Yaoundé, au moins 21 personnes décèdent dans une bousculade",
+      "sommario": "Au moins 21 personnes sont mortes et 31 autres, blessées dans un mouvement de foule samedi 26 décembre, à Yaoundé, avant le concert du rappeur français Tiakola.",
+      "link": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Sun, 27 Dec 2026 17:52:59 +0100"
+    },
+    {
+      "titolo": "Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie : « D’ici à dix jours, les blocs opératoires vont devoir être fermés, faute d’anesthésiants »",
+      "titolo_originale": "Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie : « D’ici à dix jours, les blocs opératoires vont devoir être fermés, faute d’anesthésiants »",
+      "sommario": "La troisième ville du pays demeure isolée après une offensive qui a donné aux houthistes le contrôle de la majeure partie du gouvernorat, jusqu’au détroit de Bab Al-Mandab. La dernière route qui permettait d’acheminer la nourriture, le carburant et les médicaments est fermée.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html",
+      "fonte": "Le Monde",
+      "lingua_originale": "fr",
+      "data": "Sun, 27 Dec 2026 17:00:07 +0100"
+    },
+    {
+      "titolo": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins 21 personnes",
+      "titolo_originale": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins 21 personnes",
       "sommario": "Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan.",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-21-personnes_6825862_3213.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 10:42:49 +0100"
+      "data": "Sun, 27 Dec 2026 16:09:03 +0100"
     },
     {
-      "titolo": "« La brutalité israélienne a sapé le soutien jusque là indéfectible des Pays-Bas »",
-      "titolo_originale": "« La brutalité israélienne a sapé le soutien jusque là indéfectible des Pays-Bas »",
-      "sommario": "La guerre d’anéantissement de Gaza, sur fond de campagne israélo-américaine contre la justice internationale, a fait basculer la position de La Haye au Moyen-Orient, analyse l’historien Jean-Pierre Filiu, dans sa chronique au « Monde ».",
-      "link": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/27/la-brutalite-israelienne-a-sape-le-soutien-jusque-la-indefectible-des-pays-bas_6825791_6116995.html",
+      "titolo": "En Turquie, malgré un taux de mortalité au travail très élevé, « les inspections restent superficielles »",
+      "titolo_originale": "En Turquie, malgré un taux de mortalité au travail très élevé, « les inspections restent superficielles »",
+      "sommario": "Selon les sources, entre 5 et 6 personnes meurent chaque jour dans l’exercice de leur métier dans le pays. Des associations de la société civile se mobilisent pour dénoncer l’impunité des dirigeants.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/27/en-turquie-malgre-un-taux-de-mortalite-au-travail-tres-eleve-les-inspections-restent-superficielles_6825884_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 07:00:15 +0100"
-    },
-    {
-      "titolo": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
-      "titolo_originale": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
-      "sommario": "L’appareil a terminé sa course dans un champ, dans le sud-est du pays, samedi soir, selon le ministre de la défense polonais, Wladyslaw Kosiniak-Kamysz. L’incident s’est produit au lendemain de l’expiration de la première des trêves conclues entre Moscou et Kiev pour les fêtes, la Russie ayant repris ses frappes sur l’Ukraine peu après la fin du cessez-le-feu.",
-      "link": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 06:37:23 +0100"
-    },
-    {
-      "titolo": "Le militant anti-Kremlin Pavel Krisevitch poursuit ses performances politiques dans les rues de Paris",
-      "titolo_originale": "Le militant anti-Kremlin Pavel Krisevitch poursuit ses performances politiques dans les rues de Paris",
-      "sommario": "A Moscou, l’artiste et activiste s’opposait au régime de Vladimir Poutine par de saisissants happenings qui l’ont conduit en prison. Il est aujourd’hui réfugié à Paris, où il poursuit ses actions artistiques militantes.",
-      "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/le-militant-anti-kremlin-pavel-krisevitch-poursuit-ses-performances-politiques-dans-les-rues-de-paris_6825693_4500055.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 06:30:12 +0100"
-    },
-    {
-      "titolo": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
-      "titolo_originale": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
-      "sommario": "Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 06:27:48 +0100"
-    },
-    {
-      "titolo": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
-      "titolo_originale": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
-      "sommario": "Le mouvement islamiste a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
-      "fonte": "Le Monde",
-      "lingua_originale": "fr",
-      "data": "Sun, 27 Dec 2026 06:02:32 +0100"
+      "data": "Sun, 27 Dec 2026 15:30:01 +0100"
     },
     {
       "titolo": "Can't Trust Musk: Ukraine Seeks to Build Satellite Network of Its Own",
@@ -363,15 +363,6 @@
       "data": "Fri, 16 Oct 2026 09:33:00 +0200"
     },
     {
-      "titolo": "++ Lite tra giovani in piazza, 23enne accoltellato è gravissimo ++",
-      "titolo_originale": "++ Lite tra giovani in piazza, 23enne accoltellato è gravissimo ++",
-      "sommario": "In provincia di Cremona la sera di Santo Stefano, arrestato uno dei due aggressori",
-      "link": "https://www.ansa.it/sito/notizie/flash/2026/12/27/-lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo-_4889ca72-ea7e-4770-bf4c-68f7884159b2.html",
-      "fonte": "ANSA",
-      "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 13:25:40 +0100"
-    },
-    {
       "titolo": "L'esperto: \"Nel 2027 potremmo iniziare a perdere fiducia nel digitale\"",
       "titolo_originale": "L'esperto: \"Nel 2027 potremmo iniziare a perdere fiducia nel digitale\"",
       "sommario": "Curioni: \"Con l'IA ci viene chiesto di accordare alle tecnologie affidamento senza precedenti\"",
@@ -444,373 +435,382 @@
       "data": "Sat, 26 Dec 2026 15:10:12 +0100"
     },
     {
-      "titolo": "Polizia di Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
-      "titolo_originale": "Polizia di Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
-      "sommario": "Trasportate in ospedale 74 persone dopo i disordini di ieri sera",
-      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_c24d74a9-c90b-48c3-bd76-483ca3b30b23.html",
+      "titolo": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
+      "titolo_originale": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
+      "sommario": "Ancora 13 morti, Kiev al buio. Paura in Polonia per un allarme aereo",
+      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/ucraina-putin-prima-arriva-la-pace-meglio-e-mi-fido-di-trump_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 13:23:56 +0100"
+      "data": "Sun, 27 Dec 2026 20:43:29 +0100"
     },
     {
-      "titolo": "Donnarumma, ancora una papera. Maresca furioso: “Errori stupidi, forse deve riposare”",
-      "titolo_originale": "Donnarumma, ancora una papera. Maresca furioso: “Errori stupidi, forse deve riposare”",
-      "sommario": "Il portiere azzurro regala un gol al Newcastle, il tecnico del Manchester City: “Probabilmente devo pensare a dargli un po’ di riposo”",
-      "link": "https://www.repubblica.it/sport/calcio/esteri/2026/12/27/news/donnarumma_papera_manchester_city_maresca-425828198/",
+      "titolo": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+      "titolo_originale": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+      "sommario": "Altri due morti nel raid, miliziani promettono vendetta. Lieberman: 'Nessuna pietà'",
+      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+      "fonte": "ANSA",
+      "lingua_originale": "it",
+      "data": "Sun, 27 Dec 2026 20:41:39 +0100"
+    },
+    {
+      "titolo": "Trump, la minaccia a Cuba: “Produce droni e missili”. Ma i repubblicani lo frenano",
+      "titolo_originale": "Trump, la minaccia a Cuba: “Produce droni e missili”. Ma i repubblicani lo frenano",
+      "sommario": "Il presidente: “Occasione per liberarla”. Diaz-Canel: “Aggressione illegittima”. I repubblicani cercano di frenare il tycoon e il Pentagono sta finendo i fondi",
+      "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_minaccia_cuba_repubblicani_lo_frenano_pentagono_finisce_fondi-425829263/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 10:11:18 +0000"
+      "data": "Mon, 28 Dec 2026 00:00:00 +0000"
     },
     {
-      "titolo": "Ecco chi c’era al funerale di Van Gogh. Spunta la foto inedita, con una sorpresa",
-      "titolo_originale": "Ecco chi c’era al funerale di Van Gogh. Spunta la foto inedita, con una sorpresa",
-      "sommario": "La scoperta di una bibliotecaria universitaria di Basilea. Lo scatto è datato 30 luglio 1890 e raffigura un gruppo di artisti riuniti a Auvers-sur-Oise, dove morì il pittore olandese",
-      "link": "https://www.repubblica.it/cultura/2026/12/27/news/ecco_chi_c_era_al_funerale_di_van_gogh_spunta_la_foto_inedita_con_una_sorpresa-425827584/",
+      "titolo": "Uccide la moglie a coltellate a Torino, arrestato",
+      "titolo_originale": "Uccide la moglie a coltellate a Torino, arrestato",
+      "sommario": "I fatti in corso Sebastopoli nel quartiere Santa Rita",
+      "link": "https://torino.repubblica.it/cronaca/2026/12/27/news/uccide_moglie_coltellate_torino_arrestato_corso_sebastopoli-425829324/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 09:00:00 +0000"
+      "data": "Sun, 27 Dec 2026 20:45:16 +0000"
     },
     {
-      "titolo": "Yildiz, il Psg vuole provarci subito. La Juve alza il muro, ma se arriva la super offerta...",
-      "titolo_originale": "Yildiz, il Psg vuole provarci subito. La Juve alza il muro, ma se arriva la super offerta...",
-      "sommario": "Primi contatti tra la dirigenza francese e l’entourage del giocatore turco. Per i bianconeri il numero dieci è incedibile, serve una proposta da tre cifre per cambiare lo scenario",
-      "link": "https://www.repubblica.it/sport/calcio/mercato/2026/12/27/news/calciomercato_juventus_psg_yildiz-425828028/",
+      "titolo": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza",
+      "titolo_originale": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza",
+      "sommario": "L’ombra di Mosca sull’esplosione di Baric ha dominato il dibattito. A casa due elettori su tre",
+      "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 08:40:37 +0000"
+      "data": "Sun, 27 Dec 2026 20:39:38 +0000"
     },
     {
-      "titolo": "Natale sull’Everest, Kobusch sfida l’impossibile",
-      "titolo_originale": "Natale sull’Everest, Kobusch sfida l’impossibile",
-      "sommario": "Il tedesco tenta l’impresa lungo la Cresta Ovest: temperature a meno 50, venti a 200 all’ora e nessuna possibilità di soccorso. È il suo quarto assalto. L’ultima uscita della newsletter S-print: iscriviti qui per riceverla ogni sabato",
-      "link": "https://www.repubblica.it/sport/vari/2026/12/27/news/josh_kobusch_everest_alpinismo-425827953/",
+      "titolo": "La Pontida di primavera: Salvini anticipa il raduno in vista delle elezioni",
+      "titolo_originale": "La Pontida di primavera: Salvini anticipa il raduno in vista delle elezioni",
+      "sommario": "L’ipotesi all’ordine del giorno del consiglio federale di domani. La Lega lancia una convention programmatica a Fiuggi",
+      "link": "https://www.repubblica.it/politica/2026/12/27/news/pontida_primavera_salvini_anticipa_raduno_lega_elezioni-425829250/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 08:08:08 +0000"
+      "data": "Sun, 27 Dec 2026 20:03:59 +0000"
     },
     {
-      "titolo": "Loiano, il parroco è in crociera da Natale fino a Pasqua: “Cari fedeli vado a Panama”",
-      "titolo_originale": "Loiano, il parroco è in crociera da Natale fino a Pasqua: “Cari fedeli vado a Panama”",
-      "sommario": "Don Enrico si è imbarcato per un viaggio in nave di 141 giorni. In un gruppo WhatsApp scambia con i parrocchiani del paese in Appennino, nel bolognese, messaggi quotidiani",
-      "link": "https://bologna.repubblica.it/cronaca/2026/12/27/news/loiano_don_enrico_parroco_crociera_natale_pasqua_panama_azzorre-425827904/",
+      "titolo": "Musetti show, batte Medvedev al Six Kings Slam. Ora sfida Alcaraz: “Ero arrivato a odiare il tennis”",
+      "titolo_originale": "Musetti show, batte Medvedev al Six Kings Slam. Ora sfida Alcaraz: “Ero arrivato a odiare il tennis”",
+      "sommario": "A Riad Lorenzo sconfigge 7-5, 6-3 il n. 5 al mondo e racconta i momenti bui dopo l’infortunio. In semifinale incontrerà lo spagnolo",
+      "link": "https://www.repubblica.it/sport/tennis/2026/12/27/news/musetti_medvedev_alcaraz_six_kings_slam-425829244/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 07:48:21 +0000"
+      "data": "Sun, 27 Dec 2026 20:02:24 +0000"
     },
     {
-      "titolo": "I giovani visti da un boomer: perché dobbiamo ascoltarli davvero",
-      "titolo_originale": "I giovani visti da un boomer: perché dobbiamo ascoltarli davvero",
-      "sommario": "“Bisogna che noi anziani cominciamo a domandarci come rendere più decente, e anche più interessante, la convivenza con le nuove generazioni. La via diretta per farlo è chiedere a loro chi sono e cosa vogliono e non affrettarci a dire come vorremmo che fossero”",
-      "link": "https://www.repubblica.it/cronaca/2026/12/27/news/giovani_boomer_michele_serra_protagonisti_2027-425816177/",
+      "titolo": "Il super yacht sotto sequestro dell’oligarca russo lascia Trieste dopo quattro anni e mezzo",
+      "titolo_originale": "Il super yacht sotto sequestro dell’oligarca russo lascia Trieste dopo quattro anni e mezzo",
+      "sommario": "“A”, questo il nome che campeggia sulla fiancata, raggiungerà Genova con una tappa intermedia a Ancona. Lungo 142 metri, al suo interno custodisce otto tele di Monet",
+      "link": "https://www.repubblica.it/cronaca/2026/12/27/news/yacht_lusso_lascia_trieste_oligarca_russo-425829211/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 05:00:00 +0000"
+      "data": "Sun, 27 Dec 2026 19:48:10 +0000"
     },
     {
-      "titolo": "I giovani visti da un gen Z: così dobbiamo cambiare la narrazione su di noi",
-      "titolo_originale": "I giovani visti da un gen Z: così dobbiamo cambiare la narrazione su di noi",
-      "sommario": "Nella docile catastrofe agognata da molti adulti, che vorrebbero vedere tutto bruciare, i ragazzi salvano il fuoco per farne racconto indocile. Guerre, genocidi, autoritarismi: negli ultimi anni abbiamo osservato, in forme disomogenee, voci fresche scagliarsi contro",
-      "link": "https://www.repubblica.it/cronaca/2026/12/27/news/giovani_gen_z_protagonisti_2027-425818955/",
+      "titolo": "Cinque ragazzi tedeschi sorpresi dal buio sull’Appennino reggiano. I soccorritori: sono senza torce",
+      "titolo_originale": "Cinque ragazzi tedeschi sorpresi dal buio sull’Appennino reggiano. I soccorritori: sono senza torce",
+      "sommario": "Nel gruppo, disperso in zona passo del Cerreto, ci sono tre minorenni. In quota vento forte e nebbia",
+      "link": "https://bologna.repubblica.it/cronaca/2026/12/27/news/ragazzi_tedeschi_dispersi_appennino_reggiano_soccorsi-425829160/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 05:00:00 +0000"
+      "data": "Sun, 27 Dec 2026 19:27:48 +0000"
     },
     {
-      "titolo": "Quando il prodigio è una regola",
-      "titolo_originale": "Quando il prodigio è una regola",
-      "sommario": "In questo millennio i giovani stanno mettendo in pratica le lezioni di Calvino: leggerezza, rapidità, esattezza, visibilità, molteplicità. La sesta, la coerenza, è quella da imparare nel 2027: confermarsi quando tutto il mondo ti aspetta al varco. Come Kimi Antonelli",
-      "link": "https://www.repubblica.it/sport/2026/12/27/news/antonelli_doualla_protagonisti_sport_2027-425824869/",
+      "titolo": "Sondaggi, quanto pesa il no alle armi. “La scommessa di Conte non sposta gli equilibri alle primarie”",
+      "titolo_originale": "Sondaggi, quanto pesa il no alle armi. “La scommessa di Conte non sposta gli equilibri alle primarie”",
+      "sommario": "Secondo le rilevazioni la strategia del leader dei 5S non cambierà la scelta degli elettori. “Si vota per un progetto complessivo su sanità, lavoro e tasse”. La variabile dell’affluenza",
+      "link": "https://www.repubblica.it/politica/2026/12/27/news/sondaggi_quanto_pesa_no_alle_armi_kiev_conte-425829145/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 05:00:00 +0000"
+      "data": "Sun, 27 Dec 2026 19:19:41 +0000"
     },
     {
-      "titolo": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”",
-      "titolo_originale": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”",
-      "sommario": "L’infanzia, la danza, i film, i registi e gli incontri nei ricordi dell’attrice, 91 anni, testimone del Novecento ma anche “eterna bambina, e non per calcolo”. “Villaggio mi disse: siamo tutti maschere. Aveva ragione, vita e cinema si confondono”. “Quando lo incontrai Fellini mi mise una mano sulla testa, paternamente: mai stata così contenta di essere scompigliata”. “Perché cinema altissimo e cinema popolare? Si scava. E quando scavi, qualcosa trovi sempre”",
-      "link": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221/",
+      "titolo": "Il Papa ha un cane e si chiama Max: è un cucciolo di chow chow",
+      "titolo_originale": "Il Papa ha un cane e si chiama Max: è un cucciolo di chow chow",
+      "sommario": "Appartiene a un’antica razza cinese ed è di colore bianco. Il Pontefice lo ha ricevuto in regalo al rientro dal Perù",
+      "link": "https://www.repubblica.it/vaticano/2026/12/27/news/papa_leone_cane_max_bianco_chow_chow-425829034/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 04:00:00 +0000"
+      "data": "Sun, 27 Dec 2026 18:44:00 +0000"
     },
     {
-      "titolo": "Navi da guerra e esercitazioni, tra Usa e Cuba è alta tensione: “Se attaccano sarà l’inferno”",
-      "titolo_originale": "Navi da guerra e esercitazioni, tra Usa e Cuba è alta tensione: “Se attaccano sarà l’inferno”",
-      "sommario": "Trump annuncia una decisione a breve e prepara il pretesto: “L’Avana non può avere armi”. Maga e dem lo frenano. Si teme un’offensiva il 3 gennaio per oscurare l’insediamento del Congresso",
-      "link": "https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/",
+      "titolo": "Il nuovo bluff di Putin: “Pronti a parlare con L’Europa, pace subito”. E adula Trump: “C’è sintonia”",
+      "titolo_originale": "Il nuovo bluff di Putin: “Pronti a parlare con L’Europa, pace subito”. E adula Trump: “C’è sintonia”",
+      "sommario": "Nell’intervista con il giornalista amico Pavel Zarubin, lo zar afferma di voler chiudere il conflitto: “Prima è, meglio è”. Parla ai russi che secondo gli ultimi sondaggi vogliono la fine della guerra. Ma non non c’è nessuna apertura negoziale e continua a bombardare l’Ucraina",
+      "link": "https://www.repubblica.it/esteri/2026/12/27/news/putin_a_europa_pronti_a_ripristinare_rapporti_sintonia_con_trump-425828853/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Sun, 27 Dec 2026 00:00:00 +0000"
+      "data": "Sun, 27 Dec 2026 17:41:53 +0000"
     },
     {
-      "titolo": "Why have US lawmakers warned Trump over attacking Cuba?",
-      "titolo_originale": "Why have US lawmakers warned Trump over attacking Cuba?",
-      "sommario": "Trump&#039;s threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+      "titolo": "Serbia’s student-backed Saicic projected to win presidential election",
+      "titolo_originale": "Serbia’s student-backed Saicic projected to win presidential election",
+      "sommario": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 12:13:07 +0000"
+      "data": "Sun, 27 Dec 2026 20:50:19 +0000"
     },
     {
-      "titolo": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-      "titolo_originale": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-      "sommario": "Trabzon is basking in the attention after Mohamed Salah&#039;s arrival, and the city is trying to ensure lasting gains.",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
+      "titolo": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "titolo_originale": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "sommario": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 11:35:26 +0000"
+      "data": "Sun, 27 Dec 2026 20:45:19 +0000"
     },
     {
-      "titolo": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "titolo_originale": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "sommario": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+      "titolo": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "titolo_originale": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "sommario": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 11:34:26 +0000"
+      "data": "Sun, 27 Dec 2026 20:37:26 +0000"
     },
     {
-      "titolo": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-      "titolo_originale": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-      "sommario": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside.",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
+      "titolo": "Can Iraq’s PM bring armed factions under government control?",
+      "titolo_originale": "Can Iraq’s PM bring armed factions under government control?",
+      "sommario": "He has pledged to end their activities within six months.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 11:29:28 +0000"
+      "data": "Sun, 27 Dec 2026 19:53:49 +0000"
     },
     {
-      "titolo": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "titolo_originale": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "sommario": "President Joseph Aoun condemns attacks as a &#039;dangerous escalation and a flagrant violation of Lebanon&#039;s sovereignty&#039;.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+      "titolo": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "titolo_originale": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "sommario": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 11:24:35 +0000"
+      "data": "Sun, 27 Dec 2026 19:27:35 +0000"
     },
     {
-      "titolo": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-      "titolo_originale": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-      "sommario": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+      "titolo": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "titolo_originale": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "sommario": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 11:16:44 +0000"
+      "data": "Sun, 27 Dec 2026 19:20:39 +0000"
     },
     {
-      "titolo": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "titolo_originale": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "sommario": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+      "titolo": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "titolo_originale": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "sommario": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 11:11:06 +0000"
+      "data": "Sun, 27 Dec 2026 19:04:23 +0000"
     },
     {
-      "titolo": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-      "titolo_originale": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-      "sommario": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+      "titolo": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "titolo_originale": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "sommario": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 11:09:07 +0000"
+      "data": "Sun, 27 Dec 2026 18:46:51 +0000"
     },
     {
-      "titolo": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-      "titolo_originale": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-      "sommario": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "titolo": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "titolo_originale": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "sommario": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 10:33:45 +0000"
+      "data": "Sun, 27 Dec 2026 18:04:36 +0000"
     },
     {
-      "titolo": "Cuba approves homegrown Alzheimer’s drug",
-      "titolo_originale": "Cuba approves homegrown Alzheimer’s drug",
-      "sommario": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+      "titolo": "Ebola cases soar to 14,000 in DR Congo",
+      "titolo_originale": "Ebola cases soar to 14,000 in DR Congo",
+      "sommario": "A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Sun, 27 Dec 2026 10:14:17 +0000"
+      "data": "Sun, 27 Dec 2026 18:01:45 +0000"
     },
     {
-      "titolo": "Prominent USSR figure skating coach dies at 79",
-      "titolo_originale": "Prominent USSR figure skating coach dies at 79",
-      "sommario": "Tatyana Tarasova had been hospitalized for an extended period",
-      "link": "https://tass.com/sports/2241673",
+      "titolo": "Vance sends letter to Iran calling for talks to prevent escalation — Axios",
+      "titolo_originale": "Vance sends letter to Iran calling for talks to prevent escalation — Axios",
+      "sommario": "According to the portal, Washington has a plan for how to move forward regarding Iran and is ready to present it directly to Iranian negotiators, without any mediators",
+      "link": "https://tass.com/world/2241743",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 15:25:03 +0300"
+      "data": "Mon, 28 Dec 2026 00:02:57 +0300"
     },
     {
-      "titolo": "Ukraine says say Starlink’s speed restrictions hinder its ability to fight — newspaper",
-      "titolo_originale": "Ukraine says say Starlink’s speed restrictions hinder its ability to fight — newspaper",
-      "sommario": "The situation has not returned to normal, the Sunday Times reported, citing 225th assault regiment commander Oleg Shyriayev",
-      "link": "https://tass.com/world/2241671",
+      "titolo": "Russian premier offers condolences to figure skating coach Tarasova’s family",
+      "titolo_originale": "Russian premier offers condolences to figure skating coach Tarasova’s family",
+      "sommario": "Mikhail Mishustin described Tatyana Tarasova as \"an outstanding coach, a person of inexhaustible energy and unbending will, selflessly devoted to her craft\"",
+      "link": "https://tass.com/society/2241741",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 15:23:59 +0300"
+      "data": "Sun, 27 Dec 2026 23:52:00 +0300"
     },
     {
-      "titolo": "Russia’s relations with its allies developing steadily — Putin",
-      "titolo_originale": "Russia’s relations with its allies developing steadily — Putin",
-      "sommario": "Оur trade is growing rapidly, as are our economic ties with China, India, virtually all countries on the African continent, Southeast Asia, and Latin America, the Russian leader told",
-      "link": "https://tass.com/politics/2241669",
+      "titolo": "Houthis deliver strikes on facilities in Riyadh, Jeddah, Jizan",
+      "titolo_originale": "Houthis deliver strikes on facilities in Riyadh, Jeddah, Jizan",
+      "sommario": "The movement’s military spokesman Yahya Saree said that the strike on Riyadh targeted a power plant and an undisclosed facility",
+      "link": "https://tass.com/world/2241739",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 14:49:33 +0300"
+      "data": "Sun, 27 Dec 2026 23:37:01 +0300"
     },
     {
-      "titolo": "Putin hopes for peace in Ukraine as soon as possible",
-      "titolo_originale": "Putin hopes for peace in Ukraine as soon as possible",
-      "sommario": "\"I hope that peace will also be achieved in Ukraine, and the sooner, the better,\" Russian President told",
-      "link": "https://tass.com/politics/2241667",
+      "titolo": "Belarus threatens no one, but won’t allow talks from position of strength — minister",
+      "titolo_originale": "Belarus threatens no one, but won’t allow talks from position of strength — minister",
+      "sommario": "Defense Minister Viktor Khrenin noted that Belarus is carrying out peace-oriented policies",
+      "link": "https://tass.com/world/2241733",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 14:36:24 +0300"
+      "data": "Sun, 27 Dec 2026 23:14:01 +0300"
     },
     {
-      "titolo": "Russia ready to restore full-fledged relations with Europe — Putin",
-      "titolo_originale": "Russia ready to restore full-fledged relations with Europe — Putin",
-      "sommario": "\"We are ready to restore our full-fledged relations with Europe to the extent and at the time that they are ready to do so,\" the Russian leader noted",
-      "link": "https://tass.com/politics/2241663",
+      "titolo": "Kiev may split in two if Dnepr bridges damaged — city authorities",
+      "titolo_originale": "Kiev may split in two if Dnepr bridges damaged — city authorities",
+      "sommario": "Kiev City Council member Andrey Vitrienko believes that even if such a split occurs, there will be no need to create a separate administrative body on the left bank",
+      "link": "https://tass.com/world/2241729",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 14:30:36 +0300"
+      "data": "Sun, 27 Dec 2026 23:02:41 +0300"
     },
     {
-      "titolo": "Putin reveals he and Trump have ‘certain chemistry’",
-      "titolo_originale": "Putin reveals he and Trump have ‘certain chemistry’",
-      "sommario": "Russian President declined to publicly reveal what Trump whispered in his ear at the start of their bilateral meeting in China’s Shenzhen",
-      "link": "https://tass.com/politics/2241665",
+      "titolo": "Only 13% of Germans view aid to Ukraine as government’s priority task for 2027",
+      "titolo_originale": "Only 13% of Germans view aid to Ukraine as government’s priority task for 2027",
+      "sommario": "According to the newspaper, most of the German residents put social and economic issues first",
+      "link": "https://tass.com/world/2241727",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 14:28:54 +0300"
+      "data": "Sun, 27 Dec 2026 22:57:15 +0300"
     },
     {
-      "titolo": "Russia not giving up dialogue with West, yet no prospects for rapprochement now — Lavrov",
-      "titolo_originale": "Russia not giving up dialogue with West, yet no prospects for rapprochement now — Lavrov",
-      "sommario": "The top Russian diplomat noted that although Moscow is always ready to hear the Europeans' position, \"nothing changes in the actions of our Western neighbors as a result of these conversations\"",
-      "link": "https://tass.com/politics/2241661",
+      "titolo": "Turnout in Serbia’s presidential election tops 30% two hours before polling stations close",
+      "titolo_originale": "Turnout in Serbia’s presidential election tops 30% two hours before polling stations close",
+      "sommario": "The highest turnout of 34.67% was registered in Belgrade and its outskirts",
+      "link": "https://tass.com/world/2241725",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 14:16:29 +0300"
+      "data": "Sun, 27 Dec 2026 22:09:47 +0300"
     },
     {
-      "titolo": "Russian forces liberate three settlements in past 24 hours — top brass",
-      "titolo_originale": "Russian forces liberate three settlements in past 24 hours — top brass",
-      "sommario": "These include Svyatogorovka and Liman in the Donetsk People’s Republic, as well as Novokasyanovka in the Zaporozhye Region",
-      "link": "https://tass.com/defense/2241659",
+      "titolo": "London’s initiative to seize Russian assets to backfire on entire West — politician",
+      "titolo_originale": "London’s initiative to seize Russian assets to backfire on entire West — politician",
+      "sommario": "Investors will lose confidence in financial institutions across Europe and move their capital elsewhere, noted Armando Mema, a member of Finland’s conservative Freedom Alliance party",
+      "link": "https://tass.com/world/2241719",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 13:39:15 +0300"
+      "data": "Sun, 27 Dec 2026 21:28:01 +0300"
     },
     {
-      "titolo": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
-      "titolo_originale": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
-      "sommario": "According to the Financial Times, a survey of 81 economists found that more than 60% cited unsustainable public debt growth and the risk of an EU country defaulting on its obligations as the main threats to the new leadership",
-      "link": "https://tass.com/economy/2241633",
+      "titolo": "Over 20 people killed in concert stampede in Cameroon — authorities",
+      "titolo_originale": "Over 20 people killed in concert stampede in Cameroon — authorities",
+      "sommario": "Another 31 people were injured",
+      "link": "https://tass.com/world/2241717",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 12:27:43 +0300"
+      "data": "Sun, 27 Dec 2026 21:15:29 +0300"
     },
     {
-      "titolo": "UKMTO reports new attack on tanker off coast of Saudi Arabia",
-      "titolo_originale": "UKMTO reports new attack on tanker off coast of Saudi Arabia",
-      "sommario": "The master of the tanker reported that the vessel has been struck by an unknown projectile in the engine room causing a fire on the upper deck",
-      "link": "https://tass.com/world/2241631",
+      "titolo": "Slovak government’s special flight lands in Moscow — portal",
+      "titolo_originale": "Slovak government’s special flight lands in Moscow — portal",
+      "sommario": "The plane flew over the Czech Republic, Germany and the Baltic Sea",
+      "link": "https://tass.com/world/2241713",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 11:40:47 +0300"
+      "data": "Sun, 27 Dec 2026 20:35:02 +0300"
     },
     {
-      "titolo": "Serbia voting for Vucic’s successor (VIDEOS)",
-      "titolo_originale": "Serbia voting for Vucic’s successor (VIDEOS)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b31054b2030273d7d695742.png\" style=\"margin-right: 10px;\" /> Radomir Saicic, a Belgrade chemistry professor, is expected to win Serbia’s presidential election in a landslide <br /><a href=\"https://rt-english.com/news/650613-serbia-votes-president-vucic-successor/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650613-serbia-votes-president-vucic-successor/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Student-backed Radomir Saicic set to become Serbia’s president",
+      "titolo_originale": "Student-backed Radomir Saicic set to become Serbia’s president",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/static.en/thumbnail/breaking.jpg\" style=\"margin-right: 10px;\" /> Student-backed chemistry professor Radomir Saicic is projected to win Serbia’s presidential election with more than 80% of the vote <br /><a href=\"https://rt-english.com/news/650635-serbia-saicic-victory-landslide/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650635-serbia-saicic-victory-landslide/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 08:48:29 +0000"
+      "data": "Sun, 27 Dec 2026 21:31:38 +0000"
     },
     {
-      "titolo": "US lawmakers warn Trump against attacking Cuba",
-      "titolo_originale": "US lawmakers warn Trump against attacking Cuba",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3099b520302775ba155946.jpg\" style=\"margin-right: 10px;\" /> Republican and Democratic lawmakers have warned US President Donald Trump against attacking Cuba without congressional approval <br /><a href=\"https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Belgian defense minister wants US F-16s stripped for parts to prop up Kiev",
+      "titolo_originale": "Belgian defense minister wants US F-16s stripped for parts to prop up Kiev",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b317f2a2030272caf135fda.jpg\" style=\"margin-right: 10px;\" /> Belgian Defense Minister Theo Francken has called for stripping retired US warplanes for parts to help Kiev <br /><a href=\"https://rt-english.com/news/650634-belgium-ukrainian-f16-salvage/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650634-belgium-ukrainian-f16-salvage/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 05:08:11 +0000"
+      "data": "Sun, 27 Dec 2026 21:14:19 +0000"
     },
     {
-      "titolo": "Maldives permanently bans Israeli passport holders",
-      "titolo_originale": "Maldives permanently bans Israeli passport holders",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2fc25f20302760b114b84f.jpg\" style=\"margin-right: 10px;\" /> Maldives President Mohamed Muizzu has signed a law permanently banning Israeli passport holders from entering the country <br /><a href=\"https://rt-english.com/news/650603-maldives-permanently-bans-israeli-passport/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650603-maldives-permanently-bans-israeli-passport/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "AI-generated bills overwhelm US Congress – Axios",
+      "titolo_originale": "AI-generated bills overwhelm US Congress – Axios",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b315c8685f54016b24b2bba.png\" style=\"margin-right: 10px;\" /> US Congress staffers are struggling to keep up with an avalanche of AI-generated bills, according to Axios <br /><a href=\"https://rt-english.com/news/650632-ai-generated-bills-overwhelm-us-congress-axios/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650632-ai-generated-bills-overwhelm-us-congress-axios/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 05:02:00 +0000"
+      "data": "Sun, 27 Dec 2026 20:44:17 +0000"
     },
     {
-      "titolo": "Israel kills top Hezbollah commander (VIDEOS)",
-      "titolo_originale": "Israel kills top Hezbollah commander (VIDEOS)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b304d4f85f5401e5a273334.jpg\" style=\"margin-right: 10px;\" /> Israel has said it targeted Hezbollah Chief of Staff Bilal Abu Issa in an airstrike near the Lebanese capital <br /><a href=\"https://rt-english.com/news/650611-israel-claims-strike-hezbollah-commander/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650611-israel-claims-strike-hezbollah-commander/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Houthi strike sparks fire at Saudi power plant (VIDEOS)",
+      "titolo_originale": "Houthi strike sparks fire at Saudi power plant (VIDEOS)",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b316db485f540189c795ccd.png\" style=\"margin-right: 10px;\" /> Yemen’s Houthis have struck a power plant in the Saudi city of Jeddah, setting the facility on fire <br /><a href=\"https://rt-english.com/news/650633-houthis-saudi-power-plant/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650633-houthis-saudi-power-plant/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 02:08:11 +0000"
+      "data": "Sun, 27 Dec 2026 19:58:59 +0000"
     },
     {
-      "titolo": "NATO ‘running’ toward war with Russia – retired US Army officer",
-      "titolo_originale": "NATO ‘running’ toward war with Russia – retired US Army officer",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3064c285f540176f4968e2.jpg\" style=\"margin-right: 10px;\" /> Retired US Army Lieutenant Colonel Daniel Davis has warned that NATO’s rearmament drive risks triggering a war with Russia <br /><a href=\"https://rt-english.com/news/650609-nato-heading-toward-war-with-russia-retired-us-lt-col/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650609-nato-heading-toward-war-with-russia-retired-us-lt-col/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+      "titolo_originale": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3159302030273d7d695758.jpg\" style=\"margin-right: 10px;\" /> Burden-shifting, fear campaigns, and rearmament are pushing the alliance toward a more dangerous phase with far greater stakes for Europe <br /><a href=\"https://rt-english.com/news/650618-nato-2026-2027-war-russia/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650618-nato-2026-2027-war-russia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sun, 27 Dec 2026 01:08:07 +0000"
+      "data": "Sun, 27 Dec 2026 18:33:36 +0000"
     },
     {
-      "titolo": "Netanyahu supporters clash with mounted police in Tel Aviv (VIDEOS)",
-      "titolo_originale": "Netanyahu supporters clash with mounted police in Tel Aviv (VIDEOS)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b30390120302778276fb0f2.jpg\" style=\"margin-right: 10px;\" /> Supporters of former Israeli Prime Minister Benjamin Netanyahu have clashed with mounted police during anti-government protests in Tel Aviv <br /><a href=\"https://rt-english.com/news/650610-israel-clashes-tel-aviv/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650610-israel-clashes-tel-aviv/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Hezbollah suspends Beirut airport blockade after senior commander killed by Israel (RT VIDEOS)",
+      "titolo_originale": "Hezbollah suspends Beirut airport blockade after senior commander killed by Israel (RT VIDEOS)",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b313f6b85f540462a3a25eb.jpg\" style=\"margin-right: 10px;\" /> Hezbollah has lifted its blockade on Beirut’s international airport, which has caused dozens of flight cancellations and a brief closure <br /><a href=\"https://rt-english.com/news/650625-hezbollah-beirut-airport-blockade/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650625-hezbollah-beirut-airport-blockade/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sat, 26 Dec 2026 22:02:37 +0000"
+      "data": "Sun, 27 Dec 2026 16:50:19 +0000"
     },
     {
-      "titolo": "Legendary Russian military commander canonized",
-      "titolo_originale": "Legendary Russian military commander canonized",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b302c43203027798a6511e8.jpg\" style=\"margin-right: 10px;\" /> The Russian Orthodox Church has elevated legendary military commander and strategist Aleksandr Suvorov into sainthood <br /><a href=\"https://rt-english.com/russia/650608-legendary-military-commander-canonized/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/russia/650608-legendary-military-commander-canonized/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Ukrainian drone strike on civilian bus kills three – Russian governor (VIDEO)",
+      "titolo_originale": "Ukrainian drone strike on civilian bus kills three – Russian governor (VIDEO)",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b311b2b203027106c718e41.png\" style=\"margin-right: 10px;\" /> A Ukrainian UAV strike on a civilian bus in the Russia-held part of Zaporozhye Region killed three people, Governor Evgeny Balitsky has said <br /><a href=\"https://rt-english.com/russia/650622-ukrainian-drone-strike-civilian-bus-kills-three-governor/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/russia/650622-ukrainian-drone-strike-civilian-bus-kills-three-governor/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sat, 26 Dec 2026 21:07:14 +0000"
+      "data": "Sun, 27 Dec 2026 15:54:07 +0000"
     },
     {
-      "titolo": "Claims of Russian sabotage in Serbia ‘irresponsible’ – presidential front-runner",
-      "titolo_originale": "Claims of Russian sabotage in Serbia ‘irresponsible’ – presidential front-runner",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3021c320302760b114b85d.jpg\" style=\"margin-right: 10px;\" /> Claims that Russia was behind the deadly blasts at a Serbian explosives plant are “irresponsible,” presidential favorite Radomir Saicic says <br /><a href=\"https://rt-english.com/news/650607-claims-of-russian-sabotage-in-serbia-irresponsible-presidential-front-runner/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650607-claims-of-russian-sabotage-in-serbia-irresponsible-presidential-front-runner/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "Putin sees ‘certain chemistry’ in his relations with Trump",
+      "titolo_originale": "Putin sees ‘certain chemistry’ in his relations with Trump",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b31169685f540189c795cae.jpg\" style=\"margin-right: 10px;\" /> Russian President Vladimir Putin says he trusts his US counterpart Donald Trump <br /><a href=\"https://rt-english.com/russia/650620-putin-sees-certain-chemistry-in/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/russia/650620-putin-sees-certain-chemistry-in/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sat, 26 Dec 2026 20:21:51 +0000"
+      "data": "Sun, 27 Dec 2026 14:10:32 +0000"
     },
     {
-      "titolo": "Poland is testing Russia’s red lines. Will NATO back it up?",
-      "titolo_originale": "Poland is testing Russia’s red lines. Will NATO back it up?",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2ffabd2030274de00bd95c.jpg\" style=\"margin-right: 10px;\" /> What stops Poland from intercepting Russian missiles over Ukraine? Three scenarios explore NATO divisions and the risks of escalation. <br /><a href=\"https://rt-english.com/russia/650585-poland-is-testing-russias-red-lines/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/russia/650585-poland-is-testing-russias-red-lines/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "No Ukraine peace without talking to Putin – Finland’s president",
+      "titolo_originale": "No Ukraine peace without talking to Putin – Finland’s president",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b311a5985f540461126398b.jpg\" style=\"margin-right: 10px;\" /> Finnish President Alexander Stubb says direct talks with Vladimir Putin are essential to ending the Ukraine conflict <br /><a href=\"https://rt-english.com/news/650621-no-ukraine-peace-without-talking-putin/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650621-no-ukraine-peace-without-talking-putin/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sat, 26 Dec 2026 17:50:49 +0000"
+      "data": "Sun, 27 Dec 2026 14:04:14 +0000"
     },
     {
-      "titolo": "Houthis tighten grip on Yemen’s third-largest city (VIDEOS)",
-      "titolo_originale": "Houthis tighten grip on Yemen’s third-largest city (VIDEOS)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2ffcdd85f5401195272889.jpg\" style=\"margin-right: 10px;\" /> Yemen’s Houthis have reported making new gains in the besieged city of Taiz, seizing a strategic mountain in its south <br /><a href=\"https://rt-english.com/news/650605-houthis-tighten-grip-on-yemens/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650605-houthis-tighten-grip-on-yemens/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "titolo": "2026: A very good year for the arms industry",
+      "titolo_originale": "2026: A very good year for the arms industry",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b31028185f5401913122b81.png\" style=\"margin-right: 10px;\" /> NATO’s European members stepped up rearmament in 2026, investing in missiles, tanks, drones, and warships amid uncertainty over US support <br /><a href=\"https://rt-english.com/news/650617-natos-european-military-buildup-2026/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650617-natos-european-military-buildup-2026/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
-      "data": "Sat, 26 Dec 2026 17:44:10 +0000"
+      "data": "Sun, 27 Dec 2026 13:22:56 +0000"
     }
   ]
 }
