@@ -1,33 +1,60 @@
 {
-  "aggiornato": "2027-01-01T14:38:25.255876",
+  "aggiornato": "2027-01-01T23:20:22.058396",
   "totale_notizie": 90,
   "notizie": [
     {
-      "titolo": "Raúl Castro afferma che Cuba \"supererà gli ostacoli\", mentre Trump sostiene che i Castro potrebbero lasciare il Paese",
-      "titolo_originale": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "sommario": "Il Presidente Trump afferma di aspettarsi che la famiglia Castro \"lasci\" Cuba e che \"tutte le opzioni\" rimangano sul tavolo.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 10:41:37 GMT"
-    },
-    {
-      "titolo": "Secondo quanto riferito alla BBC dagli abitanti del luogo, la notizia della valanga in Kashmir non è arrivata al mondo esterno per giorni",
-      "titolo_originale": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "sommario": "Gli abitanti del villaggio affermano di essere stati lasciati a cercare i sopravvissuti da soli, poiché le reti di telefonia mobile erano fuori uso e le strade bloccate.",
+      "titolo": "Gli abitanti dei villaggi del Kashmir raccontano alla BBC di aver scavato per giorni alla ricerca dei sopravvissuti alla valanga",
+      "titolo_originale": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "sommario": "La popolazione locale è stata lasciata a cercare i sopravvissuti da sola, poiché le reti di telefonia mobile erano fuori uso e le strade bloccate.",
       "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 13:10:09 GMT"
+      "data": "Fri, 01 Jan 2027 17:37:50 GMT"
     },
     {
-      "titolo": "Secondo i soccorritori, gli attacchi israeliani hanno ucciso 13 palestinesi a Gaza",
-      "titolo_originale": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "sommario": "Ci sono stati attacchi quasi quotidiani da quando il Primo Ministro israeliano Gadi Eisenkot è entrato in carica promettendo di porre fine al governo di Hamas.",
+      "titolo": "All'interno del cantiere navale dell'Avana preso di mira dagli attacchi statunitensi",
+      "titolo_originale": "Inside Havana shipyard targeted by US strikes",
+      "sommario": "Il corrispondente della BBC Will Grant visita l'interno della struttura militare cubana e del cantiere navale distrutti, pochi giorni dopo un attacco statunitense.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 01 Jan 2027 17:12:38 GMT"
+    },
+    {
+      "titolo": "Cuba afferma che i droni presi di mira dagli attacchi statunitensi erano destinati a un uso \"difensivo\"",
+      "titolo_originale": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "sommario": "Il capo del complesso militare ha dichiarato che ospitava fino a 30 droni aerei e 50 droni navali, nessuno dei quali destinato a un uso offensivo.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 01 Jan 2027 18:18:02 GMT"
+    },
+    {
+      "titolo": "Secondo medici e testimoni, gli attacchi israeliani hanno ucciso 20 palestinesi a Gaza",
+      "titolo_originale": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "sommario": "Ci sono stati attacchi quasi quotidiani da quando il primo ministro israeliano Gadi Eisenkot ha assunto l'incarico promettendo di porre fine al governo di Hamas.",
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 11:03:29 GMT"
+      "data": "Fri, 01 Jan 2027 22:20:53 GMT"
+    },
+    {
+      "titolo": "\"Ogni passo che facciamo è una vittoria\": un anno dopo il tragico incendio nella stazione sciistica svizzera",
+      "titolo_originale": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "sommario": "Mentre Crans-Montana ricorda le 41 persone decedute, coloro che hanno riportato lesioni che hanno cambiato loro la vita stanno ancora cercando di ricostruirsi un'esistenza.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 01 Jan 2027 15:21:46 GMT"
+    },
+    {
+      "titolo": "Il Ministero degli Esteri afferma che il personale è stato temporaneamente ritirato dall'ambasciata britannica in Iran",
+      "titolo_originale": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "sommario": "La decisione è stata presa prima delle notizie provenienti dall'Iran relative alle esplosioni avvenute in diverse città del Paese venerdì sera.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 01 Jan 2027 23:06:33 GMT"
     },
     {
       "titolo": "In immagini: il mondo festeggia il nuovo anno con celebrazioni spettacolari",
@@ -39,13 +66,22 @@
       "data": "Fri, 01 Jan 2027 11:47:07 GMT"
     },
     {
-      "titolo": "\"Nessuna azione imminente\" pianificata contro l'Iran, afferma Trump dopo le notizie secondo cui stava valutando attacchi",
-      "titolo_originale": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "sommario": "Il Presidente Trump accusa l'Iran di \"comportarsi male\" dopo che Teheran ha dichiarato di essere \"pronta a sparare\" per affrontare qualsiasi nuova aggressione.",
-      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "titolo": "Esplosione di un camion a New York ferisce otto persone",
+      "titolo_originale": "Truck explosion in New York City injures eight people",
+      "sommario": "L'esplosione, che secondo le autorità sembra essere stata accidentale, si è verificata nel quartiere di East Village a mezzogiorno.",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC World",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 06:13:43 GMT"
+      "data": "Fri, 01 Jan 2027 20:38:39 GMT"
+    },
+    {
+      "titolo": "Durante i festeggiamenti di Capodanno in Texas, i colpi di arma da fuoco sparati per celebrare l'evento causano un morto e otto feriti",
+      "titolo_originale": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "sommario": "La serie di sparatorie in Texas ha visto anche diversi bambini feriti da proiettili caduti dal cielo.",
+      "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC World",
+      "lingua_originale": "en",
+      "data": "Fri, 01 Jan 2027 19:52:32 GMT"
     },
     {
       "titolo": "Trump aumenta le tariffe statunitensi sulle auto canadesi, innescando un'escalation della guerra commerciale",
@@ -57,58 +93,40 @@
       "data": "Fri, 01 Jan 2027 04:10:27 GMT"
     },
     {
-      "titolo": "L'attore Kiefer Sutherland rischia di essere incriminato per presunta aggressione a un autista Uber",
-      "titolo_originale": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "sommario": "Sutherland ha precedentemente negato le accuse, sostenendo di aver agito per legittima difesa nell'incidente di Hollywood.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 01:08:55 GMT"
-    },
-    {
-      "titolo": "\"L'anno più difficile per i cubani\" - La BBC riferisce da L'Avana",
-      "titolo_originale": "'The toughest year for Cubans' - BBC reports from Havana",
-      "sommario": "Will Grant della BBC riferisce dalle strade dell'Avana, a Cuba, dove le tensioni rimangono elevate dopo gli attacchi statunitensi.",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Thu, 31 Dec 2026 21:09:02 GMT"
-    },
-    {
-      "titolo": "Un tornado colpisce Los Angeles mentre una potente tempesta sconvolge i festeggiamenti di Capodanno in California",
-      "titolo_originale": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "sommario": "La California meridionale si sta preparando ad affrontare ulteriori precipitazioni eccessive, venti forti e potenziali inondazioni.",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 02:52:11 GMT"
-    },
-    {
-      "titolo": "La Russia e l'Ucraina procedono a un ulteriore scambio di prigionieri mentre il cessate il fuoco per il nuovo anno resiste nonostante le accuse di violazioni",
-      "titolo_originale": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "sommario": "La tregua di 48 ore sembra essere sostanzialmente rispettata, nonostante le accuse di violazioni da entrambe le parti, poiché l'Ucraina afferma che tre persone sono state uccise nel primo giorno.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC World",
-      "lingua_originale": "en",
-      "data": "Thu, 31 Dec 2026 20:15:31 GMT"
-    },
-    {
-      "titolo": "Cuba celebra 68 anni di Rivoluzione blindata, sotto la minaccia di Trump e piena di incertezze: \"Meritiamo di vivere meglio!\"",
-      "titolo_originale": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
-      "sommario": "Lo schieramento militare all'Avana dopo il bombardamento degli Stati Uniti segna una fine d'anno infausta, in cui la paura si mescola all'esasperazione tra gli abitanti dell'isola",
-      "link": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+      "titolo": "Gli Stati Uniti e Israele lanciano una nuova ondata di attacchi contro l'Iran",
+      "titolo_originale": "EE UU e Israel lanzan una nueva ola de ataques contra Irán",
+      "sommario": "I media locali affermano che ci sono stati bombardamenti a Teheran, Mashhad e in altre città del Paese",
+      "link": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 01 Jan 2027 12:41:23 GMT"
+      "data": "Fri, 01 Jan 2027 23:05:11 GMT"
     },
     {
-      "titolo": "Trump afferma che non c'è \"nulla di imminente\" contro l'Iran, ma che si stanno \"comportando male\"",
-      "titolo_originale": "Trump asegura que no hay “nada inminente” contra Irán pero que se están ”portando mal\"",
-      "sommario": "\"Non ci minacciate. Siamo pronti per la guerra; più pronti che mai\", afferma il ministro degli Esteri iraniano, Abbas Araqchi.",
-      "link": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
+      "titolo": "Cuba ammette di aver fabbricato droni nella base attaccata dagli Stati Uniti, ma solo di natura \"difensiva\"",
+      "titolo_originale": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+      "sommario": "Le autorità riferiscono che 16 bombe hanno distrutto completamente il complesso militare",
+      "link": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 01 Jan 2027 08:54:35 GMT"
+      "data": "Fri, 01 Jan 2027 17:32:52 GMT"
+    },
+    {
+      "titolo": "De la Espriella annuncia un bombardamento contro le Autodifese Conquistatrici della Sierra Nevada che provoca \"circa 29 vittime\"",
+      "titolo_originale": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”",
+      "sommario": "Il presidente colombiano segnala che l'operazione è stata eseguita all'1:30 del mattino del 1° gennaio",
+      "link": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
+      "fonte": "El País",
+      "lingua_originale": "es",
+      "data": "Fri, 01 Jan 2027 21:48:20 GMT"
+    },
+    {
+      "titolo": "Trump intensifica la pressione commerciale alla vigilia della perdita del controllo del Congresso",
+      "titolo_originale": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
+      "sommario": "Il presidente annuncia un aumento dei dazi sui veicoli e sui componenti provenienti dal Canada. Ciò avviene dopo la firma di una legge che vieta l'importazione di automobili cinesi per 15 anni.",
+      "link": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
+      "fonte": "El País",
+      "lingua_originale": "es",
+      "data": "Fri, 01 Jan 2027 20:52:31 GMT"
     },
     {
       "titolo": "La Cina risponderà con \"contromisure\" alla chiusura del mercato statunitense alle sue auto",
@@ -120,13 +138,13 @@
       "data": "Fri, 01 Jan 2027 07:40:57 GMT"
     },
     {
-      "titolo": "Concerto di Capodanno 2027: Tugan Sokhiev, più impegnato che ispirato dai valzer e dalle polke",
-      "titolo_originale": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
-      "sommario": "Il maestro russo debutta con una direzione chiara e ordinata, che risplende maggiormente in Čajkovskij rispetto agli Strauss, in un'edizione segnata dalla protesta dell'Ucraina. Nel 2028 tornerà il lettone Andris Nelsons",
-      "link": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
+      "titolo": "Rintocchi di mezzanotte 2026: su La 1, il consenso; su Antena 3, il defibrillatore",
+      "titolo_originale": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
+      "sommario": "Pedroche e compagnia hanno messo in palio 100.000 euro in un concorso come quello di \"El hormiguero\", ma con esseri umani al posto dei pupazzi di peluche. Forse nella testa degli strateghi suonava benissimo, ma quando è arrivata la diretta è stata nella media",
+      "link": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Fri, 01 Jan 2027 13:12:20 GMT"
+      "data": "Fri, 01 Jan 2027 00:11:34 GMT"
     },
     {
       "titolo": "\"A coloro che vogliono entrare con un lanciafiamme... Vi ricordiamo che c'è un campanello\" e altri dei migliori cartelli del \"Cachitos\" di Capodanno",
@@ -138,16 +156,7 @@
       "data": "Fri, 01 Jan 2027 01:23:43 GMT"
     },
     {
-      "titolo": "Rintocchi di fine anno 2026: su La 1, il consenso; su Antena 3, il defibrillatore",
-      "titolo_originale": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
-      "sommario": "Pedroche e compagnia hanno messo in palio 100.000 euro in un concorso come quello di \"El hormiguero\", ma con esseri umani al posto di pupazzi di peluche. Forse nella testa degli strateghi suonava benissimo, ma è stato mediocre quando è arrivata la diretta",
-      "link": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html",
-      "fonte": "El País",
-      "lingua_originale": "es",
-      "data": "Fri, 01 Jan 2027 00:11:34 GMT"
-    },
-    {
-      "titolo": "\"Che vada o non vada\": i minuti imbarazzanti in cui nessuno ha risposto al telefono a Cristina Pedroche e Alberto Chicote durante lo scoccare della mezzanotte",
+      "titolo": "\"Che vada o che non vada\": i minuti imbarazzanti in cui nessuno ha risposto al telefono a Cristina Pedroche e Alberto Chicote durante lo scoccare della mezzanotte",
       "titolo_originale": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
       "sommario": "La strategia di Atresmedia, \"Campanadas a lo grande\", un concorso telefonico in cui è stato consegnato un premio di 100.000 euro a una persona, ha fatto disperare i presentatori e il pubblico",
       "link": "https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html",
@@ -158,119 +167,110 @@
     {
       "titolo": "L'abito di Cristina Pedroche per le Campanadas 2026: un design luminoso ispirato alle luci e alle ombre della sua vita",
       "titolo_originale": "El vestido de Cristina Pedroche en las Campanadas 2026: un diseño lumínico inspirado en las luces y las sombras de su vida",
-      "sommario": "La presentatrice, in omaggio all'Associazione Spagnola contro il Cancro, ha collaborato con la maison Isabel Sanchís e con AITEX per sfoggiare un look composto da quattro capi e con le luci LED come protagoniste, che ha richiesto più di 200 ore di lavoro. \"Anche nei momenti di massima felicità possono esserci ombre\", ha affermato.",
+      "sommario": "La presentatrice, in omaggio all'Associazione Spagnola contro il Cancro, ha collaborato con la maison Isabel Sanchís e con AITEX per sfoggiare uno stile composto da quattro capi e con le luci LED come protagoniste, che ha richiesto più di 200 ore di lavoro. \"Anche nei momenti di massima felicità possono esserci ombre\", ha affermato",
       "link": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html",
       "fonte": "El País",
       "lingua_originale": "es",
       "data": "Thu, 31 Dec 2026 23:00:53 GMT"
     },
     {
-      "titolo": "L'alloggio e la corruzione: le due ossessioni dello speciale di Capodanno di José Mota su La 1",
-      "titolo_originale": "La vivienda y la corrupción: las dos obsesiones del especial de Nochevieja de José Mota en La 1",
-      "sommario": "Il suo umorismo cerca così strenuamente di essere adatto a tutti i tipi di pubblico che finisce per non essere adatto a tutti i tipi di pubblico. Ma è innegabile che sappia toccare le corde giuste, anche se non tutti balliamo al suo ritmo.",
-      "link": "https://elpais.com/television/2026-12-31/la-vivienda-y-la-corrupcion-las-dos-obsesiones-del-especial-de-nochevieja-de-jose-mota-en-la-1.html",
+      "titolo": "Concerto di Capodanno 2027: Tugan Sokhiev, più impegnato che ispirato dai valzer e dalle polke",
+      "titolo_originale": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
+      "sommario": "Il maestro russo debutta con una direzione chiara e ordinata, che risplende di più in Čajkovskij che negli Strauss, in un'edizione segnata dalla protesta dell'Ucraina. Nel 2028 tornerà il lettone Andris Nelsons",
+      "link": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
       "fonte": "El País",
       "lingua_originale": "es",
-      "data": "Thu, 31 Dec 2026 23:43:41 GMT"
+      "data": "Fri, 01 Jan 2027 13:12:20 GMT"
     },
     {
-      "titolo": "Rubén, il giovane costretto a iscriversi a una scuola speciale quando era bambino, che ispira centinaia di famiglie",
-      "titolo_originale": "Rubén, el joven obligado a matricularse en un colegio especial cuando era niño que inspira a cientos de familias",
-      "sommario": "I genitori del giovane, che ha ricevuto un premio dalle mani della Regina, sono stati accusati di essersi rifiutati di accettare il suo abbandono dell'istruzione ordinaria",
-      "link": "https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html",
-      "fonte": "El País",
-      "lingua_originale": "es",
-      "data": "Fri, 01 Jan 2027 04:30:01 GMT"
-    },
-    {
-      "titolo": "\"Nonno Gelo\", il Babbo Natale russo, fa per la prima volta un tour in Africa",
-      "titolo_originale": "« Grand-père Gel », le père Noël russe, fait pour la première fois une tournée en Afrique",
-      "sommario": "Dal Congo al Madagascar, il personaggio ha attraversato le Case russe sul continente e ha incontrato i militari dell'Africa Corps. Un'operazione di seduzione nei confronti dei soldati, ma anche delle popolazioni dei Paesi africani in cui Mosca cerca di rafforzare la propria influenza.",
-      "link": "https://www.lemonde.fr/afrique/article/2027/01/01/grand-pere-gel-le-pere-noel-russe-fait-pour-la-premiere-fois-une-tournee-en-afrique_6827313_3212.html",
+      "titolo": "IN DIRETTA, Iran: esplosioni udite in diverse città, tra cui Teheran; Israele attiva le sirene di allarme antiaereo sul proprio territorio",
+      "titolo_originale": "EN DIRECT, Iran : des explosions entendues dans plusieurs villes dont Téhéran ; Israël active des sirènes d’alerte anti-aérienne sur son territoire",
+      "sommario": "La preparazione, da parte dell'amministrazione di Donald Trump, di una nuova offensiva di ampia portata contro l'Iran è stata menzionata per diversi giorni dai media statunitensi, ma Washington non ha ancora rilasciato alcuna comunicazione.",
+      "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 15:18:23 +0100"
+      "data": "Fri, 01 Jan 2027 23:45:31 +0100"
     },
     {
-      "titolo": "Le immagini dell'omaggio alle vittime dell'incendio di Crans-Montana",
-      "titolo_originale": "Les images de l’hommage aux victimes de l’incendie de Crans-Montana",
-      "sommario": "Un anno dopo l'incendio che ha causato 41 morti e 115 feriti, a Grône, comune vicino a Crans-Montana, è stata organizzata una cerimonia commemorativa.",
-      "link": "https://www.lemonde.fr/videos/video/2027/01/01/les-images-de-l-hommage-aux-victimes-de-l-incendie-de-crans-montana_6827312_1669088.html",
+      "titolo": "Il Regno Unito annuncia il ritiro del proprio personale diplomatico dall'Iran",
+      "titolo_originale": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+      "sommario": "Mercoledì, diversi media statunitensi hanno riferito che il presidente americano Donald Trump starebbe valutando l'idea di lanciare una nuova serie di attacchi contro l'Iran.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 15:06:47 +0100"
+      "data": "Fri, 01 Jan 2027 21:33:00 +0100"
     },
     {
-      "titolo": "\"Sono in prigione in un Paese con cui non ho alcun legame\": un cubano espulso dagli Stati Uniti racconta il suo calvario nello eSwatini",
-      "titolo_originale": "« Je suis en prison dans un pays avec lequel je n’ai aucun lien » : un Cubain expulsé des Etats-Unis raconte son calvaire en Eswatini",
-      "sommario": "« Africa, gli espulsi di Trump » (2/4). Da quindici mesi, Roberto Mosquera è detenuto in un carcere di massima sicurezza del regno circondato dal Sudafrica. \"Le Monde\" ha intervistato colui che viene erroneamente dipinto come un assassino dall'amministrazione americana.",
-      "link": "https://www.lemonde.fr/afrique/article/2027/01/01/je-suis-en-prison-dans-un-pays-avec-lequel-je-n-ai-aucun-lien-un-cubain-expulse-des-etats-unis-raconte-son-calvaire-en-eswatini_6827308_3212.html",
+      "titolo": "IN DIRETTA, guerra in Ucraina: la seconda tregua si è conclusa venerdì sera",
+      "titolo_originale": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
+      "sommario": "Entrato in vigore mercoledì sera, questo cessate il fuoco temporaneo e fragile, in una guerra che si avvicina al suo quinto anniversario, si è concluso alle 22:01 (ora di Parigi).",
+      "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-deuxieme-treve-doit-prendre-fin-vendredi-soir_6825724_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 14:30:03 +0100"
+      "data": "Fri, 01 Jan 2027 21:02:30 +0100"
     },
     {
-      "titolo": "Dorothée Schmid, geopolitica: «Il futuro equilibrio del mondo dipenderà molto dall'esito delle guerre in Ucraina e in Iran»",
-      "titolo_originale": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
-      "sommario": "In un’intervista a “Le Monde”, la specialista di questioni strategiche ripercorre l’architettura di un sistema internazionale in piena riconfigurazione.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
+      "titolo": "L’elezione controversa di Israele al Consiglio di amministrazione dell'UNICEF",
+      "titolo_originale": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+      "sommario": "A partire dal 1° gennaio e per un periodo di un anno, lo Stato ebraico siederà nel consiglio di amministrazione dell’agenzia delle Nazioni Unite. Una partecipazione che suscita polemiche per un Paese le cui operazioni militari hanno causato la morte di oltre 22.050 bambini a Gaza dal massacro del 7 ottobre.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 14:00:02 +0100"
+      "data": "Fri, 01 Jan 2027 20:07:49 +0100"
     },
     {
-      "titolo": "L’UE vieta il GNL russo, un embargo con molteplici implicazioni per l’Europa e la Russia",
-      "titolo_originale": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-      "sommario": "A partire da questo 1° gennaio, l’Unione europea cesserà di importare gas naturale liquefatto dalla Russia. Un embargo che comporterà una complessa ridistribuzione dei carichi russi verso l’Asia e potrebbe alimentare le tensioni su un mercato perturbato dalla guerra in Medio Oriente.",
-      "link": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+      "titolo": "A Kiev, dall'addio a un soldato in un cimitero a una festa in un club techno, un Capodanno tra serietà e determinazione: \"Vorrei che le cose andassero meglio nel 2027, ma non ci crediamo più davvero\".",
+      "titolo_originale": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
+      "sommario": "Negli ultimi tre giorni dell'anno 2026, \"Le Monde\" ha percorso le strade della capitale ucraina, in guerra da quasi cinque anni. Incontro con gli abitanti di una città immersa nell'oscurità, a seguito degli intensi bombardamenti russi che hanno preceduto la tregua di Capodanno.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 13:30:28 +0100"
+      "data": "Fri, 01 Jan 2027 20:00:09 +0100"
     },
     {
-      "titolo": "Nel Regno Unito entra in vigore una legge che vieta a vita la vendita di sigarette alle persone nate a partire dal 2009",
-      "titolo_originale": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
-      "sommario": "Anche dopo aver compiuto 18 anni, questi giovani adulti non avranno mai il diritto di procurarselo legalmente. Le autorità vogliono farne la prima generazione senza tabacco.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+      "titolo": "Il Kashmir indiano sotto lo choc delle valanghe più mortali degli ultimi vent'anni",
+      "titolo_originale": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+      "sommario": "Negli ultimi giorni, diversi villaggi isolati sono stati colpiti da una serie di valanghe nella valle di Gurez, causando almeno 72 vittime. Dal 25 dicembre, la regione himalayana sta subendo la peggiore tempesta invernale da oltre mezzo secolo.",
+      "link": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 13:26:01 +0100"
+      "data": "Fri, 01 Jan 2027 19:19:16 +0100"
     },
     {
-      "titolo": "Segretario generale dell'ONU, una missione impossibile alla guida di un'istituzione \"paralizzata\"",
-      "titolo_originale": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
-      "sommario": "«ONU, il multilateralismo in crisi» (1/5). Il mandato di Antonio Guterres si è concluso il 31 dicembre 2026, senza che l'Assemblea generale delle Nazioni Unite e, per di più, il Consiglio di sicurezza, riuscissero a mettersi d'accordo sul nome del suo successore. Un simbolo dell'impasse in cui si trova l'organizzazione.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html",
+      "titolo": "Tra centri benessere per cavalli e scivoli lunghi mille metri, la città di Kisvarda è diventata il simbolo della corruzione fino all'assurdo degli anni di Orban in Ungheria.",
+      "titolo_originale": "Entre spas pour chevaux et toboggan de mille mètres, la ville de Kisvarda est devenue l’emblème de la corruption jusqu’à l’absurde des années Orban en Hongrie",
+      "sommario": "Una lussuosa casa di riposo senza pensionati, scuderie senza cavalli, un’accademia di tennis abbandonata... Le infrastrutture della città la dicono lunga su un regime che avrebbe usato il denaro pubblico e i finanziamenti europei per costruire complessi inutili e sproporzionati con l’obiettivo di arricchire poche persone.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/01/entre-spas-pour-chevaux-et-toboggan-de-mille-metres-la-ville-de-kisvarda-est-devenue-l-embleme-de-la-corruption-jusqu-a-l-absurde-des-annees-orban-en-hongrie_6827316_3211.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 12:30:04 +0100"
+      "data": "Fri, 01 Jan 2027 18:56:25 +0100"
     },
     {
-      "titolo": "L’Iran nega qualsiasi aiuto militare a Cuba, contrariamente a quanto affermato dagli Stati Uniti",
-      "titolo_originale": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
-      "sommario": "Nel suo comunicato che giustificava l'attacco, la Casa Bianca aveva affermato che Cuba era diventata una base per gli \"avversari stranieri\" degli Stati Uniti, molto vicina alle coste americane.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html",
+      "titolo": "Cuba afferma che negli impianti bombardati dagli Stati Uniti all'Avana venivano prodotti diverse decine di droni \"difensivi\".",
+      "titolo_originale": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+      "sommario": "«C'erano tra i 20 e i 30 droni aerei, sui quali stavamo lavorando. E per i droni navali, circa 50 », ha affermato il capitano Lazaro Hernandez Gomez, direttore dell'azienda militare industriale Granma.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 11:33:35 +0100"
+      "data": "Fri, 01 Jan 2027 17:53:05 +0100"
     },
     {
-      "titolo": "IN DIRETTA, guerra in Ucraina: attacchi di droni e bombardamenti nonostante la tregua di Capodanno concordata con la Russia",
-      "titolo_originale": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
-      "sommario": "Dall'inizio della tregua, sei civili sono stati uccisi a causa di violazioni commesse dalla Russia, ha affermato l'esercito ucraino venerdì mattina.",
-      "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+      "titolo": "Donald Trump riesuma una legge anticomunista della Guerra Fredda, un messaggio inviato al partito di Zohran Mamdani e Alexandria Ocasio-Cortez",
+      "titolo_originale": "Donald Trump exhume une loi anticommuniste de la guerre froide, un message envoyé à la formation de Zohran Mamdani et Alexandria Ocasio-Cortez",
+      "sommario": "Il Communist Control Act, una legge che ha messo al bando il Partito Comunista negli Stati Uniti e ha reso perseguibile penalmente l’appartenenza a organizzazioni che svolgono “azioni comuniste”, è stato citato in un memorandum del presidente americano.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/01/donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-un-message-envoye-a-la-formation-de-zohran-mamdani-et-alexandria-ocasio-cortez_6827326_3210.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 11:19:12 +0100"
+      "data": "Fri, 01 Jan 2027 17:39:07 +0100"
     },
     {
-      "titolo": "Questi civili lituani che si preparano alla guerra, armi in pugno: \"Non ho più paura, la nostra unità agisce come una calamita\"",
-      "titolo_originale": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
-      "sommario": "« I Paesi baltici nel mirino di Mosca » (3/3). Fondata nel 1919, l’Unione dei tiratori della Lituania conta sempre più membri dall’invasione dell’Ucraina da parte della Russia, nel 2022. Un fenomeno analogo si è verificato negli altri due Stati baltici, dove esistono organizzazioni simili.",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html",
+      "titolo": "\"Chiediamo a Meta, TikTok, Snapchat, YouTube, X e alle altre piattaforme di applicare ai minori protezioni \"native\"\"",
+      "titolo_originale": "« Nous appelons Meta, TikTok, Snapchat, YouTube, X et les autres plateformes à appliquer pour les mineurs des protections “natives” »",
+      "sommario": "In un editoriale sul \"Monde\", un gruppo di genitori denuncia l'impegno a geometria variabile delle aziende digitali e le invita a dare la priorità alla sicurezza degli adolescenti sui social network rispetto ai loro profitti, sotto il controllo dell'Unione europea.",
+      "link": "https://www.lemonde.fr/idees/article/2027/01/01/nous-appelons-meta-tiktok-snapchat-youtube-x-et-les-autres-plateformes-a-appliquer-pour-les-mineurs-des-protections-natives_6827322_3232.html",
       "fonte": "Le Monde",
       "lingua_originale": "fr",
-      "data": "Fri, 01 Jan 2027 10:00:14 +0100"
+      "data": "Fri, 01 Jan 2027 17:00:08 +0100"
     },
     {
       "titolo": "Non ci si può fidare di Musk: l'Ucraina cerca di costruire una propria rete satellitare",
@@ -284,7 +284,7 @@
     {
       "titolo": "In House: giornalista di DER SPIEGEL aggredito dai coloni in Cisgiordania",
       "titolo_originale": "In House: DER SPIEGEL Reporter Attacked by Settlers in West Bank",
-      "sommario": "Mentre stavano svolgendo un servizio in Cisgiordania, un giornalista di DER SPIEGEL e un collega del quotidiano Handelsblatt sono stati aggrediti da coloni israeliani. DER SPIEGEL condanna la violenza con la massima fermezza.",
+      "sommario": "Mentre stavano svolgendo un servizio in Cisgiordania, un giornalista di DER SPIEGEL e un collega del quotidiano Handelsblatt sono stati aggrediti da coloni israeliani. DER SPIEGEL condanna la violenza nel modo più assoluto.",
       "link": "https://www.spiegel.de/international/world/in-house-der-spiegel-reporter-attacked-by-settlers-in-west-bank-a-49c63fa5-4585-4357-aef3-f95d1edc3989#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -293,16 +293,16 @@
     {
       "titolo": "Epstein e Deutsche Bank: \"I documenti hanno identificato pagamenti effettuati a favore di donne\"",
       "titolo_originale": "Epstein and Deutsche Bank: “The Filings Identfied Payments Made to Women”",
-      "sommario": "Documenti della Deutsche Bank mostrano che l'istituto finanziario ha elaborato molti più pagamenti per Jeffrey Epstein di quanto fosse noto in precedenza. Tutto ciò che la banca vedeva era un cliente con un \"patrimonio netto estremamente elevato\"",
+      "sommario": "Documenti della Deutsche Bank mostrano che l'istituto finanziario ha elaborato molti più pagamenti per Jeffrey Epstein di quanto fosse noto in precedenza. Tutto ciò che la banca vedeva era un cliente con un \"patrimonio netto altissimo\"",
       "link": "https://www.spiegel.de/international/business/epstein-and-deutsche-bank-the-filings-identfied-payments-made-to-women-a-e8f529f6-c583-4c99-a432-d0684c6697d7#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
       "data": "Thu, 19 Nov 2026 16:19:00 +0100"
     },
     {
-      "titolo": "Il Summit di Shenzhen: Kevin Rudd mette in guardia dalla guerra a Taiwan",
+      "titolo": "Il vertice di Shenzhen: Kevin Rudd mette in guardia dalla guerra a Taiwan",
       "titolo_originale": "The Summit in Shenzhen: Kevin Rudd Warns against War in Taiwan",
-      "sommario": "In un'intervista, l'ex primo ministro australiano mette in guardia sul fatto che Xi Jinping sta cercando di dominare la corsa all'intelligenza artificiale grazie alle sue dimensioni imponenti. Afferma inoltre che un'invasione cinese di Taiwan avrebbe conseguenze drastiche.",
+      "sommario": "In un'intervista, l'ex primo ministro australiano mette in guardia sul fatto che Xi Jinping sta cercando di dominare la corsa all'intelligenza artificiale grazie alle sue dimensioni. Afferma inoltre che un'invasione cinese di Taiwan avrebbe conseguenze drastiche.",
       "link": "https://www.spiegel.de/international/world/the-summit-in-shenzhen-kevin-rudd-warns-against-war-in-taiwan-a-b6ec4620-7c68-4896-a720-67b160598aec#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -345,9 +345,9 @@
       "data": "Tue, 3 Nov 2026 10:43:00 +0100"
     },
     {
-      "titolo": "Crisi nello Yemen: \"È imperativo che le potenze mondiali difendano con risolutezza il diritto marittimo internazionale\"",
+      "titolo": "Crisi nello Yemen: \"È imperativo che le potenze mondiali difendano con determinazione il diritto marittimo internazionale\"",
       "titolo_originale": "Crisis in Yemen: \"Imperative that World Powers Resolutely Defend International Maritime Law\"",
-      "sommario": "Tutti gli indizi puntano verso un'escalation. L'inviato speciale delle Nazioni Unite in Yemen, Hans Grundberg, spiega quanto le due parti fossero state vicine alla pace un tempo e quali siano ora le prospettive.",
+      "sommario": "Tutti i segnali indicano un'escalation. L'inviato speciale delle Nazioni Unite nello Yemen, Hans Grundberg, spiega quanto le due parti fossero state vicine alla pace in passato e quali siano le prospettive attuali.",
       "link": "https://www.spiegel.de/international/world/crisis-in-yemen-imperative-that-world-powers-resolutely-defend-international-maritime-law-a-46cd5da6-a026-495d-9f55-3f137c6814ee#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -356,7 +356,7 @@
     {
       "titolo": "Lasciare gli Stati Uniti: l'erosione del mio sogno americano",
       "titolo_originale": "Leaving the US: The Erosion of My American Dream",
-      "sommario": "Dopo oltre 30 anni come corrispondente di DER SPIEGEL negli Stati Uniti, me ne vado. Il Paese che pensavo di conoscere non esiste più. Era un'illusione – e viene sostituita dall'ignoto.",
+      "sommario": "Dopo oltre 30 anni come corrispondente di DER SPIEGEL negli Stati Uniti, me ne vado. Il Paese che pensavo di conoscere non esiste più. Era un'illusione – e sta per essere sostituita dall'ignoto.",
       "link": "https://www.spiegel.de/international/world/leaving-the-us-the-erosion-of-my-american-dream-a-509fdb80-9895-4612-a6b7-5c2f253982f4#ref=rss",
       "fonte": "Der Spiegel",
       "lingua_originale": "de",
@@ -432,385 +432,385 @@
       "link": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/30/nel-segno-di-giove-gli-astri-2027-segno-per-segno_ac9e4baa-943c-44cc-ab16-a2c1f9d1ad72.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Wed, 30 Dec 2026 19:41:02 +0100"
+      "data": "Fri, 1 Jan 2027 15:46:32 +0100"
     },
     {
-      "titolo": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
-      "titolo_originale": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
-      "sommario": "Sea Watch: 'Il gommone ha urtato una piattaforma petrolifera dismessa, si teme un bilancio più grave'",
-      "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
+      "titolo": "Axios: 'Usa e Israele hanno lanciato un attacco all'Iran'. Nel mirino Mojtaba Khamenei",
+      "titolo_originale": "Axios: 'Usa e Israele hanno lanciato un attacco all'Iran'. Nel mirino Mojtaba Khamenei",
+      "sommario": "Diverse esplosioni sono state udite a Teheran secondo i residenti. Sirene di allerta anti-missili sono state udite a Tel Aviv",
+      "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/axios-usa-e-israele-hanno-lanciato-un-attacco-alliran_2b47a11f-84c8-426a-a446-0a3c81645f10.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Fri, 1 Jan 2027 14:42:49 +0100"
+      "data": "Sat, 2 Jan 2027 00:14:14 +0100"
     },
     {
-      "titolo": "Crans-Montana, il ricordo un anno dopo. Il padre di una ferita: 'Il Comune si vergogni, si dimettano'",
-      "titolo_originale": "Crans-Montana, il ricordo un anno dopo. Il padre di una ferita: 'Il Comune si vergogni, si dimettano'",
-      "sommario": "La veglia notturna alle 1.27, commemorazioni a Grône e Milano. Il presidente svizzero: 'Per i risarcimenti non aspettare i processi'. L'ambasciatore italiano: 'Spero nella sentenza entro il 2028'",
-      "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-il-ricordo-un-anno-dopo.-il-padre-di-una-ferita-il-comune-si-vergogni_deff658f-e7f6-4f1a-9e63-556438928e87.html",
+      "titolo": "'Vite calpestate da piedi stolti', Milano ricorda le vittime di Crans",
+      "titolo_originale": "'Vite calpestate da piedi stolti', Milano ricorda le vittime di Crans",
+      "sommario": "I 41 nomi scanditi in piazza Duomo. Il padre di una ferita: 'Comune svizzero si vergogni'",
+      "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html",
       "fonte": "ANSA",
       "lingua_originale": "it",
-      "data": "Fri, 1 Jan 2027 15:25:31 +0100"
+      "data": "Fri, 1 Jan 2027 19:49:42 +0100"
     },
     {
-      "titolo": "Molestata tra la folla vicino a piazza Duomo: la denuncia di una ragazza irlandese a Capodanno",
-      "titolo_originale": "Molestata tra la folla vicino a piazza Duomo: la denuncia di una ragazza irlandese a Capodanno",
-      "sommario": "La ragazza, a Milano da qualche mese per lavoro, ha cenato con un’amica e poi si stava dirigendo verso il concerto quando tre uomini l’hanno avvicinata e uno l’ha palpeggiata",
-      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/molestata_tra_la_folla_vicino_a_piazza_duomo-425839617/",
+      "titolo": "Chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
+      "titolo_originale": "Chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
+      "sommario": "L’uomo, di 48 anni, è stato fermato e portato in questura",
+      "link": "https://www.repubblica.it/cronaca/2027/01/01/news/femminicidio_cagliari_marito_uccide_moglie-425840588/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 12:49:35 +0000"
+      "data": "Fri, 01 Jan 2027 21:58:26 +0000"
     },
     {
-      "titolo": "Bari, ragazzo di 17 anni ferito alla testa da un colpo d’arma da fuoco nel giardino di casa: è grave",
-      "titolo_originale": "Bari, ragazzo di 17 anni ferito alla testa da un colpo d’arma da fuoco nel giardino di casa: è grave",
-      "sommario": "Dai primi accertamenti sembrerebbe che il ragazzo sia rimasto ferito mentre si trovava in compagnia di alcuni coetanei poco prima della mezzanotte del 31 dicembre: trovate tracce di fuochi pirotecnici",
-      "link": "https://bari.repubblica.it/cronaca/2027/01/01/news/bari_ragazzo_di_17_anni_ferito_alla_testa_da_un_colpo_d_arma_da_fuoco_nel_giardino_di_casa_e_grave-425839608/",
+      "titolo": "Medio Oriente, le news. Usa e Israele lanciano l'attacco all'Iran, esplosioni in tutto il Paese",
+      "titolo_originale": "Medio Oriente, le news. Usa e Israele lanciano l'attacco all'Iran, esplosioni in tutto il Paese",
+      "sommario": "Il Regno Unito ha richiamato il personale dell’ambasciata",
+      "link": "https://www.repubblica.it/esteri/2027/01/01/diretta/iran_stati_uniti_news_oggi-425840535/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 12:44:47 +0000"
+      "data": "Fri, 01 Jan 2027 21:24:16 +0000"
     },
     {
-      "titolo": "La diffida della questura e il concerto alla bocciofila, il Capodanno dei Tamango aspettando Sanremo",
-      "titolo_originale": "La diffida della questura e il concerto alla bocciofila, il Capodanno dei Tamango aspettando Sanremo",
-      "sommario": "Ieri sera alcuni componenti del collettivo di artisti sono stati convocati in corso Vinzaglio prima della festa nel locale occupato dagli antagonisti",
-      "link": "https://torino.repubblica.it/cronaca/2027/01/01/news/diffida_questura_concerto_bocciofila_capodanno_tamango-425839595/",
+      "titolo": "Magistrato dona 9000 euro della tredicesima in beneficenza: “Faccio parte di una élite strapagata”",
+      "titolo_originale": "Magistrato dona 9000 euro della tredicesima in beneficenza: “Faccio parte di una élite strapagata”",
+      "sommario": "Luca Baiada ha 66 anni: ha scelto 18 associazioni che assistono i più fragili, tra cui la bolognese Cucine Popolari, a cui distribuire i soldi",
+      "link": "https://bologna.repubblica.it/cronaca/2027/01/01/news/magistrato_dona_9000_euro_tredicesima_beneficenza_18_associazioni_cucine_popolari-425840294/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 12:29:57 +0000"
+      "data": "Fri, 01 Jan 2027 19:37:29 +0000"
     },
     {
-      "titolo": "Papa Leone: “Grato a chi lavora per superare i conflitti con i negoziati”. Poi ringrazia Mattarella",
-      "titolo_originale": "Papa Leone: “Grato a chi lavora per superare i conflitti con i negoziati”. Poi ringrazia Mattarella",
-      "sommario": "Primo Angelus dell’anno. E nel suo messaggio per la Giornata mondiale della pace un monito contro l’uso dell’IA nelle guerre",
-      "link": "https://www.repubblica.it/cronaca/2027/01/01/news/papa_leone_angelus_pace_mattarella_ia-425839562/",
+      "titolo": "Banche, allarme cybersicurezza colpite Mediolanum, Ifis e Poste",
+      "titolo_originale": "Banche, allarme cybersicurezza colpite Mediolanum, Ifis e Poste",
+      "sommario": "Il gruppo postale: stiamo verificando. Intrusioni hacker di fine anno negli altri due istituti che avvertono i clienti: sottratti i dati personali. Mediobanca Premier blocca i bonifici istantanei",
+      "link": "https://www.repubblica.it/economia/2027/01/01/news/banche_allarme_cybersicurezza_colpite_mediolanum_e_ifis-425840219/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 12:09:12 +0000"
+      "data": "Fri, 01 Jan 2027 19:15:33 +0000"
     },
     {
-      "titolo": "Le guerriere del Rojava",
-      "titolo_originale": "Le guerriere del Rojava",
-      "sommario": "Hanno combattuto contro lo Stato islamico e contro Assad. Hanno visto compagne morire e amiche diventare schiave sessuali. Per questo non vogliono deporre le armi, anche se in Siria regna una sorta di pace. La lotta, dicono loro, è soltanto all’inizio",
-      "link": "https://www.repubblica.it/venerdi/2027/01/01/news/guerriere_rojava_unita_protezione_donne_siria-425835808/",
+      "titolo": "L’abbraccio di Milano alle vittime di Crans. Le famiglie: “41 vite calpestate da piedi ingiusti”",
+      "titolo_originale": "L’abbraccio di Milano alle vittime di Crans. Le famiglie: “41 vite calpestate da piedi ingiusti”",
+      "sommario": "La zia di Achille Barosi parla a nome dei familiari delle vittime dal palco del concerto commemorativo organizzato in piazza Duomo. Il papà di Francesca Nota: “In Comune a Crans dovrebbero dimettersi tutti”",
+      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/concerto_milano_vittime_crans_commemorazione_famiglie_vittime_feriti-425839987/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 12:00:00 +0000"
+      "data": "Fri, 01 Jan 2027 16:58:55 +0000"
     },
     {
-      "titolo": "Roma, Robinio Vaz è sparito. L’allenatore dell’Hull City: \"Non so dove sia, non lo vedo dal 19 dicembre\"",
-      "titolo_originale": "Roma, Robinio Vaz è sparito. L’allenatore dell’Hull City: \"Non so dove sia, non lo vedo dal 19 dicembre\"",
-      "sommario": "Acquistato dal Marsiglia un anno fa per un’operazione da 25 milioni di euro e ceduto in prestito in estate, il 19enne non si presenta più agli allenamenti con il club britannico. A novembre era già stato fermato dalla polizia francese",
-      "link": "https://roma.repubblica.it/cronaca/2027/01/01/news/robinio_vaz_sparito_hull_city_roma-425839505/",
+      "titolo": "Gucci, parla il grande accusatore Carmine Rotondaro: “Voglio svelare il volto nascosto del lusso”",
+      "titolo_originale": "Gucci, parla il grande accusatore Carmine Rotondaro: “Voglio svelare il volto nascosto del lusso”",
+      "sommario": "L’ex manager, in causa con la griffe, aveva diffuso un video con l’ad che indicava i clienti come “mucche da mungere”. Alla Bild spiega: “Non è il frutto di un’amarezza personale”",
+      "link": "https://www.repubblica.it/economia/2027/01/01/news/gucci_accusatore_carmine_rotondaro_lusso_ad_luca_de_meo_bild-425839976/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 11:15:57 +0000"
+      "data": "Fri, 01 Jan 2027 16:57:12 +0000"
     },
     {
-      "titolo": "La sopravvissuta di Crans Charlotte: “Mi sento in colpa per essere viva, anche una candela fa paura”",
-      "titolo_originale": "La sopravvissuta di Crans Charlotte: “Mi sento in colpa per essere viva, anche una candela fa paura”",
-      "sommario": "Dal palco della commemorazione parla una delle 115 persone ferite: “Mi chiedo perché abbia subito ustioni solo sul 30% del corpo. Non riesco a guardare in faccia i genitori dei miei amici morti. Quella notte siamo entrati in 12 e usciti in 6”",
-      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/charlotte_crans_montana_sopravvissuta_storia-425839468/",
+      "titolo": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
+      "titolo_originale": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
+      "sommario": "Il racconto del passaggio al nuovo anno dall’isola appena colpita dal raid statunitense. La mezzanotte viene accolta secondo il cerimoniale militare con ventuno colpi ma i festeggiamenti sono mesti: “I cubani hanno paura delle bombe di Trump”",
+      "link": "https://www.repubblica.it/esteri/2027/01/01/news/cuba_capodanno_2027_avana_reportage-425839961/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 11:00:15 +0000"
+      "data": "Fri, 01 Jan 2027 16:41:28 +0000"
     },
     {
-      "titolo": "Chi comanda davvero a Kiev: le ombre sul “gruppo Monaco” e le pressioni sulla stampa ucraina",
-      "titolo_originale": "Chi comanda davvero a Kiev: le ombre sul “gruppo Monaco” e le pressioni sulla stampa ucraina",
-      "sommario": "L’Ukrainska Pravda denuncia le intimidazione dopo le inchieste su David Arakhamia, capogruppo in Parlamento del partito di Zelennsky e sulla rete di influenza di cui fa parte: politici e imprenditori che hanno acquisito un’influenza crescente sull’economia e la politica ucraine",
-      "link": "https://www.repubblica.it/esteri/2027/01/01/news/chi_comanda_davvero_kiev_gruppo_monaco_pressioni_ukrainska_pravda_inchieste-425839394/",
+      "titolo": "Rave a Bologna dopo il tentato sgombero. Lepore: “Il Viminale si svegli e protegga le città”",
+      "titolo_originale": "Rave a Bologna dopo il tentato sgombero. Lepore: “Il Viminale si svegli e protegga le città”",
+      "sommario": "Dopo la guerriglia, il raduno è continuato anche il primo giorno dell’anno. Ed è scontro con il centrodestra che aveva scaricato le responsabilità sul sindaco. Tra i partecipanti 300 identificati",
+      "link": "https://bologna.repubblica.it/cronaca/2027/01/01/news/rave_bologna_continua_dopo_tentato_sgombero_polemiche-425839910/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 10:39:26 +0000"
+      "data": "Fri, 01 Jan 2027 16:10:32 +0000"
     },
     {
-      "titolo": "Migranti, strage di Capodanno in mare: almeno 25 morti, quasi tutti donne e bambini",
-      "titolo_originale": "Migranti, strage di Capodanno in mare: almeno 25 morti, quasi tutti donne e bambini",
-      "sommario": "Il naufragio è avvenuto davanti alla piattaforma petrolifera Didon, tra Tunizia e Libia. Un barcone si è schiantato contro l’impalcatura. 79 persone sono state salvate",
-      "link": "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/",
+      "titolo": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
+      "titolo_originale": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
+      "sommario": "Una mostra immersiva tutta dedicata alla sua vita e alla sua carriera, organizzata con Claudia Mori, aprirà il 27 febbraio alla Fabbrica del vapore di Milano. L’ennesima trovata di un grande veterano che ha scelto, come Mina, di non comparire, riuscendo però a non scomparire",
+      "link": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 09:51:21 +0000"
+      "data": "Fri, 01 Jan 2027 15:57:21 +0000"
     },
     {
-      "titolo": "Crans, la commemorazione ufficiale. Il presidente Cassis: “Per risarcimenti non aspettare processi”",
-      "titolo_originale": "Crans, la commemorazione ufficiale. Il presidente Cassis: “Per risarcimenti non aspettare processi”",
-      "sommario": "La cerimonia a Grone. L’ambasciatore: “Spero sentenza entro il 2028”. Un padre: “Penso a chi porta le cicatrici visibili e invisibili”. Il sindaco, non invitato, segue la cerimonia dal centro congressi e scappa dai cronisti. Sul palco la mamma di Cyane, la cameriera con il casco",
-      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_commemorazione_ufficiale_morti_constellation_grone-425839237/",
+      "titolo": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, Zuppi perplesso”",
+      "titolo_originale": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, Zuppi perplesso”",
+      "sommario": "L’arcidiocesi di Bologna spiega la scelta del prete che ha colto di sorpresa il vescovo. Poi il via libera. “Forse, per la cruna dell'ago del tempo sabbatico, è riuscita a passare anche questa vacanza”",
+      "link": "https://bologna.repubblica.it/cronaca/2027/01/01/news/parroco_crociera_enrico_petrucci_curia_bologna_zuppi-425839816/",
       "fonte": "Repubblica",
       "lingua_originale": "it",
-      "data": "Fri, 01 Jan 2027 09:22:50 +0000"
+      "data": "Fri, 01 Jan 2027 15:34:34 +0000"
     },
     {
-      "titolo": "Trump aumenta le tariffe sulle auto canadesi: perché si tratta di una grave escalation della guerra commerciale",
-      "titolo_originale": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-      "sommario": "I componenti che un tempo erano protetti da un accordo commerciale ora saranno tassati, aumentando la pressione sugli stabilimenti automobilistici canadesi in difficoltà.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+      "titolo": "Nel 2026, gli attraversamenti di migranti nel Regno Unito scendono al livello più basso degli ultimi sei anni",
+      "titolo_originale": "UK migrant crossings fall to lowest level in six years in 2026",
+      "sommario": "Circa 25.600 persone hanno attraversato il Mediterraneo su piccole imbarcazioni, il 38% in meno rispetto al 2023, poiché i trafficanti utilizzano imbarcazioni più grandi e nuove rotte.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 14:16:47 +0000"
+      "data": "Fri, 01 Jan 2027 22:52:42 +0000"
     },
     {
-      "titolo": "Centinaia di migliaia di persone sfilano a Istanbul in segno di solidarietà con Gaza",
-      "titolo_originale": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-      "sommario": "Centinaia di migliaia di persone si sono radunate a Istanbul il giorno di Capodanno per chiedere la fine della guerra di Israele a Gaza.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+      "titolo": "L'Iran ha fornito droni a Cuba? Cosa sappiamo delle accuse statunitensi",
+      "titolo_originale": "Did Iran supply Cuba with drones? What we know about US claims",
+      "sommario": "Le affermazioni che collegano l'Iran a un programma cubano di droni risalgono a un rapporto del Dipartimento di Stato del luglio 2025.",
+      "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 13:54:17 +0000"
+      "data": "Fri, 01 Jan 2027 22:32:50 +0000"
     },
     {
-      "titolo": "Le riforme del diritto del lavoro nel Regno Unito procedono, ma i tanto odiati contratti \"a zero ore\" rimangono in vigore",
-      "titolo_originale": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
-      "sommario": "Il governo laburista del Regno Unito continua ad attuare ampie riforme del diritto del lavoro, ma stalla sulla riforma di punta dei contratti \"zero ore\".",
-      "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+      "titolo": "Diversi feriti dopo l'esplosione di un camion a New York",
+      "titolo_originale": "Several injured after truck explodes in New York",
+      "sommario": "Almeno otto persone sono rimaste ferite, due delle quali in modo grave, dopo l'esplosione di un furgone a Manhattan il giorno di Capodanno.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 13:46:44 +0000"
+      "data": "Fri, 01 Jan 2027 21:49:52 +0000"
     },
     {
-      "titolo": "Il Papa Leone mette in guardia dal \"culto del potere\" nel discorso di Capodanno",
-      "titolo_originale": "Pope Leo warns against ‘worship of power’ in New Year address",
-      "sommario": "Celebrando la Messa nella Basilica di San Pietro, Papa Leone mise in guardia contro il \"culto del potere\" nel suo discorso di Capodanno.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+      "titolo": "Una tempesta di Capodanno colpisce la California",
+      "titolo_originale": "New year storm hits California",
+      "sommario": "Le allerte alluvione rimangono in vigore in tutta la California meridionale a causa di una tempesta invernale che dura da diversi giorni",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 13:25:57 +0000"
+      "data": "Fri, 01 Jan 2027 21:46:06 +0000"
     },
     {
-      "titolo": "Il nuovo anno porta con sé nuovi salari, tagli alla sanità e tariffe negli Stati Uniti",
-      "titolo_originale": "The new year brings new wages, healthcare cuts and tariffs to the US",
-      "sommario": "Milioni di americani sono in attesa di salari più alti e sgravi fiscali, mentre altri devono affrontare nuove restrizioni sanitarie.",
-      "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+      "titolo": "La polizia francese indaga sull'esplosione di Capodanno che ha ferito decine di persone",
+      "titolo_originale": "French police investigate new year explosion that injured dozens",
+      "sommario": "La polizia francese sta esaminando i rottami dopo che un'esplosione avvenuta la notte di Capodanno nel nord della Francia ha provocato il ferimento di 36 persone",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 13:22:14 +0000"
+      "data": "Fri, 01 Jan 2027 21:27:54 +0000"
     },
     {
-      "titolo": "2026: l'anno di Al Jazeera in cifre",
-      "titolo_originale": "2026: Al Jazeera’s year in numbers",
-      "sommario": "Al Jazeera ha pubblicato oltre 19.000 articoli e registrato decine di miliardi di visualizzazioni.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
+      "titolo": "I residenti di Goma si aggrappano alla speranza per il 2027 nonostante la persistente insicurezza",
+      "titolo_originale": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "sommario": "Gli abitanti di Goma hanno accolto il 2024 con la speranza di raggiungere la pace, nonostante il conflitto in corso e l'aggravarsi della crisi umanitaria.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 13:20:49 +0000"
+      "data": "Fri, 01 Jan 2027 20:41:10 +0000"
     },
     {
-      "titolo": "L'Iran ospiterà un incontro con cinque Paesi della regione: perché è importante",
-      "titolo_originale": "Iran to host meeting with five regional countries: Why it matters",
-      "sommario": "L'emiro del Qatar ha parlato con Trump giovedì, mentre Washington inviava messaggi contrastanti in merito a nuovi attacchi contro l'Iran.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+      "titolo": "I peacekeeper delle Nazioni Unite iniziano il ritiro dal Libano dopo la scadenza del mandato",
+      "titolo_originale": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "sommario": "Dal 1978, i peacekeeper dell'UNIFIL fungono da cuscinetto tra Israele e Libano.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 13:20:02 +0000"
+      "data": "Fri, 01 Jan 2027 20:18:34 +0000"
     },
     {
-      "titolo": "Gli attacchi di Capodanno uccidono sette parenti del giornalista di Al Jazeera a Gaza",
-      "titolo_originale": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-      "sommario": "All'inizio del 2024, Israele ha ucciso almeno 17 persone a Gaza, tra cui 7 parenti del giornalista di Al Jazeera Ibrahim al-Khalili.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+      "titolo": "Migliaia di persone partecipano al tuffo nel mare di Capodanno in Olanda",
+      "titolo_originale": "Thousands take part in Dutch new year dive into sea",
+      "sommario": "Più di 10.000 persone hanno accolto il nuovo anno tuffandosi nel Mare del Nord, come da tradizione annuale.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 12:54:02 +0000"
+      "data": "Fri, 01 Jan 2027 20:00:43 +0000"
     },
     {
-      "titolo": "La Russia alterna i cessate il fuoco agli attacchi, in modo che l'Ucraina non abbia tregua",
-      "titolo_originale": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-      "sommario": "Le autorità ucraine affermano che la Russia sceglie i suoi obiettivi in modo strategico per garantire che civili e soldati non ricevano alcun soccorso.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+      "titolo": "Il Primo Ministro etiope accusa \"parti esterne\" non identificate di sfruttare la guerra in Sudan",
+      "titolo_originale": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "sommario": "Khartum ha accusato l'Etiopia di aver attaccato il Sudan attraverso le forze paramilitari delle RSF, un'accusa che Addis Abeba respinge.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 12:52:59 +0000"
+      "data": "Fri, 01 Jan 2027 19:59:05 +0000"
     },
     {
-      "titolo": "Il Kashmir amministrato dall'India piange le vittime della valanga",
-      "titolo_originale": "Indian-administered Kashmir mourns avalanche victims",
-      "sommario": "Le persone nel Kashmir amministrato dall'India hanno celebrato le preghiere funebri per le vittime di una valanga devastante che ha ucciso",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+      "titolo": "Jerusalem Daily: un veicolo dell'esercito israeliano tenta di investire dei giornalisti",
+      "titolo_originale": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "sommario": "Jerusalem Daily: un veicolo dell'esercito israeliano cerca di investire dei giornalisti",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
       "fonte": "Al Jazeera",
       "lingua_originale": "en",
-      "data": "Fri, 01 Jan 2027 12:01:22 +0000"
+      "data": "Fri, 01 Jan 2027 19:23:44 +0000"
     },
     {
-      "titolo": "L'esercito rivela il numero di militari libanesi feriti negli scontri con i manifestanti a Beirut",
-      "titolo_originale": "Army reveals number of Lebanese troops injured in clashes with protesters in Beirut",
-      "sommario": "Il comando dell'esercito libanese ha avvertito che adotterà misure severe contro gli organizzatori dei disordini",
-      "link": "https://tass.com/world/2244107",
+      "titolo": "Gli attacchi a Mashhad miravano ad eliminare un alto funzionario — TV",
+      "titolo_originale": "Strikes on Mashhad aimed at eliminating high-ranking official — TV",
+      "sommario": "In precedenza, sono state segnalate tre esplosioni a Mashhad, nel nord-est dell'Iran",
+      "link": "https://tass.com/world/2244161",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 17:18:26 +0300"
+      "data": "Sat, 02 Jan 2027 02:09:09 +0300"
     },
     {
-      "titolo": "Tre uomini feriti nell'esplosione di una granata a Kiev – polizia",
-      "titolo_originale": "Three men injured in grenade explosion in Kiev — police",
-      "sommario": "I feriti sono stati ricoverati in ospedale e gli investigatori stanno lavorando sulla scena del crimine.",
-      "link": "https://tass.com/emergencies/2244105",
+      "titolo": "Stati Uniti e Israele colpiscono diversi obiettivi in Iran – Axios",
+      "titolo_originale": "US and Israel strike several targets in Iran — Axios",
+      "sommario": "Secondo il portale, \"la ripresa delle principali operazioni di combattimento avviene dopo che mesi di pressioni economiche e sforzi diplomatici non sono riusciti a porre fine alla guerra\".",
+      "link": "https://tass.com/world/2244159",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 16:43:48 +0300"
+      "data": "Sat, 02 Jan 2027 02:05:05 +0300"
     },
     {
-      "titolo": "Una persona sconosciuta fa esplodere una granata a Kiev, causando feriti — testata giornalistica",
-      "titolo_originale": "Unknown person detonates grenade in Kiev, causing injuries — news outlet",
-      "sommario": "Secondo i primi rapporti, ci sono vittime a seguito dell'esplosione.",
-      "link": "https://tass.com/emergencies/2244103",
+      "titolo": "Un'esplosione colpisce Teheran – TV",
+      "titolo_originale": "Explosion hits Tehran — TV",
+      "sommario": "L'IRIB ha riferito che l'origine e il luogo dell'esplosione non sono chiari",
+      "link": "https://tass.com/world/2244155",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 16:12:33 +0300"
+      "data": "Sat, 02 Jan 2027 01:56:06 +0300"
     },
     {
-      "titolo": "La Slovacchia considera la pace il valore più grande – Primo Ministro",
-      "titolo_originale": "Slovakia sees peace as greatest value — PM",
-      "sommario": "La dichiarazione di Robert Fico ribadisce l'opposizione di Bratislava allo schieramento di truppe slovacche in operazioni militari all'estero.",
-      "link": "https://tass.com/world/2244101",
+      "titolo": "Trump decide di nuovi attacchi aerei contro l'Iran — New York Post",
+      "titolo_originale": "Trump decides on new airstrikes against Iran — New York Post",
+      "sommario": "Una delle fonti ha riferito al giornale che la posizione più dura del presidente degli Stati Uniti nei confronti di Teheran è sostenuta da Stephen Miller, capo dello staff della Casa Bianca, e dal segretario di Stato Marco Rubio.",
+      "link": "https://tass.com/world/2244153",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 16:02:17 +0300"
+      "data": "Sat, 02 Jan 2027 01:47:41 +0300"
     },
     {
-      "titolo": "La Finlandia subisce gravi perdite economiche a causa dell'interruzione dei legami con la Russia – ambasciata",
-      "titolo_originale": "Finland suffers major economic losses from severing ties with Russia — embassy",
-      "sommario": "Anche le imprese finlandesi che mantenevano forti legami con la Russia sono state colpite in modo significativo, ha dichiarato l'ambasciata russa a Helsinki.",
-      "link": "https://tass.com/politics/2244099",
+      "titolo": "Esplosioni udite nella città iraniana di Mashhad – Agenzia",
+      "titolo_originale": "Explosions heard in Iranian city of Mashhad — agency",
+      "sommario": "Non sono stati forniti dettagli",
+      "link": "https://tass.com/world/2244151",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 16:01:02 +0300"
+      "data": "Sat, 02 Jan 2027 01:37:22 +0300"
     },
     {
-      "titolo": "La Russia avverte i Paesi Bassi del rischio di diventare parte del conflitto ucraino – ambasciatore",
-      "titolo_originale": "Russia warns Netherlands of risk of becoming party to Ukraine conflict — envoy",
-      "sommario": "Commentando il potenziale coinvolgimento di dipendenti del produttore olandese di sistemi per la difesa Destinus negli attacchi al territorio russo, l'inviato ha affermato che \"è significativo che i pubblici ministeri olandesi non abbiano riscontrato nulla di illegale nelle attività del personale dell'azienda\".",
-      "link": "https://tass.com/politics/2244097",
+      "titolo": "Il direttore dell'Istituto di Studi Latinoamericani vede tre scenari chiave per Cuba",
+      "titolo_originale": "Head of Institute for Latin American Studies sees three key scenarios for Cuba",
+      "sommario": "Secondo Dmitry Rosental, l'attacco statunitense potrebbe rimanere un'azione isolata, trasformarsi in una serie di attacchi o evolversi in un'operazione militare su larga scala.",
+      "link": "https://tass.com/society/2244149",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 15:34:26 +0300"
+      "data": "Sat, 02 Jan 2027 01:33:39 +0300"
     },
     {
-      "titolo": "Il presidente bielorusso promette un sostegno incondizionato a Cuba",
-      "titolo_originale": "Belarusian president pledges unwavering support for Cuba",
-      "sommario": "Secondo il leader bielorusso Aleksandr Lukašenko, il popolo cubano ha difeso con coraggio i propri principi fin dall'ottenimento dell'indipendenza, rifiutandosi di cedere alle continue pressioni esterne.",
-      "link": "https://tass.com/world/2244095",
+      "titolo": "L'Europa importa una quantità record di GNL a dicembre",
+      "titolo_originale": "Europe imports record high amount of LNG in December",
+      "sommario": "I flussi di GNL dai terminali europei al sistema di trasporto del gas dell'UE sono stati pari a circa 13,9 miliardi di metri cubi",
+      "link": "https://tass.com/economy/2244147",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 15:22:37 +0300"
+      "data": "Sat, 02 Jan 2027 01:02:10 +0300"
     },
     {
-      "titolo": "È improbabile che il Congresso impedisca a Trump di adottare ulteriori misure contro Cuba – attivista",
-      "titolo_originale": "Congress unlikely to prevent Trump from taking further steps against Cuba — activist",
-      "sommario": "Dopo l'attacco degli Stati Uniti a Cuba, il deputato democratico Ro Khanna ha affermato che i Democratici dovrebbero dare la priorità all'impeachment di Donald Trump quando il partito avrà ottenuto il controllo del Congresso.",
-      "link": "https://tass.com/world/2244093",
+      "titolo": "La Russia illustra la \"decomunizzazione\" in Ucraina con un nuovo monumento al leader nazionalista",
+      "titolo_originale": "Russia illustrates ‘decommunization’ in Ukraine with new monument to nationalist leader",
+      "sommario": "La portavoce del Ministero degli Affari Esteri russo, Maria Zacharova, ha commentato il busto di Stepan Bandera, capo dell'Organizzazione dei nazionalisti ucraini bandita in Russia, nella regione di Ivano-Frankivs'k",
+      "link": "https://tass.com/politics/2244145",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 15:06:09 +0300"
+      "data": "Sat, 02 Jan 2027 00:54:40 +0300"
     },
     {
-      "titolo": "La Russia manterrà nel 2026 le esportazioni di gas verso l'Europa tramite TurkStream ai massimi storici",
-      "titolo_originale": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
-      "sommario": "Sono 18,06 miliardi di metri cubi",
-      "link": "https://tass.com/economy/2244091",
+      "titolo": "Il Primo Ministro ungherese avverte l'UE del rischio di perdere influenza internazionale",
+      "titolo_originale": "Hungarian PM warns EU of losing international influence",
+      "sommario": "Ciò potrebbe accadere se l'Europa non riuscisse a rinnovarsi, ha osservato Peter Magyar",
+      "link": "https://tass.com/world/2244143",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 14:38:06 +0300"
+      "data": "Sat, 02 Jan 2027 00:31:20 +0300"
     },
     {
-      "titolo": "Israele elimina due comandanti militari di Hamas a Gaza – comunicato dell'esercito",
-      "titolo_originale": "Israel eliminates two Hamas military commanders in Gaza — army statement",
-      "sommario": "Le Forze di Difesa Israeliane hanno dichiarato che \"i terroristi hanno ordito complotti terroristici contro le truppe dell'IDF e i civili israeliani\"",
-      "link": "https://tass.com/world/2244029",
+      "titolo": "Termina il cessate il fuoco di Capodanno",
+      "titolo_originale": "New Year ceasefire ends",
+      "sommario": "A partire dal 1° gennaio, l'Ucraina ha violato il cessate il fuoco 4.007 volte",
+      "link": "https://tass.com/defense/2244141",
       "fonte": "TASS",
       "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 12:50:27 +0300"
+      "data": "Sat, 02 Jan 2027 00:25:26 +0300"
     },
     {
-      "titolo": "L'UE sta virando a destra: dove finirà nel 2027?",
+      "titolo": "Esplosioni scuotono Teheran e altre città iraniane (AGGIORNAMENTI IN DIRETTA, VIDEO)",
+      "titolo_originale": "Explosions rock Tehran and other Iranian cities (LIVE UPDATES, VIDEOS)",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/static.en/thumbnail/breaking.jpg\" style=\"margin-right: 10px;\" /> Sono state segnalate esplosioni in tutto l'Iran, anche nelle sue due città più grandi, Teheran e Mashhad, mentre crescono i timori di nuovi attacchi statunitensi. <br /><a href=\"https://rt-english.com/news/650895-iran-mashhad-multiple-explosions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "link": "https://rt-english.com/news/650895-iran-mashhad-multiple-explosions/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Fri, 01 Jan 2027 22:38:11 +0000"
+    },
+    {
+      "titolo": "Trump riaccende la guerra commerciale con il Canada",
+      "titolo_originale": "Trump reignites trade war with Canada",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b38063285f540589241bdd2.jpg\" style=\"margin-right: 10px;\" /> US President Donald Trump has hiked tariffs on Canadian passenger vehicles and auto parts, while Ottawa vowed to retaliate <br /><a href=\"https://rt-english.com/news/650894-trump-canada-trade-war/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650894-trump-canada-trade-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Fri, 01 Jan 2027 20:02:41 +0000"
+    },
+    {
+      "titolo": "Netherlands close to becoming party to Ukraine conflict – Russian envoy",
+      "titolo_originale": "Netherlands close to becoming party to Ukraine conflict – Russian envoy",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b37ca1020302747930f7a82.jpg\" style=\"margin-right: 10px;\" /> The Netherlands is on the brink of becoming a party to the Ukraine conflict, Russian envoy to the Netherlands Vladimir Tarabrin has said <br /><a href=\"https://rt-english.com/news/650892-netherlands-close-to-becoming-party-to-ukraine-conflict-russian-envoy/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650892-netherlands-close-to-becoming-party-to-ukraine-conflict-russian-envoy/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Fri, 01 Jan 2027 18:27:22 +0000"
+    },
+    {
+      "titolo": "Russia’s God of War, Part 1: How a sickly boy became one of history’s greatest commanders",
+      "titolo_originale": "Russia’s God of War, Part 1: How a sickly boy became one of history’s greatest commanders",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b364c09203027515338c5c9.png\" style=\"margin-right: 10px;\" /> Explore Aleksandr Suvorov’s early life, first victories, and the tactics that helped him defeat larger armies while protecting his soldiers <br /><a href=\"https://rt-english.com/russia/648874-russias-god-of-war-part-one/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/russia/648874-russias-god-of-war-part-one/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Fri, 01 Jan 2027 17:15:36 +0000"
+    },
+    {
+      "titolo": "At least 68 killed in ‘counter-terrorism operations’ in Pakistan",
+      "titolo_originale": "At least 68 killed in ‘counter-terrorism operations’ in Pakistan",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b37d809203027479e327684.jpg\" style=\"margin-right: 10px;\" /> At least 23 security personnel have been killed in multiple skirmishes against militants in western Pakistan <br /><a href=\"https://rt-english.com/news/650886-pakistan-taliban-baloch-militants/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650886-pakistan-taliban-baloch-militants/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Fri, 01 Jan 2027 16:46:39 +0000"
+    },
+    {
+      "titolo": "First European country introduces lifetime cigarette sales ban",
+      "titolo_originale": "First European country introduces lifetime cigarette sales ban",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b37a24e20302734cf04d499.jpg\" style=\"margin-right: 10px;\" /> The UK has introduced a generational ban that permanently bars anyone born after 2008 from buying cigarettes and other tobacco products <br /><a href=\"https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Fri, 01 Jan 2027 15:33:40 +0000"
+    },
+    {
+      "titolo": "Dystopian tech of 2026: Playing God",
+      "titolo_originale": "Dystopian tech of 2026: Playing God",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b357bf32030272d09086316.png\" style=\"margin-right: 10px;\" /> Scientists explored ways to dim the Sun, control the weather, and simulate the destruction of the universe in 2026 <br /><a href=\"https://rt-english.com/news/650857-dystopian-tech-2026-part-3/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650857-dystopian-tech-2026-part-3/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Fri, 01 Jan 2027 15:17:01 +0000"
+    },
+    {
+      "titolo": "Hundreds detained as New Year’s celebrations turn violent across Europe (VIDEOS)",
+      "titolo_originale": "Hundreds detained as New Year’s celebrations turn violent across Europe (VIDEOS)",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b378db62030274823317515.png\" style=\"margin-right: 10px;\" /> New Year’s violence swept European cities as rioters torched vehicles, attacked police and firefighters, and clashed with officers <br /><a href=\"https://rt-english.com/news/650883-new-year-clashes-europe/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "link": "https://rt-english.com/news/650883-new-year-clashes-europe/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "fonte": "RT",
+      "lingua_originale": "ru",
+      "data": "Fri, 01 Jan 2027 15:10:35 +0000"
+    },
+    {
+      "titolo": "The EU is turning right – where will it end up in 2027?",
       "titolo_originale": "The EU is turning right – where will it end up in 2027?",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3629f520302743eb752aee.jpg\" style=\"margin-right: 10px;\" /> Dietro lo spostamento a destra dell'Europa si nasconde una crisi più profonda di governance, strategia politica e visione a lungo termine che potrebbe definire il 2027 <br /><a href=\"https://rt-english.com/news/650850-eu-is-turning-right-where/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Leggi l'articolo completo su RT.com</a>",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3629f520302743eb752aee.jpg\" style=\"margin-right: 10px;\" /> Behind Europe’s rightward shift lies a deeper crisis of governance, political strategy, and long-term vision that could define 2027 <br /><a href=\"https://rt-english.com/news/650850-eu-is-turning-right-where/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
       "link": "https://rt-english.com/news/650850-eu-is-turning-right-where/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
       "data": "Fri, 01 Jan 2027 13:19:00 +0000"
     },
     {
-      "titolo": "Indian rescuers recover 51 bodies from avalanche-hit Kashmir village",
-      "titolo_originale": "Indian rescuers recover 51 bodies from avalanche-hit Kashmir village",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b379e5885f5405afa7702d5.jpg\" style=\"margin-right: 10px;\" /> Over 65 people feared dead after avalanche knocks a remove hamlet in Jammur and Kashmir <br /><a href=\"https://rt-english.com/india/650884-indian-rescuers-recover-42-bodies-gurez-kashmir/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
+      "titolo": "Death toll in avalanche-hit valley in Kashmir crosses 70",
+      "titolo_originale": "Death toll in avalanche-hit valley in Kashmir crosses 70",
+      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b37fa3785f54003a04125e4.jpg\" style=\"margin-right: 10px;\" /> At least 72 people died after several avalanches battered remote hamlets in Jammu  and Kashmir <br /><a href=\"https://rt-english.com/india/650884-indian-rescuers-recover-42-bodies-gurez-kashmir/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
       "link": "https://rt-english.com/india/650884-indian-rescuers-recover-42-bodies-gurez-kashmir/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
       "fonte": "RT",
       "lingua_originale": "ru",
       "data": "Fri, 01 Jan 2027 12:54:24 +0000"
-    },
-    {
-      "titolo": "Macron vows to keep arming Kiev in New Year’s address",
-      "titolo_originale": "Macron vows to keep arming Kiev in New Year’s address",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b376e1f203027362a1867c4.jpg\" style=\"margin-right: 10px;\" /> French President Emmanuel Macron pledged continued military and financial aid for Ukraine in his final New Year’s address to the nation <br /><a href=\"https://rt-english.com/news/650882-macron-vow-arming-kiev/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650882-macron-vow-arming-kiev/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 10:58:00 +0000"
-    },
-    {
-      "titolo": "‘Mom, we’re going to die’: Cubans recall nighttime US attack (VIDEO)",
-      "titolo_originale": "‘Mom, we’re going to die’: Cubans recall nighttime US attack (VIDEO)",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b368f3b2030270ba156c083.png\" style=\"margin-right: 10px;\" /> Residents of Havana told RT of their experiences on the night the US bombed the Cuban capital <br /><a href=\"https://rt-english.com/news/650871-havana-cuba-residents-recall-bombing/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650871-havana-cuba-residents-recall-bombing/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 03:32:22 +0000"
-    },
-    {
-      "titolo": "Trump orders McCarthy-era crackdown on Cuba supporters",
-      "titolo_originale": "Trump orders McCarthy-era crackdown on Cuba supporters",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b37008020302718645cd139.jpg\" style=\"margin-right: 10px;\" /> Donald Trump has invoked the Communist Control Act of 1954, ordering federal investigations into individuals suspected of ties to Havana <br /><a href=\"https://rt-english.com/news/650878-trump-cuba-communist-crackdown/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650878-trump-cuba-communist-crackdown/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Fri, 01 Jan 2027 01:34:01 +0000"
-    },
-    {
-      "titolo": "Kiev has outdone the Nazis – Zelensky",
-      "titolo_originale": "Kiev has outdone the Nazis – Zelensky",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b36e07485f5406eb7797d60.jpeg\" style=\"margin-right: 10px;\" /> Ukrainian leader Vladimir Zelensky lamented the West’s “betrayal” and warned that Russians will one day miss the Banderites <br /><a href=\"https://rt-english.com/russia/650877-zelensky-ukraine-banderites-nazis/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/russia/650877-zelensky-ukraine-banderites-nazis/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Thu, 31 Dec 2026 23:12:18 +0000"
-    },
-    {
-      "titolo": "US troops given stolen Iranian crypto",
-      "titolo_originale": "US troops given stolen Iranian crypto",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b36cae720302717bd04a848.png\" style=\"margin-right: 10px;\" /> Washington has begun distributing nearly $475 million in confiscated assets despite pledging to return frozen funds to Tehran <br /><a href=\"https://rt-english.com/news/650876-us-troops-gift-iranian-crypto/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650876-us-troops-gift-iranian-crypto/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Thu, 31 Dec 2026 21:44:07 +0000"
-    },
-    {
-      "titolo": "WATCH Putin’s New Year address to the nation",
-      "titolo_originale": "WATCH Putin’s New Year address to the nation",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b36f71d203027773b0170f6.jpg\" style=\"margin-right: 10px;\" /> Russian President Vladimir Putin delivered his traditional New Year’s Eve address to the nation <br /><a href=\"https://rt-english.com/russia/650875-putin-new-year-address-2026/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/russia/650875-putin-new-year-address-2026/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Thu, 31 Dec 2026 20:55:40 +0000"
-    },
-    {
-      "titolo": "Greece orders ministers to stay silent in Israeli spyware trial",
-      "titolo_originale": "Greece orders ministers to stay silent in Israeli spyware trial",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b36a7532030275ff169eb18.jpg\" style=\"margin-right: 10px;\" /> Greek Prime Minister Kyriakos Mitsotakis has banned his ministers from testifying in a trial over his alleged use of Israeli spyware <br /><a href=\"https://rt-english.com/news/650874-greece-ministers-israeli-spyware-trial/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650874-greece-ministers-israeli-spyware-trial/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Thu, 31 Dec 2026 19:44:04 +0000"
-    },
-    {
-      "titolo": "Iran ‘more ready than ever’ for war with US – FM",
-      "titolo_originale": "Iran ‘more ready than ever’ for war with US – FM",
-      "sommario": "<img align=\"left\" alt=\"Preview\" src=\"https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b368e0c2030275f7443d500.jpg\" style=\"margin-right: 10px;\" /> Iran’s armed forces are “ready for war,” should the US resume strikes, Iranian Foreign Minister Abbas Araghchi has warned <br /><a href=\"https://rt-english.com/news/650873-iran-ready-war-us/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=RSS\">Read Full Article at RT.com</a>",
-      "link": "https://rt-english.com/news/650873-iran-ready-war-us/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "fonte": "RT",
-      "lingua_originale": "ru",
-      "data": "Thu, 31 Dec 2026 18:25:40 +0000"
     }
   ]
 }
